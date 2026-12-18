@@ -1,4 +1,4 @@
-"""Capture existing 5.6/6.5 intermediate arrays without changing inference."""
+"""Capture existing intermediate arrays without changing inference."""
 from pathlib import Path
 import sys,time,os,json,gc,zipfile,hashlib
 R=Path(__file__).resolve().parent

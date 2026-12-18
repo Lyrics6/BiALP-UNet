@@ -43,7 +43,7 @@ def marks(src,k):
 def card(k):
  b=W/'逐图'/k
  s=J(b/'scores.json')
- if s.get('version')!='6.5.1':raise ValueError(k)
+ if s.get('version')!='正式版':raise ValueError(k)
  im=Image.open(b/'original.jpg').convert('RGB');marked=marks(im,k)
  panel=grid(k,'基础任务　|　双中心定位与眼底预处理','青色圆圈为预测点，黄色十字为人工点。两点确定方向、旋转、缩放和平移，随后在有效视野内统一颜色。',
  [('a　固定参考图 · DRIVE 24',P('basic_v6/reference/reference.png')),('b　老师原图与双中心',marked),('c　空域对齐',b/'aligned.png'),('d　颜色归一化',b/'normalized.png'),('e　血管分割',b/'vessel_mask.png'),('f　保护病灶后填充血管',b/'filled.png')],
@@ -68,7 +68,7 @@ def card(k):
   last=('f　最终二值候选掩膜',b/'stage651_BCD.png')
   foot='本图可以讨论定位纠偏和正常结构响应。残差高亮只表示与估计背景不同，图中候选区域未经病灶真值核验。'
  panel=grid(k,'拓展任务　|　正常背景重建与视盘误报抑制',note,
- [('a　老师原图',im),('b　血管填充后',b/'filled.png'),('c　自适应 PCA 背景',b/'background.png'),('d　PCA 异常响应',b/'response.png'),('e　6.5.1 B+C+D · 青色候选',overlay),last],foot)
+ [('a　老师原图',im),('b　血管填充后',b/'filled.png'),('c　自适应 PCA 背景',b/'background.png'),('d　PCA 异常响应',b/'response.png'),('e　正式版 · 青色候选',overlay),last],foot)
  save(panel,k+'_拓展')
  print(k,flush=True)
 def vessel():

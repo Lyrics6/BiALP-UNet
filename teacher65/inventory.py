@@ -51,7 +51,7 @@ def audit():
   if r['role']=='lesion_test':m[r['sha256']]=(P(r['image_path']).stem,P(r['image_path']).read_bytes())
  for r in J('stage6/experiments651/training.json'):
   assert r['photo'] in m
-  add('IDRiD','seg_'+r['key'],r['photo'],'6.5.1视盘轮廓训练')
+  add('IDRiD','seg_'+r['key'],r['photo'],'正式版视盘轮廓训练')
  audit=[]
  keys=list(bank)
  ar=np.stack([v[1] for v in bank.values()])
@@ -83,7 +83,7 @@ def audit():
  for r in J('stage6/experiments62/split.json')+J('stage6/experiments64/records.json'):
   ds='RFMiD' if r['role'].startswith('normal') else r['key'].split('_')[0]
   add(ds,r['key'],r['digest'],r['role'])
-  if r['key'] in weak:add(ds,r['key'],r['digest'],'6.5增训')
+  if r['key'] in weak:add(ds,r['key'],r['digest'],'补检增训')
  for ds,pat,prefix in [('HRF','*all retina*zip','images/'),('DRIVE','*血管抽取*zip','')]:
   z=zip1(pat)
   for n in z.namelist():

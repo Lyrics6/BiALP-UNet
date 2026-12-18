@@ -15,8 +15,8 @@ def main():
    assert abs(float(bcd[key])-J(W/'逐图'/k/'scores.json')[key])<1e-10
   pairs.append(dict(image=k,disc_fp65=joint['od_fp'],disc_fp651=bcd['od_fp'],total_fp_removed=bcd['removed_fp'],tp_removed=bcd['removed_tp'],dice65=joint['dice'],dice651=bcd['dice']))
  write('05_视盘误报与整图对照.csv',pairs)
- p=header('6.5.1   /   BCD','拓展任务　|　用视盘轮廓减少误报','按视盘内误报像素数选取原版最高的三张。青线为人工视盘边界，粉色为误报。白色亮区以原图为准。')
- for j,name in enumerate(['老师图号','原图局部','6.5 均衡融合','6.5.1 视盘保护','盘内误报减少']):
+ p=header('正式版   /   BCD','拓展任务　|　用视盘轮廓减少误报','按视盘内误报像素数选取保护前最高的三张。青线为人工视盘边界，粉色为误报。白色亮区以原图为准。')
+ for j,name in enumerate(['老师图号','原图局部','视盘保护前','正式版 视盘保护','盘内误报减少']):
   txt(p,[80,480,1020,1550,2010][j],200,name,34,mint,True)
  for j,a in enumerate(J(here/'gallery.json')[:3]):
   k=a['id'];x=a['l'];y=a['t'];h=a['height'];w=a['width'];row=273+j*312

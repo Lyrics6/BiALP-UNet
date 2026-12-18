@@ -1,4 +1,4 @@
-"""Run locally from a frozen stage 6.5 result (original masks remain unchanged)."""
+"""Run locally from a frozen intermediate result (original masks remain unchanged)."""
 import argparse,sys,subprocess
 from pathlib import Path
 import os
@@ -10,7 +10,7 @@ sys.path.insert(0,str(D.parent/'experiments65'))
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--image',type=Path,required=True)
-    p.add_argument('--upstream',type=Path,help='Optional existing 6.5 output including base56')
+    p.add_argument('--upstream',type=Path,help='Optional existing intermediate output including base56')
     p.add_argument('--output',type=Path,required=True)
     p.add_argument('--arm',choices=ARMS,default='BCD')
     args=p.parse_args()
@@ -25,7 +25,7 @@ def main():
         for f in photos:
             subprocess.run([sys.executable,'-B','-X','utf8',str(Path(__file__).resolve()),'--image',str(f),'--output',str(out/f.stem),'--arm',args.arm],check=True)
         return
-    up=args.upstream.resolve(strict=True) if args.upstream else out/'upstream65'
+    up=args.upstream.resolve(strict=True) if args.upstream else out/'intermediate'
     os.chdir(ROOT)
     if args.upstream is None:
         subprocess.run([sys.executable,'-B','-X','utf8',str(D.parent/'experiments65/run_image.py'),'--image',str(img),'--output',str(up)],check=True)
@@ -52,7 +52,7 @@ def main():
     refined=apply(load_od(),raw,previous['centers'],heat,old,joint,args.arm)
     out.mkdir(exist_ok=True,parents=True)
     Image.fromarray(np.uint8(refined)*255).save(out/('stage651_'+args.arm+'.png'))
-    stats=dict(version='6.5.1',source=info['source'],arm=args.arm,fold=fold,base=int(joint.sum()),kept=int(refined.sum()),removed=int(joint.sum()-refined.sum()))
+    stats=dict(version='正式版',source=info['source'],arm=args.arm,fold=fold,base=int(joint.sum()),kept=int(refined.sum()),removed=int(joint.sum()-refined.sum()))
     (out/'result.json').write_text(json.dumps(stats,indent=2))
     print(stats)
 if __name__=='__main__':main()

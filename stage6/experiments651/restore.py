@@ -1,4 +1,4 @@
-"""Restore 6.5 masks without modifying any of its artifacts."""
+"""Restore pre-protection masks without modifying any of its artifacts."""
 import sys,os
 from pathlib import Path
 HERE=Path(__file__).resolve().parent

@@ -1,4 +1,4 @@
-"""Use unchanged 6.2 through 6.5 runtime with the saved 5.6 intermediate results."""
+"""Use unchanged upstream runtime with the saved 5.6 intermediate results."""
 from pathlib import Path
 import sys,os,time,gc
 R=Path(__file__).resolve().parent

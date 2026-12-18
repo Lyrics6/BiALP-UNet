@@ -19,7 +19,7 @@ def write(f,rs):
 def mask(f):
     with Image.open(f) as im:return np.array(im.convert('L'))>0
 def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
-teachers=rows(L/'06_历史6.5基线.csv')
+teachers=rows(L/'06_视盘保护前基线.csv')
 records=[dict(key=r['image'],role='IDRiD',fold=0,image='retina_centers/data/idrid/images/'+r['image']+'.jpg',digest=r['source'],label=r['label']) for r in teachers]+[r for r in read(Q/'records.json') if r['role']!='cal']
 assert len(records)==len(set(r['digest'] for r in records))==227
 def files(r):

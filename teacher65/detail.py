@@ -35,7 +35,7 @@ def draw(r):
  paint(g,gt,[255,200,58]);paint(p,pred,[60,251,225])
  for c,m in [([50,251,191],gt&pred),([255,177,35],gt&~pred),([255,69,153],pred&~gt)]:paint(a,m,c)
  ImageDraw.Draw(orig).rectangle(box,outline='#74fcde',width=20)
- panel=header(k,'病灶局部放大　|　'+labels[t]+'示例','从已核验的标注中挑选局部重合较好的区域。以人工标注命名，预测使用 6.5.1 B+C+D的四类病灶并集。')
+ panel=header(k,'病灶局部放大　|　'+labels[t]+'示例','从已核验的标注中挑选局部重合较好的区域。以人工标注命名，预测使用 正式版的四类病灶并集。')
  for i,(title,im) in enumerate([('原图局部',raw),('人工标注',g),('模型预测',p),('像素对照',a)]):
   txt(panel,56+i*580,230,title,35,white,True);paste(panel,Image.fromarray(im),56+i*580,298,550,550)
  paste(panel,orig,54,895,530,396)

@@ -13,7 +13,7 @@ folds.to_csv(D/'folds.csv',index=False,encoding='utf-8-sig')
 tr=''
 for z in arms:
     name=z['方案']
-    tr+=f"""<tr class="{'main' if name=='BCD' else ''}"><td>{'6.5' if name=='joint' else name}</td><td>{z['视盘误报减少率']:.2%}</td><td>{z['老师Dice']:.4f}</td><td>{z['TJDR Dice']:.4f}</td><td>{z['DDR Dice']:.4f}</td><td>{z['TJDR少命中块数']} / {z['DDR少命中块数']}</td><td>{z['TJDR误删像素']} / {z['DDR误删像素']}</td></tr>"""
+    tr+=f"""<tr class="{'main' if name=='BCD' else ''}"><td>{'保护前' if name=='joint' else name}</td><td>{z['视盘误报减少率']:.2%}</td><td>{z['老师Dice']:.4f}</td><td>{z['TJDR Dice']:.4f}</td><td>{z['DDR Dice']:.4f}</td><td>{z['TJDR少命中块数']} / {z['DDR少命中块数']}</td><td>{z['TJDR误删像素']} / {z['DDR误删像素']}</td></tr>"""
 cases=read(D/'gallery.json')
 for z in cases:
     assert (L/'逐图'/z['id']/'centers.jpg').exists()

@@ -45,7 +45,7 @@ def run(k):
  else:assert J(path/'extra081/result.json')['source']==r['source']
  shutil.copyfile(official,b/'stage651_BCD.png')
  pred=refined
- row=dict(version='6.5.1',arm='BCD',image=k,label=match.get(k,''),method=r['method'],prediction=int(pred.sum()),od_error=float(coord[k]['proposals_od']),fovea_error=float(coord[k]['proposals_fovea']),source=r['source'])
+ row=dict(version='正式版',arm='BCD',image=k,label=match.get(k,''),method=r['method'],prediction=int(pred.sum()),od_error=float(coord[k]['proposals_od']),fovea_error=float(coord[k]['proposals_fovea']),source=r['source'])
  if k in match:
   alt=next(F.rglob(match[k]+'.jpg'))
   x=cv2.imdecode(np.fromfile(src,'u1'),1);y=cv2.imdecode(np.fromfile(alt,'u1'),1)

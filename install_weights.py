@@ -22,7 +22,7 @@ def main():
         raise ValueError('Unexpected weight archive SHA-256')
     disc = ROOT / 'stage6/experiments651/disc.pt'
     if not disc.is_file() or digest(disc) != 'b53d14b43538877dee053c5936abf73a975d48e6b25e384ee81a7d600bf65e76':
-        raise ValueError('Missing or altered 6.5.1 disc.pt in the checkout')
+        raise ValueError('Missing or altered disc.pt in the checkout')
     needed = {}
     for k, expected in manifest.items():
         dst = (ROOT / k).resolve()
@@ -51,7 +51,7 @@ def main():
                     tmp.rename(dst)
                 finally:
                     tmp.unlink(missing_ok=True)
-    print(f'Installed {len(needed)}, verified {len(manifest)} upstream assets + 6.5.1 disc.pt')
+    print(f'Installed {len(needed)}, verified {len(manifest)} upstream assets + disc.pt')
 
 if __name__ == '__main__':
     main()
