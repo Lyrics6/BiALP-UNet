@@ -1,6 +1,6 @@
 {
   "version": "6.5.1",
-  "name": "RetinaCoPCA",
+  "name": "RetinaPCA-UNet",
   "arm": "BCD",
   "status": "confirmed_final",
   "entry": "run_image.py",
