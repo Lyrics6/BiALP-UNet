@@ -2,7 +2,7 @@ from panels import *
 labels={'HE':'出血','EX':'硬性渗出','MA':'微动脉瘤','SE':'软性渗出'}
 def find(k):
  b=W/'逐图'/k
- pred=mask(b/'stage65_joint.png')
+ pred=mask(b/'stage651_BCD.png')
  gt,cats=getGT(k,pred.shape)
  def isum(m,side):
   q=cv2.integral(m.astype('uint8'),sdepth=cv2.CV_32S)
@@ -27,7 +27,7 @@ def draw(r):
  k=r['image'];t=r['kind'];b=W/'逐图'/k
  x,y,s=r['x'],r['y'],r['width']
  orig=Image.open(b/'original.jpg').convert('RGB');box=x,y,x+s,y+s
- raw=np.array(orig.crop(box));gt=mask(b/'annotation.png')[y:y+s,x:x+s];pred=mask(b/'stage65_joint.png')[y:y+s,x:x+s]
+ raw=np.array(orig.crop(box));gt=mask(b/'annotation.png')[y:y+s,x:x+s];pred=mask(b/'stage651_BCD.png')[y:y+s,x:x+s]
  assert abs(2*(gt&pred).sum()/(gt.sum()+pred.sum())-r['crop_Dice'])<1e-8
  g=raw.copy();p=raw.copy();a=raw.copy()
  def paint(img,m,col):
@@ -35,7 +35,7 @@ def draw(r):
  paint(g,gt,[255,200,58]);paint(p,pred,[60,251,225])
  for c,m in [([50,251,191],gt&pred),([255,177,35],gt&~pred),([255,69,153],pred&~gt)]:paint(a,m,c)
  ImageDraw.Draw(orig).rectangle(box,outline='#74fcde',width=20)
- panel=header(k,'病灶局部放大　|　'+labels[t]+'示例','从已核验的标注中挑选局部重合较好的区域。以人工标注命名，预测使用 6.5 均衡融合版的四类病灶并集。')
+ panel=header(k,'病灶局部放大　|　'+labels[t]+'示例','从已核验的标注中挑选局部重合较好的区域。以人工标注命名，预测使用 6.5.1 B+C+D的四类病灶并集。')
  for i,(title,im) in enumerate([('原图局部',raw),('人工标注',g),('模型预测',p),('像素对照',a)]):
   txt(panel,56+i*580,230,title,35,white,True);paste(panel,Image.fromarray(im),56+i*580,298,550,550)
  paste(panel,orig,54,895,530,396)
@@ -46,7 +46,7 @@ def draw(r):
  save(panel,k+'_'+t+'_局部')
 if __name__=='__main__':
  import time
- folder=D/'centered';folder.mkdir(exist_ok=True)
+ folder=D/'centered651';folder.mkdir(exist_ok=True)
  for iteration in range(1200):
   for k in match:
    if not (W/'逐图'/k/'scores.json').exists() or (folder/(k+'.json')).exists():continue

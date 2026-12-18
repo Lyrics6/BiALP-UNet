@@ -43,14 +43,14 @@ def marks(src,k):
 def card(k):
  b=W/'逐图'/k
  s=J(b/'scores.json')
- if (A/(k+'_拓展.jpg')).exists():return
+ if s.get('version')!='6.5.1':raise ValueError(k)
  im=Image.open(b/'original.jpg').convert('RGB');marked=marks(im,k)
  panel=grid(k,'基础任务　|　双中心定位与眼底预处理','青色圆圈为预测点，黄色十字为人工点。两点确定方向、旋转、缩放和平移，随后在有效视野内统一颜色。',
  [('a　固定参考图 · DRIVE 24',P('basic_v6/reference/reference.png')),('b　老师原图与双中心',marked),('c　空域对齐',b/'aligned.png'),('d　颜色归一化',b/'normalized.png'),('e　血管分割',b/'vessel_mask.png'),('f　保护病灶后填充血管',b/'filled.png')],
  '视盘中心误差 %.2f px　　 黄斑中心误差 %.2f px　　 两项误差均在原图上计算。白色血管中仅有通过修复检查的部分参与填充。'%(s['od_error'],s['fovea_error']))
  save(panel,k+'_基础')
  marked.thumbnail((1920,1300));marked.save(b/'centers.jpg',quality=94)
- pred=mask(b/'stage65_joint.png');x=np.array(im)
+ pred=mask(b/'stage651_BCD.png');x=np.array(im)
  def blend(m,c):
   # Line visibility in projections at reduced size. All scores use the untouched original masks.
   x[m]=np.uint8(.28*x[m]+.72*np.array(c))
@@ -65,10 +65,10 @@ def card(k):
   foot='Dice %.4f　　 像素召回率 %.2f%%　　 精确率 %.2f%%　　 标注块命中 %d / %d　　 数值按原图掩膜计算，单图效果仅供展示。'%(s['dice'],s['recall']*100,s['precision']*100,s['hit'],s['blocks'])
  else:
   note='困难定位示例。未配对病灶标注，仅展示候选区域。此图与公开分割集的 IDRiD_81 属于不同编号体系。'
-  last=('f　最终二值候选掩膜',b/'stage65_joint.png')
+  last=('f　最终二值候选掩膜',b/'stage651_BCD.png')
   foot='本图可以讨论定位纠偏和正常结构响应。残差高亮只表示与估计背景不同，图中候选区域未经病灶真值核验。'
- panel=grid(k,'拓展任务　|　正常背景重建与病灶检测',note,
- [('a　老师原图',im),('b　血管填充后',b/'filled.png'),('c　自适应 PCA 背景',b/'background.png'),('d　PCA 异常响应',b/'response.png'),('e　6.5 均衡融合 · 青色候选',overlay),last],foot)
+ panel=grid(k,'拓展任务　|　正常背景重建与视盘误报抑制',note,
+ [('a　老师原图',im),('b　血管填充后',b/'filled.png'),('c　自适应 PCA 背景',b/'background.png'),('d　PCA 异常响应',b/'response.png'),('e　6.5.1 B+C+D · 青色候选',overlay),last],foot)
  save(panel,k+'_拓展')
  print(k,flush=True)
 def vessel():

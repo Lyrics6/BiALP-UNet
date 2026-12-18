@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.5.1　视盘误报与病灶保护</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:24px;background:#0b1723;color:#e7edf4;font:16px/1.65 system-ui,sans-serif}small,a,strong{color:#78decd}h1,h2,p{margin:10px 0}h1{font-size:clamp(23px,4vw,34px)}nav,header{display:flex;gap:14px;align-items:center;flex-wrap:wrap}select,button{border:1px solid #435565;background:#1c3546;color:#fff;border-radius:6px;font:inherit;padding:4px 10px;cursor:pointer}main{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}figure{margin:0;background:#162838;padding:12px;border-radius:12px}figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}.crop{overflow:hidden;position:relative;width:100%;background:black}img{position:absolute;top:0;left:0}.over{width:100%}.off .over,.crop:hover .over{display:none}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:7px 10px;border-bottom:1px solid #304352}th:first-child,td:first-child{text-align:left}.main{background:#134345;color:#99ffdf;font-weight:bold}.scroll{overflow:auto}p{color:#cfdae6}nav{margin:18px 0}section{border-top:1px solid #355064;padding-top:16px;margin-top:20px}@media(max-width:620px){body{padding:12px}main{grid-template-columns:1fr}}
+</style>
+<small>RetinaCoPCA　/　6.5.1　/　视盘误报复核</small>
+<h1>保住已命中的病灶，减少视盘里的误报</h1>
+<p>采用 <strong>B+C+D</strong> 后，15 张课堂配对图中的视盘内误报由 285,823 降至 73,077 像素，减少 <strong>74.43%</strong>。全图误报减少 4.31%。三组病灶数据共保留原有 7,554 块命中，仍有 4 块的覆盖面积略有减少。</p>
+<nav><label>图号 <select id="photo"></select></label><label>比较方案 <select id="variant"></select></label><button id="toggle">查看定位图</button></nav>
+<header><span style="color:#3cf0fc">○ 人工视盘边界</span><span style="color:#ff6298">■ 误报</span><span style="color:#35ff9d">■ 命中</span><span style="color:#ffac41">■ 漏检</span></header>
+<main id="duo"></main>
+<p id="delta"></p>
+<section><h2>四个模块怎样影响结果</h2>
+<p>A 按双中心距离估计圆区。B 用 U-Net 预测实际轮廓。C 在内侧严格筛选，在边缘逐渐放宽。D 保护上游已有的预测及高置信度候选，单独使用时没有待撤销的抑制动作。</p>
+<p>单用 B 对课堂图的视盘误报抑制很强，代价是 DDR 上两块出血从命中变为完全漏检。四项全开时，A 扩大了抑制区，TJDR 217 的一块硬性渗出由 230 个命中像素降至 0。B+C+D 在全部组中保留原有命中，同时提高病灶 Dice。</p>
+<div class="scroll"><table><thead><tr><th>方案</th><th>盘内误报减少</th><th>课堂 Dice</th><th>TJDR Dice</th><th>DDR Dice</th><th>新增漏检块</th><th>误删像素</th></tr></thead><tbody>TABLE_ROWS</tbody></table></div>
+<p>后两列顺序均为 TJDR / DDR。15 张课堂图的所有方案均未误删标注病灶像素。盘内误报只在有人工视盘轮廓的课堂图上统计。表中 Dice 是病灶并集的逐图均值，DDR 合并 84 和 20 张。正常图 RFMiD 共 48 张，平均误报面积占比从 0.3319% 降至 0.3288%。</p>
+<p>本轮保留 6.5 的 TJDR 五折留出预测，视盘网络用 54 张独立编号的 IDRiD 视盘训练图拟合。各组均用于开发回查和选择方案，未证明患者级独立。</p>
+<a href="README.md">实验说明</a>　<a href="方案对比.csv">全部组合</a>　<a href="photos.csv">逐图统计</a>　<a href="affected_blocks.csv">受影响的标注块</a>　<a href="BCD/">候选掩膜</a>
+</section>
+<script>
+const examples=GALLERY_DATA;
+const pic=document.getElementById('photo'),arm=document.getElementById('variant'),box=document.getElementById('duo');
+examples.forEach((x,i)=>pic.add(new Option(x.id,i)));
+Object.keys(examples[0].m).forEach(a=>arm.add(new Option(a==='joint'?'6.5':a,a)));arm.value='BCD';
+function draw(){
+ const v=examples[+pic.value],q=arm.value;
+ box.replaceChildren();
+ for(const a of ['joint',q]){
+ const fig=document.createElement('figure');
+ fig.innerHTML='<figcaption><b>'+(a==='joint'?'6.5 原版':a)+'</b><span>盘内误报 '+v.m[a].toLocaleString()+' px</span></figcaption><div class="crop" style="aspect-ratio:'+v.width+'/'+v.height+'"><img alt="视盘定位局部" src="../../teacher65/展示结果/逐图/'+v.id+'/centers.jpg" style="width:'+100*v.w/v.width+'%;left:'+(-100*v.l/v.width)+'%;top:'+(-100*v.t/v.height)+'%"><img class="over" alt="误报对照" src="gallery/'+v.id+'_'+a+'.png"></div>';
+ box.append(fig)}
+ document.getElementById('delta').textContent=v.m.joint?'本图视盘内误报减少 '+((1-v.m[q]/v.m.joint)*100).toFixed(2)+'%。':'原版在这张图的视盘内没有误报。';
+}
+pic.onchange=arm.onchange=draw;
+document.getElementById('toggle').onclick=function(){this.textContent=box.classList.toggle('off')?'恢复叠加':'查看定位图'};draw();
+</script></html>

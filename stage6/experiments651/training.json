@@ -1,0 +1,596 @@
+[
+ {
+  "key": "IDRiD_01",
+  "photo": "05bf31a076f4ff03875eb5050e6116db9d7b2dd8a8bdb356c60a3fc94343a304",
+  "mask": "11188e651cfb526aab86ef6c0ad3caa3a176dd04a6b27458378c902ff5b198b2",
+  "box": [
+   2997,
+   1129,
+   495,
+   549
+  ]
+ },
+ {
+  "key": "IDRiD_02",
+  "photo": "2a5d305ab8414ec0c23316ff3d2eb8d82c02292d1ea1b7a8ebc4bd8080d47483",
+  "mask": "c8d41433210712db0c55b5ea8537f43ee1d7a770abad0f703e7ac82639ba5b71",
+  "box": [
+   487,
+   996,
+   472,
+   535
+  ]
+ },
+ {
+  "key": "IDRiD_03",
+  "photo": "092d05e8bb47568b511d896dd8ec79dccf9f5dd53bcb8d3ce5ec1a6c38d3e1b3",
+  "mask": "315e5f85daca6ef1c105216be28964c914a679d296f1e14481248f7d18bb3fb9",
+  "box": [
+   404,
+   1131,
+   574,
+   533
+  ]
+ },
+ {
+  "key": "IDRiD_04",
+  "photo": "53b09237d1451c5d1723912fe3dc4f3e0dd7a641075cde8d239c161544afa2e4",
+  "mask": "cbe6e02b5ef04723a0e2f441ed3ab80c1ce2327e09ad5a427d9eaf965a4100c1",
+  "box": [
+   1742,
+   537,
+   501,
+   469
+  ]
+ },
+ {
+  "key": "IDRiD_05",
+  "photo": "2eab1ecded5db3def808c5ffa3af427e999b21c146b6e001c3bf76d10be2bd9f",
+  "mask": "5049bd0d570f0b94ced1de5d0f30cd6622fde559e4f535d27da1d322eb8dec4b",
+  "box": [
+   2704,
+   1096,
+   495,
+   563
+  ]
+ },
+ {
+  "key": "IDRiD_06",
+  "photo": "c37758a3ed81029a8c7ff778d96b3c6f030909588e08885c3f6b3b0ff8f3049f",
+  "mask": "88ca97998326415a7f890b0b2ff7e852e7e3c6f5517e8cadc333aa463854f2ce",
+  "box": [
+   2593,
+   1039,
+   536,
+   639
+  ]
+ },
+ {
+  "key": "IDRiD_07",
+  "photo": "631f421fc77803cc3195d68a0a877e3b9c014ad5a786cd8170f1e7dda898b247",
+  "mask": "e14ed2c4aa52c795d7b7227bed56542576b8f3929dd5ecad7d298b2f12fff8c7",
+  "box": [
+   2884,
+   1389,
+   472,
+   553
+  ]
+ },
+ {
+  "key": "IDRiD_08",
+  "photo": "bf6b34890e56ec370d4f9629a18aff71e8827f0f516713c3e21e46dbb446ed40",
+  "mask": "c7183a31957c4c62f852cb68580872cff6df33c4bf541959b723c48ffc2d3215",
+  "box": [
+   2846,
+   1190,
+   453,
+   588
+  ]
+ },
+ {
+  "key": "IDRiD_09",
+  "photo": "98868c89d6433381475d249f0604e66d1d5384855ab08682687b747aa337dc15",
+  "mask": "127c89a2560c165f757ce2247ca68b3b55d55e204c361fe91a1f79b0eba47e71",
+  "box": [
+   2892,
+   980,
+   545,
+   619
+  ]
+ },
+ {
+  "key": "IDRiD_10",
+  "photo": "b4bc1b1242fd9c24c3c1ffa228b0b0811dd43d72bf56be08e16b58f80ded59f3",
+  "mask": "efc2440b1a695bab0ef0a01f22cd473605c88ea7bb79b62e699631c9eeb6ba7b",
+  "box": [
+   313,
+   663,
+   505,
+   585
+  ]
+ },
+ {
+  "key": "IDRiD_11",
+  "photo": "3f2c15de0deb18dc1a26823ab06db56a4b7688f1d1523d91f59e76422243422c",
+  "mask": "35c7e5cc04c177398ee89ed59c9f5e0ad4e10876c840fac402781c05c27b4e4c",
+  "box": [
+   613,
+   1275,
+   482,
+   527
+  ]
+ },
+ {
+  "key": "IDRiD_12",
+  "photo": "66f0649ad4941ba5b77fbec1d03247634c170a0a9bd3ad82f355988ea09a4a3b",
+  "mask": "df9520c57312b8a956350a5ebd18f9e2b025e610f39311eb8ce8811cbca29bae",
+  "box": [
+   806,
+   1143,
+   621,
+   684
+  ]
+ },
+ {
+  "key": "IDRiD_13",
+  "photo": "8090db95c92ca4ec1c0bd078da7710760ef344e84ab73cc1d3c5800407469a49",
+  "mask": "a77bf8109f7fb1d1e5c05547d20a2013e13c425cdc472f408e206057ddff647c",
+  "box": [
+   2586,
+   1112,
+   509,
+   547
+  ]
+ },
+ {
+  "key": "IDRiD_14",
+  "photo": "51a5953b50f82323ad53b7bc86acfed4820117e4ac49731666d7e441f326958f",
+  "mask": "13103e8177e260543fc5a4c7787fe8f9dd7efcddeb2cef078b62374f6050f126",
+  "box": [
+   807,
+   993,
+   506,
+   572
+  ]
+ },
+ {
+  "key": "IDRiD_15",
+  "photo": "e46f4f5ce343e84a2abaf7d5ab9952b6aaf3a6c3c650a8f8784da82434f621a1",
+  "mask": "5c98a2dc8ff26390c8e9e1eca719fe131acb404d6d6611104c75dd135691e44c",
+  "box": [
+   2615,
+   1197,
+   579,
+   614
+  ]
+ },
+ {
+  "key": "IDRiD_16",
+  "photo": "2b16adf861a1db1c98818ab24bf461a6d703576fac542c5aedbb6e1cc0c824ee",
+  "mask": "b1688fbf9ebeb26f268601f9276178b6dc27a97da1738b9b820aafb998f921f5",
+  "box": [
+   1025,
+   913,
+   598,
+   591
+  ]
+ },
+ {
+  "key": "IDRiD_17",
+  "photo": "9d2e8b139a4684afc40c5a2bd12f137d606091950999d666178c7c02b6bc5fdb",
+  "mask": "0ffa19a7ae0ecf77830cdf470753beb3a381c06eeb05223f95c33c0c38132859",
+  "box": [
+   2681,
+   1171,
+   467,
+   556
+  ]
+ },
+ {
+  "key": "IDRiD_18",
+  "photo": "bd2eb3f1f286a215e537c4911c7888e9b63ad5ad39dbdefbd83459663673c399",
+  "mask": "313f6bbc05e21264d1a823e982229d9f3b622f329b3fab17ba92cd08eeac46fe",
+  "box": [
+   2683,
+   1149,
+   510,
+   553
+  ]
+ },
+ {
+  "key": "IDRiD_19",
+  "photo": "7d345f1b8de913c4b2b033a20d3325c79dd260a5e00ff7f7ace2d3f8d2728e9b",
+  "mask": "8b0f58c5da3dc3e8cb5c21304b89bb08c83df4fd7b8a3620afae40bffe97c45c",
+  "box": [
+   2711,
+   1093,
+   506,
+   565
+  ]
+ },
+ {
+  "key": "IDRiD_20",
+  "photo": "91f32df9737093ea17f3091b73d9651ca57ec46fa4620b4d02d46c77020320f4",
+  "mask": "ca5956e2028e6aa7d1dbb1f78e4058fda4926994e01b1106ac6c17923078c0a1",
+  "box": [
+   2470,
+   1230,
+   575,
+   580
+  ]
+ },
+ {
+  "key": "IDRiD_21",
+  "photo": "0702582365f34aed5a83bf755926d206a7ea09a4bd18b1ac918593015d604857",
+  "mask": "b8bc3ce0af291530b9a667a710a4f0268546801bcf4da8e48389bc81e77eabc4",
+  "box": [
+   575,
+   1122,
+   573,
+   583
+  ]
+ },
+ {
+  "key": "IDRiD_22",
+  "photo": "d804e9b2e60671cef4740d0aaeeaa7bc13d301805b3b720c0189cdc18b910604",
+  "mask": "0705748a4512030a37d8dcadd072d55b73619db81e125cca19f970c9ecde09e2",
+  "box": [
+   2664,
+   1326,
+   466,
+   522
+  ]
+ },
+ {
+  "key": "IDRiD_23",
+  "photo": "4f1dd478974cdf02ddc3944baf642e28b4c85200922fc457830b20087d1a8a11",
+  "mask": "068ef4622ae811a53b0099d6afbc254a7392584aaca80b70b86bc6877276f51f",
+  "box": [
+   2462,
+   1162,
+   549,
+   512
+  ]
+ },
+ {
+  "key": "IDRiD_24",
+  "photo": "2b147aa1efd4cc7c27cca084fc93637f4cb47fc0af804a076ab5b43f37fce35c",
+  "mask": "7385a200331438f26b71f3e7d3fa2cbe9d81604458f60da4951b2a4a976257d8",
+  "box": [
+   963,
+   1084,
+   524,
+   500
+  ]
+ },
+ {
+  "key": "IDRiD_25",
+  "photo": "0ff2c5d1ef99922c9dd66139e75144abbb3a4ff01bfc3e6e349a41473acb8133",
+  "mask": "a2bd632ec2cd9aaae915649a744726dd167a9cbfbe5ef5af4bd3153cd9e133d4",
+  "box": [
+   870,
+   1098,
+   456,
+   529
+  ]
+ },
+ {
+  "key": "IDRiD_26",
+  "photo": "02958b03aa9fdc1f03fa337a2fc6ee6b3bc828f887181bc3d0877e7d4f2750bf",
+  "mask": "172e9814a50b136b54b04c323aaa2dc62d26e7303cc04fb2ead785ad5ea99e93",
+  "box": [
+   759,
+   1079,
+   531,
+   555
+  ]
+ },
+ {
+  "key": "IDRiD_27",
+  "photo": "d802fb3bbcf64d083aa24de9396b2af5323f49bfedf438ab9c1e6618c592b797",
+  "mask": "784505430a0898cfd982ee8f5d81210e5cbfbe27b18f8343b6cc942583c068e2",
+  "box": [
+   3008,
+   1154,
+   499,
+   512
+  ]
+ },
+ {
+  "key": "IDRiD_28",
+  "photo": "7aa26e41e13bae3ecaed64ed1dd230e1d778f27ce15d0a4ec1f3ce58d76a1896",
+  "mask": "d5db8c0acdc860b478b1bccd986078c3d20a0538b5a23e3cb933a6754aa41661",
+  "box": [
+   950,
+   1179,
+   514,
+   549
+  ]
+ },
+ {
+  "key": "IDRiD_29",
+  "photo": "155730cad469d3a5aa384d807bc5d61c07860f99641135038974b30f63976007",
+  "mask": "039b5234b037b87b9a14e61640c74900eed011262b893738dd9b5d117f68ffe8",
+  "box": [
+   839,
+   1073,
+   499,
+   615
+  ]
+ },
+ {
+  "key": "IDRiD_30",
+  "photo": "e79b5063d3c92967845890802c967e6bfc3a50f79c4a12fad33154a158be7089",
+  "mask": "5eaf640556163de11d29b0526a05184fea90bcda40eb7a5c00c5fe6745824841",
+  "box": [
+   2724,
+   1356,
+   466,
+   530
+  ]
+ },
+ {
+  "key": "IDRiD_31",
+  "photo": "93e151a2ba670026088863672322e3654a067c6959e45335c8fc4b254f56962a",
+  "mask": "9078396e7562de3e40fb5dad4b2e3a0a09b2552c82e3858b6b00af5ff6e776ce",
+  "box": [
+   898,
+   1055,
+   443,
+   481
+  ]
+ },
+ {
+  "key": "IDRiD_32",
+  "photo": "1024a3a1185868253c538165119c08ff3458d4c73f6a22bd62f1f41e8409ea68",
+  "mask": "c116283776b5bda740d20aefe433048974dfde62e87f32292d369ff86becd6ab",
+  "box": [
+   894,
+   1170,
+   483,
+   565
+  ]
+ },
+ {
+  "key": "IDRiD_33",
+  "photo": "ca59f4209ca91f36c06a5f458f68b428e3a7191f1895bbef967380bc8c6db5d9",
+  "mask": "2af81119223bd892d0a3e7f1a37bdeadb1150391e668eacd81d3e712685f0691",
+  "box": [
+   855,
+   1180,
+   517,
+   576
+  ]
+ },
+ {
+  "key": "IDRiD_34",
+  "photo": "96ae3515483efe649c46dab7bc67c96da42b1fd0a217f62db034c56caa1466f7",
+  "mask": "46bbe5beeb6bedb843d0ed3ba4ae612e11271e0245c42657e86764ad6fbad0e9",
+  "box": [
+   2642,
+   1100,
+   485,
+   486
+  ]
+ },
+ {
+  "key": "IDRiD_35",
+  "photo": "8edcc768e6b644b7ffbd6cd893a44a94562b0f6823779ee84d37fbd890de87a1",
+  "mask": "998233b9391c9b4176ce47ae23a090e2ef6d1084a9aaf2fe1aecf43b2128cdc0",
+  "box": [
+   860,
+   1041,
+   450,
+   516
+  ]
+ },
+ {
+  "key": "IDRiD_36",
+  "photo": "9cf46d555b7807d10dd39c165b60395cbe020763bf53f7aa034dfa1a56658b72",
+  "mask": "a0f06ade508b3c4328d4cf387337ce6ca2a2e2310f76a8ef4edb2f6544030d5d",
+  "box": [
+   2654,
+   1231,
+   508,
+   530
+  ]
+ },
+ {
+  "key": "IDRiD_37",
+  "photo": "e8533f62cc9f2e254d10b1f86055829cba06eb01313132895df80f40b0e73152",
+  "mask": "cda61f69f1d2b7048d3e8fe0c17bbf260cbc2fe7441d078d22c0758ae560ce6a",
+  "box": [
+   777,
+   1087,
+   500,
+   540
+  ]
+ },
+ {
+  "key": "IDRiD_38",
+  "photo": "fb967be455657192f28bb0be0e53046584e7c30d75e32782e97b8b0015f205b1",
+  "mask": "a348e180f071cfeb43b89367190703a65ab90a188a06092d7b1ab6aa8d593dfd",
+  "box": [
+   2736,
+   1541,
+   529,
+   598
+  ]
+ },
+ {
+  "key": "IDRiD_39",
+  "photo": "d4aa6e42c11d5a899e1aae22cd3552b1315ab6c795927e9e50a9a0ab7ea0061f",
+  "mask": "e568459ae452766ad4ef02e94dd2f14967d66cd4efae4a66d09e01876de38dc5",
+  "box": [
+   2619,
+   1075,
+   538,
+   594
+  ]
+ },
+ {
+  "key": "IDRiD_40",
+  "photo": "9446a57afe660501cc92ac300bcd388da3d95d88b05c065107d281bd72b04e60",
+  "mask": "373cd32d911245a24c9da0cc61f9654c14780d4b51cd15d013e7b7598dbf451e",
+  "box": [
+   804,
+   915,
+   577,
+   613
+  ]
+ },
+ {
+  "key": "IDRiD_41",
+  "photo": "743f604541f20d0cf96773b25ef05da92e372a4fc71e670f25192b42ef0e9c9b",
+  "mask": "715b06555a0229a813fe41d55be900b4ddbc33b0e4900db66503f3bd6245ab36",
+  "box": [
+   2601,
+   903,
+   499,
+   534
+  ]
+ },
+ {
+  "key": "IDRiD_42",
+  "photo": "1beeeba06b557a85015b4b67c57fe05e47f5fc1219e573f6f73da03ba3c846eb",
+  "mask": "a337742add4d9e5544c4fe9d4e4ae71fa53730e291909d2f6dd6659a1034414e",
+  "box": [
+   787,
+   1202,
+   536,
+   560
+  ]
+ },
+ {
+  "key": "IDRiD_43",
+  "photo": "f32637ebef2a81d8c3d4faae7bf751e47a772303096ca99f2a14cc65fcf37add",
+  "mask": "3651f6376e2314459f88b0dfebd827468dd83a359e3c07a16328993c0fb162aa",
+  "box": [
+   867,
+   1026,
+   502,
+   575
+  ]
+ },
+ {
+  "key": "IDRiD_44",
+  "photo": "462150790fce0ee36140394a23331992aa23dc4cfad6dea1c7dff629312ebcbc",
+  "mask": "97a6658833b18dcfed004d973f0ccd7cef0800a2615b0ea20b5a50d903208a10",
+  "box": [
+   2597,
+   1313,
+   393,
+   416
+  ]
+ },
+ {
+  "key": "IDRiD_45",
+  "photo": "dca43d159202d613a5333dd80fa5de10cb6cff7ab7df6f4214975545d9478c91",
+  "mask": "3bb543cd3b7145d4da1df1f03411c3b8bf93de4872c82ff1cd0f7def6fed476b",
+  "box": [
+   2122,
+   1293,
+   367,
+   409
+  ]
+ },
+ {
+  "key": "IDRiD_46",
+  "photo": "e9f1f1a1a3cab1d5ffa0af7fbbd670000f740649275ce218c387c9851dc0f23e",
+  "mask": "e5aa7eae02a0023ff71560231ea3ce91101b6805a66c8c5ea84a0fc589f28dcc",
+  "box": [
+   2685,
+   1247,
+   458,
+   451
+  ]
+ },
+ {
+  "key": "IDRiD_47",
+  "photo": "a77d9be773fb276e49efabcb739447efbc74d1d4d30c64bcd3cf777946779408",
+  "mask": "b1ed28941ba41d331c0fe519d5789bf8d275ca77d4f135409e76e8acd07ad146",
+  "box": [
+   2412,
+   874,
+   614,
+   661
+  ]
+ },
+ {
+  "key": "IDRiD_48",
+  "photo": "f9dd5269142de3bb2a89afeeeb0d31d4ca7aaeff42dc8e5f1912d20a9d2773cc",
+  "mask": "e0c55fbd1904626018b66294af4b795dc7e411240f7bd022b53f30acf5c7a258",
+  "box": [
+   508,
+   893,
+   494,
+   582
+  ]
+ },
+ {
+  "key": "IDRiD_49",
+  "photo": "136f257eaaefbb3e72d233f6ba190a948ae7aae05bfd538b54cd54a4b58736cd",
+  "mask": "dc749dd4319800897458d067cd980bf06bc5b905a1506eb82a2e9f8df03a3979",
+  "box": [
+   2731,
+   1405,
+   461,
+   491
+  ]
+ },
+ {
+  "key": "IDRiD_50",
+  "photo": "b7dd0f6b58575c3ff2057da599ce3b3161b387b8bf852cf0df0ebfd4f1fe425b",
+  "mask": "b1664732642c45266b32eb883ac24e7cc0e3994707980a08ebdd36a43fbe8321",
+  "box": [
+   672,
+   931,
+   445,
+   515
+  ]
+ },
+ {
+  "key": "IDRiD_51",
+  "photo": "fb74d6654be2cd43ae57f7c8707e62140fc3cffb8b83fa6828c592b01ec3db82",
+  "mask": "0c647f6846f0c621e517cb7128411f0be0dca25f4ddcf009a29fbb50959d8a92",
+  "box": [
+   2793,
+   1420,
+   474,
+   610
+  ]
+ },
+ {
+  "key": "IDRiD_52",
+  "photo": "6ac4b5a8d0257987330991723a3634841b84db36b09c5e0d7acac2b03154a086",
+  "mask": "b5c55af3e9fd09b70937f8fdde53f6887ba21101a0b06b531876d34b393450f9",
+  "box": [
+   808,
+   1040,
+   466,
+   661
+  ]
+ },
+ {
+  "key": "IDRiD_53",
+  "photo": "df12418d62f4831528f774b33227b31baee72e41e4db2da8c580a5c6a1efe1db",
+  "mask": "e2ad024c3a61af7e9c46132e293284f0ce839f01170431cd1ea99232e74e1092",
+  "box": [
+   888,
+   1003,
+   445,
+   529
+  ]
+ },
+ {
+  "key": "IDRiD_54",
+  "photo": "aea8d1b7617951ab2c982a80b1dcd1508e539c6481ac322c00850445701e43f6",
+  "mask": "6d0a5060aa2c29e7d935a84a43a0933b316baf45393ea92a4362a6d1c8555f04",
+  "box": [
+   660,
+   1010,
+   468,
+   520
+  ]
+ }
+]

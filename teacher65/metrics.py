@@ -36,7 +36,16 @@ def run(k):
  shutil.copyfile(up/'basic.json',b/'basic.json')
  shutil.copyfile(src,b/'original.jpg')
  gt,classes=getGT(k,pred.shape)
- row=dict(image=k,label=match.get(k,''),method=r['method'],prediction=int(pred.sum()),od_error=float(coord[k]['proposals_od']),fovea_error=float(coord[k]['proposals_fovea']),source=r['source'])
+ path=P('stage6/experiments651')
+ official=path/'BCD'/(k+'.png') if k in match else path/'extra081/stage651_BCD.png'
+ refined=mask(official)
+ assert refined.shape==pred.shape and not np.any(refined&~pred)
+ if k in match:
+  assert next(x for x in C(path/'predictions.csv') if x['id']==k)['source']==r['source']
+ else:assert J(path/'extra081/result.json')['source']==r['source']
+ shutil.copyfile(official,b/'stage651_BCD.png')
+ pred=refined
+ row=dict(version='6.5.1',arm='BCD',image=k,label=match.get(k,''),method=r['method'],prediction=int(pred.sum()),od_error=float(coord[k]['proposals_od']),fovea_error=float(coord[k]['proposals_fovea']),source=r['source'])
  if k in match:
   alt=next(F.rglob(match[k]+'.jpg'))
   x=cv2.imdecode(np.fromfile(src,'u1'),1);y=cv2.imdecode(np.fromfile(alt,'u1'),1)
@@ -64,7 +73,7 @@ if __name__=='__main__':
   for k in list(match)+['IDRiD_081']:
    if not (D/'result'/k/'result.json').is_file():continue
    file=W/'逐图'/k/'scores.json'
-   row=J(file) if file.exists() else run(k)
+   row=run(k)
    if k in match:out.append(row)
   if out:write('03_老师病灶15张.csv',out)
   if len(out)==15 and (W/'逐图/IDRiD_081/scores.json').exists():break

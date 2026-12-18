@@ -1,4 +1,6 @@
 {
+  "version": "6.5.1",
+  "arm": "BCD",
   "image": "IDRiD_066",
   "label": "IDRiD_71",
   "method": "ensemble",

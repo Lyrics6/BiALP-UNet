@@ -1,3 +1,5 @@
+> 这里记录 6.5 上游实验。当前正式版本为 [6.5.1 B+C+D](../experiments651/README.md)，正式输出为 stage651_BCD.png。
+
 # 6.5 病灶补检实验与版本选择
 
 2026 年 12 月 18 日正式确定 **6.5 均衡融合版（joint）** 为最终版本。取 `stage65_joint.png` 作为正式输出，`stage65_balanced.png` 属于限面积对照。见 [最终版本清单](release/final_joint.json) 和 [全项目总结](../../docs/项目介绍.md)。

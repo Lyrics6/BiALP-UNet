@@ -49,6 +49,9 @@ def audit():
    add('IDRiD','seg_'+r['id'],h,'老师分割图·出血保护'+part)
  for r in J('lesion_extension/heldout_manifest_v2.json')['rows']:
   if r['role']=='lesion_test':m[r['sha256']]=(P(r['image_path']).stem,P(r['image_path']).read_bytes())
+ for r in J('stage6/experiments651/training.json'):
+  assert r['photo'] in m
+  add('IDRiD','seg_'+r['key'],r['photo'],'6.5.1视盘轮廓训练')
  audit=[]
  keys=list(bank)
  ar=np.stack([v[1] for v in bank.values()])
