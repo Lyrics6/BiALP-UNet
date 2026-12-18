@@ -1,0 +1,222 @@
+[
+ {
+  "image_id": "DDR_007-2848-100",
+  "group": "007-2848",
+  "image_path": "lesion_segmentation/images/val/007-2848-100.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-2848-100.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-2848-100.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-2848-100.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-2848-100.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170504094058352",
+  "group": "20170504094058352",
+  "image_path": "lesion_segmentation/images/val/20170504094058352.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170504094058352.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170504094058352.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170504094058352.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170504094058352.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170629163635747",
+  "group": "20170629163635747",
+  "image_path": "lesion_segmentation/images/val/20170629163635747.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170629163635747.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170629163635747.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170629163635747.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170629163635747.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-7232-400",
+  "group": "007-7232",
+  "image_path": "lesion_segmentation/images/val/007-7232-400.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-7232-400.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-7232-400.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-7232-400.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-7232-400.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-7265-400",
+  "group": "007-7265",
+  "image_path": "lesion_segmentation/images/val/007-7265-400.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-7265-400.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-7265-400.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-7265-400.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-7265-400.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-7023-400",
+  "group": "007-7023",
+  "image_path": "lesion_segmentation/images/val/007-7023-400.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-7023-400.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-7023-400.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-7023-400.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-7023-400.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170504113211152",
+  "group": "20170504113211152",
+  "image_path": "lesion_segmentation/images/val/20170504113211152.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170504113211152.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170504113211152.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170504113211152.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170504113211152.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-5956-300",
+  "group": "007-5956",
+  "image_path": "lesion_segmentation/images/val/007-5956-300.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-5956-300.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-5956-300.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-5956-300.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-5956-300.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-6113-300",
+  "group": "007-6113",
+  "image_path": "lesion_segmentation/images/val/007-6113-300.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-6113-300.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-6113-300.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-6113-300.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-6113-300.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170522165643535",
+  "group": "20170522165643535",
+  "image_path": "lesion_segmentation/images/val/20170522165643535.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170522165643535.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170522165643535.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170522165643535.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170522165643535.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170627170652393",
+  "group": "20170627170652393",
+  "image_path": "lesion_segmentation/images/val/20170627170652393.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170627170652393.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170627170652393.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170627170652393.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170627170652393.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-3008-100",
+  "group": "007-3008",
+  "image_path": "lesion_segmentation/images/val/007-3008-100.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-3008-100.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-3008-100.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-3008-100.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-3008-100.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-6260-300",
+  "group": "007-6260",
+  "image_path": "lesion_segmentation/images/val/007-6260-300.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-6260-300.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-6260-300.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-6260-300.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-6260-300.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-7025-400",
+  "group": "007-7025",
+  "image_path": "lesion_segmentation/images/val/007-7025-400.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-7025-400.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-7025-400.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-7025-400.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-7025-400.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170501232731664",
+  "group": "20170501232731664",
+  "image_path": "lesion_segmentation/images/val/20170501232731664.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170501232731664.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170501232731664.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170501232731664.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170501232731664.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170525111826224",
+  "group": "20170525111826224",
+  "image_path": "lesion_segmentation/images/val/20170525111826224.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170525111826224.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170525111826224.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170525111826224.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170525111826224.tif"
+  }
+ },
+ {
+  "image_id": "DDR_007-5854-300",
+  "group": "007-5854",
+  "image_path": "lesion_segmentation/images/val/007-5854-300.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/007-5854-300.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/007-5854-300.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/007-5854-300.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/007-5854-300.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170619165220840",
+  "group": "20170619165220840",
+  "image_path": "lesion_segmentation/images/val/20170619165220840.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170619165220840.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170619165220840.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170619165220840.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170619165220840.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170503161012969",
+  "group": "20170503161012969",
+  "image_path": "lesion_segmentation/images/val/20170503161012969.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170503161012969.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170503161012969.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170503161012969.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170503161012969.tif"
+  }
+ },
+ {
+  "image_id": "DDR_20170502092649506",
+  "group": "20170502092649506",
+  "image_path": "lesion_segmentation/images/val/20170502092649506.jpg",
+  "annotations": {
+   "MA": "lesion_segmentation/annotations/val/MA/20170502092649506.tif",
+   "HE": "lesion_segmentation/annotations/val/HE/20170502092649506.tif",
+   "EX": "lesion_segmentation/annotations/val/EX/20170502092649506.tif",
+   "SE": "lesion_segmentation/annotations/val/SE/20170502092649506.tif"
+  }
+ }
+]

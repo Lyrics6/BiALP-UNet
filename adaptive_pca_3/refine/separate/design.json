@@ -1,0 +1,21 @@
+{
+  "previous": "9b668c6b102d0816a8ca9cd608ec2ca3b27077d989593c2496ecc8d9a1b50936",
+  "code": "28fb9ce25bb6062276212f382c3f1908e42153d90801acca3b9abbad93ddece6",
+  "budgets": [
+    0.00025,
+    0.0005,
+    0.001,
+    0.0015,
+    0.002,
+    0.003
+  ],
+  "thresholds": [
+    1.0179348676204576,
+    0.9535583007037707,
+    0.8771910616755507,
+    0.8259061164856085,
+    0.7866590783596041,
+    0.7270434208512315
+  ],
+  "selection": "highest 80-photo dev Dice for adding compact dark candidates to baseline; reuse threshold without change for both"
+}

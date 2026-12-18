@@ -1,0 +1,22 @@
+{
+ "config": "21d15380598da590177deca47b8d69a62ca1b7302de20adc91521f75e594fa33",
+ "audits": 80,
+ "image_checks": 576,
+ "blocks": 606,
+ "overlap": 0,
+ "files": {
+  "all_sizes.csv": "211866f6cd501c0db85588004755ac93ddc59040f233f32db5729cb10c0f2595",
+  "scores.json": "cef400d722a1a3e9b4345d66ecfe8a8b6df6fb34fdfe36034010de5e143dd489",
+  "combine/scores.json": "4a15abbd3113bb6992a4abc5c8bd679f3a743067796614675b3a2ca4349ce970",
+  "training_audit.csv": "d90b19d8e1ed1c39ce5f740f2ef7c9d6cf309183df507a0ea0228a85505b91d7",
+  "by_fold.csv": "a058e5e35f1c0e6b806e6c40f4a79c1955ed4f85d4538412baab5f0b749e5d76",
+  "photos.csv": "c02249deefaf17b4e72a6f536701e478316e992c2ab04570a4abd180cf10915c",
+  "blocks.csv": "13767a46a390c52789b14c7c292561eae9fba3c23fe855d7200dd40ded0df344",
+  "split.json": "cd52ef3e81aaa00e37f0239227449391ce0fe2b6a81e2d02c481f9f19456724f",
+  "score.py": "c10214313fa740d11e105299f63c39a5319a07a6aaf66837ea7e10a8e2f58b89",
+  "verify.py": "d29b03608966561338f8befcee947c61ba5422f5b22a76278feab2eeb82a5963",
+  "combine.py": "91c2baf75dfd5456b5b003b54360f76370ccbbc1037ca25936bd1db2025661bf",
+  "train.py": "91c1bbf23a42f19e717c40fbaae5295c5d2c47babc3362e59cf8c5a18ce19368",
+  "predict.py": "01cfa39a6ebad07cced3c5d8bf321a2f5a28ad9112d4959983e08597859cc46d"
+ }
+}

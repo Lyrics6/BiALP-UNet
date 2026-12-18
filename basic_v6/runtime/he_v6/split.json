@@ -1,0 +1,362 @@
+{
+  "seed": 20261211,
+  "train": [
+    {
+      "id": "IDRiD_01",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_01.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_01_HE.tif",
+      "sha256": "05bf31a076f4ff03875eb5050e6116db9d7b2dd8a8bdb356c60a3fc94343a304"
+    },
+    {
+      "id": "IDRiD_04",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_04.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_04_HE.tif",
+      "sha256": "53b09237d1451c5d1723912fe3dc4f3e0dd7a641075cde8d239c161544afa2e4"
+    },
+    {
+      "id": "IDRiD_05",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_05.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_05_HE.tif",
+      "sha256": "2eab1ecded5db3def808c5ffa3af427e999b21c146b6e001c3bf76d10be2bd9f"
+    },
+    {
+      "id": "IDRiD_07",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_07.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_07_HE.tif",
+      "sha256": "631f421fc77803cc3195d68a0a877e3b9c014ad5a786cd8170f1e7dda898b247"
+    },
+    {
+      "id": "IDRiD_08",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_08.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_08_HE.tif",
+      "sha256": "bf6b34890e56ec370d4f9629a18aff71e8827f0f516713c3e21e46dbb446ed40"
+    },
+    {
+      "id": "IDRiD_09",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_09.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_09_HE.tif",
+      "sha256": "98868c89d6433381475d249f0604e66d1d5384855ab08682687b747aa337dc15"
+    },
+    {
+      "id": "IDRiD_12",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_12.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_12_HE.tif",
+      "sha256": "66f0649ad4941ba5b77fbec1d03247634c170a0a9bd3ad82f355988ea09a4a3b"
+    },
+    {
+      "id": "IDRiD_13",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_13.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_13_HE.tif",
+      "sha256": "8090db95c92ca4ec1c0bd078da7710760ef344e84ab73cc1d3c5800407469a49"
+    },
+    {
+      "id": "IDRiD_14",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_14.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_14_HE.tif",
+      "sha256": "51a5953b50f82323ad53b7bc86acfed4820117e4ac49731666d7e441f326958f"
+    },
+    {
+      "id": "IDRiD_15",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_15.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_15_HE.tif",
+      "sha256": "e46f4f5ce343e84a2abaf7d5ab9952b6aaf3a6c3c650a8f8784da82434f621a1"
+    },
+    {
+      "id": "IDRiD_16",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_16.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_16_HE.tif",
+      "sha256": "2b16adf861a1db1c98818ab24bf461a6d703576fac542c5aedbb6e1cc0c824ee"
+    },
+    {
+      "id": "IDRiD_18",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_18.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_18_HE.tif",
+      "sha256": "bd2eb3f1f286a215e537c4911c7888e9b63ad5ad39dbdefbd83459663673c399"
+    },
+    {
+      "id": "IDRiD_19",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_19.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_19_HE.tif",
+      "sha256": "7d345f1b8de913c4b2b033a20d3325c79dd260a5e00ff7f7ace2d3f8d2728e9b"
+    },
+    {
+      "id": "IDRiD_20",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_20.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_20_HE.tif",
+      "sha256": "91f32df9737093ea17f3091b73d9651ca57ec46fa4620b4d02d46c77020320f4"
+    },
+    {
+      "id": "IDRiD_22",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_22.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_22_HE.tif",
+      "sha256": "d804e9b2e60671cef4740d0aaeeaa7bc13d301805b3b720c0189cdc18b910604"
+    },
+    {
+      "id": "IDRiD_25",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_25.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_25_HE.tif",
+      "sha256": "0ff2c5d1ef99922c9dd66139e75144abbb3a4ff01bfc3e6e349a41473acb8133"
+    },
+    {
+      "id": "IDRiD_26",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_26.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_26_HE.tif",
+      "sha256": "02958b03aa9fdc1f03fa337a2fc6ee6b3bc828f887181bc3d0877e7d4f2750bf"
+    },
+    {
+      "id": "IDRiD_27",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_27.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_27_HE.tif",
+      "sha256": "d802fb3bbcf64d083aa24de9396b2af5323f49bfedf438ab9c1e6618c592b797"
+    },
+    {
+      "id": "IDRiD_28",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_28.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_28_HE.tif",
+      "sha256": "7aa26e41e13bae3ecaed64ed1dd230e1d778f27ce15d0a4ec1f3ce58d76a1896"
+    },
+    {
+      "id": "IDRiD_29",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_29.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_29_HE.tif",
+      "sha256": "155730cad469d3a5aa384d807bc5d61c07860f99641135038974b30f63976007"
+    },
+    {
+      "id": "IDRiD_30",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_30.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_30_HE.tif",
+      "sha256": "e79b5063d3c92967845890802c967e6bfc3a50f79c4a12fad33154a158be7089"
+    },
+    {
+      "id": "IDRiD_31",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_31.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_31_HE.tif",
+      "sha256": "93e151a2ba670026088863672322e3654a067c6959e45335c8fc4b254f56962a"
+    },
+    {
+      "id": "IDRiD_32",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_32.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_32_HE.tif",
+      "sha256": "1024a3a1185868253c538165119c08ff3458d4c73f6a22bd62f1f41e8409ea68"
+    },
+    {
+      "id": "IDRiD_34",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_34.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_34_HE.tif",
+      "sha256": "96ae3515483efe649c46dab7bc67c96da42b1fd0a217f62db034c56caa1466f7"
+    },
+    {
+      "id": "IDRiD_35",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_35.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_35_HE.tif",
+      "sha256": "8edcc768e6b644b7ffbd6cd893a44a94562b0f6823779ee84d37fbd890de87a1"
+    },
+    {
+      "id": "IDRiD_36",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_36.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_36_HE.tif",
+      "sha256": "9cf46d555b7807d10dd39c165b60395cbe020763bf53f7aa034dfa1a56658b72"
+    },
+    {
+      "id": "IDRiD_37",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_37.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_37_HE.tif",
+      "sha256": "e8533f62cc9f2e254d10b1f86055829cba06eb01313132895df80f40b0e73152"
+    },
+    {
+      "id": "IDRiD_38",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_38.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_38_HE.tif",
+      "sha256": "fb967be455657192f28bb0be0e53046584e7c30d75e32782e97b8b0015f205b1"
+    },
+    {
+      "id": "IDRiD_39",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_39.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_39_HE.tif",
+      "sha256": "d4aa6e42c11d5a899e1aae22cd3552b1315ab6c795927e9e50a9a0ab7ea0061f"
+    },
+    {
+      "id": "IDRiD_40",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_40.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_40_HE.tif",
+      "sha256": "9446a57afe660501cc92ac300bcd388da3d95d88b05c065107d281bd72b04e60"
+    },
+    {
+      "id": "IDRiD_42",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_42.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_42_HE.tif",
+      "sha256": "1beeeba06b557a85015b4b67c57fe05e47f5fc1219e573f6f73da03ba3c846eb"
+    },
+    {
+      "id": "IDRiD_45",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_45.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_45_HE.tif",
+      "sha256": "dca43d159202d613a5333dd80fa5de10cb6cff7ab7df6f4214975545d9478c91"
+    },
+    {
+      "id": "IDRiD_46",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_46.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_46_HE.tif",
+      "sha256": "e9f1f1a1a3cab1d5ffa0af7fbbd670000f740649275ce218c387c9851dc0f23e"
+    },
+    {
+      "id": "IDRiD_47",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_47.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_47_HE.tif",
+      "sha256": "a77d9be773fb276e49efabcb739447efbc74d1d4d30c64bcd3cf777946779408"
+    },
+    {
+      "id": "IDRiD_48",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_48.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_48_HE.tif",
+      "sha256": "f9dd5269142de3bb2a89afeeeb0d31d4ca7aaeff42dc8e5f1912d20a9d2773cc"
+    },
+    {
+      "id": "IDRiD_49",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_49.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_49_HE.tif",
+      "sha256": "136f257eaaefbb3e72d233f6ba190a948ae7aae05bfd538b54cd54a4b58736cd"
+    },
+    {
+      "id": "IDRiD_50",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_50.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_50_HE.tif",
+      "sha256": "b7dd0f6b58575c3ff2057da599ce3b3161b387b8bf852cf0df0ebfd4f1fe425b"
+    },
+    {
+      "id": "IDRiD_51",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_51.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_51_HE.tif",
+      "sha256": "fb74d6654be2cd43ae57f7c8707e62140fc3cffb8b83fa6828c592b01ec3db82"
+    },
+    {
+      "id": "IDRiD_52",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_52.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_52_HE.tif",
+      "sha256": "6ac4b5a8d0257987330991723a3634841b84db36b09c5e0d7acac2b03154a086"
+    },
+    {
+      "id": "IDRiD_54",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_54.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_54_HE.tif",
+      "sha256": "aea8d1b7617951ab2c982a80b1dcd1508e539c6481ac322c00850445701e43f6"
+    }
+  ],
+  "validation": [
+    {
+      "id": "IDRiD_02",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_02.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_02_HE.tif",
+      "sha256": "2a5d305ab8414ec0c23316ff3d2eb8d82c02292d1ea1b7a8ebc4bd8080d47483"
+    },
+    {
+      "id": "IDRiD_03",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_03.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_03_HE.tif",
+      "sha256": "092d05e8bb47568b511d896dd8ec79dccf9f5dd53bcb8d3ce5ec1a6c38d3e1b3"
+    },
+    {
+      "id": "IDRiD_06",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_06.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_06_HE.tif",
+      "sha256": "c37758a3ed81029a8c7ff778d96b3c6f030909588e08885c3f6b3b0ff8f3049f"
+    },
+    {
+      "id": "IDRiD_10",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_10.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_10_HE.tif",
+      "sha256": "b4bc1b1242fd9c24c3c1ffa228b0b0811dd43d72bf56be08e16b58f80ded59f3"
+    },
+    {
+      "id": "IDRiD_11",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_11.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_11_HE.tif",
+      "sha256": "3f2c15de0deb18dc1a26823ab06db56a4b7688f1d1523d91f59e76422243422c"
+    },
+    {
+      "id": "IDRiD_17",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_17.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_17_HE.tif",
+      "sha256": "9d2e8b139a4684afc40c5a2bd12f137d606091950999d666178c7c02b6bc5fdb"
+    },
+    {
+      "id": "IDRiD_21",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_21.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_21_HE.tif",
+      "sha256": "0702582365f34aed5a83bf755926d206a7ea09a4bd18b1ac918593015d604857"
+    },
+    {
+      "id": "IDRiD_23",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_23.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_23_HE.tif",
+      "sha256": "4f1dd478974cdf02ddc3944baf642e28b4c85200922fc457830b20087d1a8a11"
+    },
+    {
+      "id": "IDRiD_24",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_24.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_24_HE.tif",
+      "sha256": "2b147aa1efd4cc7c27cca084fc93637f4cb47fc0af804a076ab5b43f37fce35c"
+    },
+    {
+      "id": "IDRiD_33",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_33.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_33_HE.tif",
+      "sha256": "ca59f4209ca91f36c06a5f458f68b428e3a7191f1895bbef967380bc8c6db5d9"
+    },
+    {
+      "id": "IDRiD_41",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_41.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_41_HE.tif",
+      "sha256": "743f604541f20d0cf96773b25ef05da92e372a4fc71e670f25192b42ef0e9c9b"
+    },
+    {
+      "id": "IDRiD_44",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_44.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_44_HE.tif",
+      "sha256": "462150790fce0ee36140394a23331992aa23dc4cfad6dea1c7dff629312ebcbc"
+    },
+    {
+      "id": "IDRiD_53",
+      "source": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_53.jpg",
+      "he_mask": "A. Segmentation/2. All Segmentation Groundtruths/a. Training Set/2. Haemorrhages/IDRiD_53_HE.tif",
+      "sha256": "df12418d62f4831528f774b33227b31baee72e41e4db2da8c580a5c6a1efe1db"
+    }
+  ],
+  "test_original_files": [
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_55.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_56.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_57.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_58.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_59.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_60.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_61.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_62.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_63.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_64.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_65.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_66.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_67.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_68.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_69.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_70.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_71.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_72.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_73.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_74.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_75.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_76.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_77.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_78.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_79.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_80.jpg",
+    "A. Segmentation/1. Original Images/b. Testing Set/IDRiD_81.jpg"
+  ],
+  "excluded": [
+    {
+      "image": "A. Segmentation/1. Original Images/a. Training Set/IDRiD_43.jpg",
+      "reason": "Missing HE mask: not assumed negative"
+    }
+  ],
+  "label_scope": "HE foreground vs all other annotated image pixels; other lesion types are not HE. Image-level split, not guaranteed patient-level.",
+  "test_policy": "Original 27 tests are already known from earlier PCA iterations. Not used for HE fitting or threshold choice; not a new prospective blind benchmark."
+}

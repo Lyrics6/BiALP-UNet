@@ -1,0 +1,48 @@
+{
+  "version": "5.6",
+  "main": "balanced_ML",
+  "mode": "balanced",
+  "arm": "ML",
+  "baseline": "AC + 5.4 limit",
+  "gate": "82051f7305652b4d38e05c96090c6a32f5a89807d0581f2b73883ac976129b89",
+  "selection": "86270505385749f1ce7516b957f91560c7a91bc9d85e532ebb268be3cab76ad4",
+  "review": "47b51f0536a4c2e9f98c5cdfa8c09f00241cbe2a0d944efbde6f507e97f15f92",
+  "summary": "82d0b942feba6ec2f5cf8adfad4f64cde6b6291a2e2cf2898da4776db0ff7d34",
+  "branch_settings": {
+    "M": {
+      "index": 3,
+      "variant": "M1",
+      "cut": 623,
+      "mean_dice": 0.4458368741802268,
+      "fpr": 3.025973290653477e-05,
+      "target_pixels": 902
+    },
+    "L": {
+      "index": 5,
+      "variant": "L1",
+      "cut": 807,
+      "mean_dice": 0.44898129325628167,
+      "fpr": 0.00017982459721966362,
+      "target_pixels": 16851
+    }
+  },
+  "limit54": "bf01982c5a48955cc6c33c82881b6d649ac23f0fe3e124dcf985782e05b7476e",
+  "models": {
+    "context": "cd5a39984e63e9f915379a7d933093047b2a05d7739961c1e6426f2c5efbb2b1",
+    "micro": "32cbf4e783a92930d8eb64b1357019f5fdb9d013b717b4e6ab22f090606d3e4b"
+  },
+  "basic": "05702ad33e96acc13abe85d2b73a35b2a9ac482fae5a5ec200e2ac84299dd0b1",
+  "controls": [
+    "AC",
+    "C",
+    "BC",
+    "limit"
+  ],
+  "status": "coursework_internal_review",
+  "automatic_choice": "balanced_L",
+  "review_choice": true,
+  "profiles": [
+    "balanced_L",
+    "balanced_ML"
+  ]
+}

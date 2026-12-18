@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>眼底异常区域检测｜5.6 验证与 5.7 综合实验</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162e41;background:#fff;font:16px/1.72 "Microsoft YaHei",sans-serif}main,header div,footer div{max-width:1000px;margin:auto;padding:0 32px}
+header,footer{background:#09192a;color:white;padding:50px 0}small,b,a{color:#006964}header small,footer a{color:#73e0cd}a{font-weight:600;text-underline-offset:4px}header h1{font-size:clamp(29px,4vw,44px);margin:10px 0;letter-spacing:.01em}header p{font-size:18px;color:#d6e8f5;margin:0;max-width:850px}nav{padding:18px 0;border-bottom:1px solid #dce3ea;display:flex;flex-wrap:wrap;gap:24px}
+h2{margin:48px 0 14px;font-size:26px;line-height:1.45}h3{margin:26px 0 4px;font-size:19px}h2 span{color:#00867f;font-size:17px;margin-right:12px}p{margin:10px 0 16px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid #d9e3ec;padding:9px;text-align:right}th{background:#edf4f6}td:first-child,th:first-child{text-align:left}tr.em{background:#e5f6f2;font-weight:bold}.scroll{overflow:auto}aside{border-left:4px solid #de8e3a;background:#fff6e9;padding:16px 22px;margin:22px 0}figure{margin:18px 0;background:#09192a;color:#e8f2fc;padding:20px}figure b{color:#55d7c6}figure img{display:block;margin:auto;max-width:100%;max-height:490px}figure a{color:white}figcaption{margin:12px 0 0}select{max-width:100%;font:inherit;padding:6px 9px;margin-bottom:12px}button{font:inherit}main{padding-bottom:42px}.note{color:#50677a;font-size:14px}.legend{font-size:15px;display:flex;gap:18px;flex-wrap:wrap}.links a{display:inline-block;margin:0 16px 6px 0}li{margin:9px 0}footer{padding:30px 0}
+@media(max-width:600px){main,header div,footer div{padding:0 16px}header{padding:32px 0}figure{padding:12px}h2{font-size:22px}nav{gap:14px}}
+@media print{nav,select{display:none}body{font-size:11pt}table,figure,aside{break-inside:avoid}h2,h3{break-after:avoid}header,footer,figure{print-color-adjust:exact}figure img{max-height:300px}}
+</style>
+<header><div><small>数字图像处理 · 课程大作业　 /　2026.12.14</small><h1>眼底异常区域检测的泛化表现</h1>
+<p>5.6 稳定版在 20 张新增 DDR 图上的平均 Dice 为 0.4413，接近内部复核的 0.4499。换到 IDRiD 后，精确率提高，召回率降低。大块出血和低质量图像仍是主要难点。</p></div></header>
+<main><nav><a href="#external">泛化验证</a><a href="#cases">案例图</a><a href="#evidence">综合实验</a><a href="#risk">剩余问题</a><a href="#files">交付索引</a></nav>
+<h2 id="external"><span>01</span>同一套权重和阈值，换一批图表现如何？</h2>
+<p>冻结全部融合双中心、原校准、自适应 PCA、4.5 ED、5.2 折中、5.3 V、5.3.1 AC、5.4 限面积生长及微动脉瘤补检 M 和亮斑边界 L。出血补检 H 保留为对照。全流程自动定位，输出四类病灶的联合候选掩膜。</p>
+<div class="scroll"><table><tr><th>原图坐标 · 逐图平均</th><th>张数</th><th>Dice</th><th>95% 区间</th><th>精确率</th><th>召回率</th></tr>
+<tr><td>DDR 内部复核</td><td>84</td><td>0.4499</td><td>0.412–0.490</td><td>50.24%</td><td>51.59%</td></tr>
+<tr class="em"><td>DDR 新增留出</td><td>20</td><td>0.4413</td><td>0.374–0.506</td><td>49.38%</td><td>53.37%</td></tr>
+<tr><td>IDRiD 跨库复核</td><td>27</td><td>0.5172</td><td>0.468–0.563</td><td>70.67%</td><td>42.86%</td></tr></table></div>
+<p class="note">Dice 衡量预测与标注的重合度，等于两倍交集面积除以两者面积之和。每张图权重相同。区间按图片有放回重采样 10,000 次计算，仅反映抽样波动，不消除开发复用、图像相关或标注差异。</p>
+<p>DDR 新增 20 张来自原库验证集。按文件名分组排除旧样本，以固定散列顺序取图，核对 100 个文件，未用此次分数重新选阈值。与 5.4 相比，平均 Dice 从 0.4356 升至 0.4413，配对变化的 95% 区间为 −0.0008 至 +0.0140，尚不能断言小幅提升可以稳定复现。</p>
+<aside><strong>IDRiD 的 0.5172 不能作为全流程独立盲测成绩。</strong> 27 张均做过早期实验，其中 15 张与双中心训练池照片内容匹配，平均 Dice 为 0.5666。其余 12 张没有确认匹配，平均 0.4553。两组难度可能不同，这个差值无法归因于照片重合。基础部分的出血保护也曾使用 IDRiD 训练标注。</aside>
+<h3>正常图上的候选区域有多大？</h3>
+<p>从 RFMiD 早期正常候选池补选 16 张，排除现行训练、校准和复核图。平均候选面积占有效视野 <b>0.0874%</b>，中位数 0.0515%，最大 0.3734%。16 张均有候选，每张平均 15.94 个连通块。此前 32 张内部正常图平均为 0.1677%。两组照片不同，不能据此宣称模型改进。正常图只有图级标签，按正常标签把候选都计作误报。</p>
+<h3>低画质会带来多大影响？</h3>
+<p>按预选顺序对新增 DDR 前 6 张进行高斯模糊和 JPEG 压缩，保持坐标与标注不变。每张 Dice 都下降，均值从 <b>0.3537 降至 0.2594</b>。这是合成退化压力测试，样本与原图配对，不计为 6 张独立照片。模糊标准差按长边 960 换算 1.8 像素，JPEG 质量 52。</p>
+<h2 id="cases"><span>02</span>命中一点，仍可能漏掉大部分病灶</h2>
+<p>以下均为原图坐标上的逐像素对照。可切换样本，点击图像打开原尺寸误差图。为方便小组使用，图中只呈现标注和预测的位置。</p>
+<figure><select aria-label="切换案例" id="pick"></select><div class="legend"><b>● 命中</b><span style="color:#ffa24b">● 漏检</span><span style="color:#dd6cc4">● 误报</span></div>
+<a id="zoom" target="_blank" href="examples/DDR_007-7023-400.png"><img id="map" alt="预测与人工标注的像素对照图" src="examples/DDR_007-7023-400.png"></a><figcaption id="caption"></figcaption></figure>
+<script>
+const cases=[
+["DDR_007-7023-400","大面积出血","新增 DDR 最低分，Dice 0.132。最大出血块有 102,248 个像素，只覆盖了 4,344 个，约 4.25%。"],
+["DDR_20170525111826224","高重合案例","新增 DDR 最高分，Dice 0.686，召回率 92.06%。局部仍有多圈出的区域。"],
+["seg_IDRiD_61","跨库大出血","Dice 0.172。最大出血块的 231,184 个像素中只覆盖 2,340 个，约 1.01%。"],
+["seg_IDRiD_59","软性渗出","全图 Dice 0.547，但最大软性渗出块仅覆盖 14,078 / 60,776 像素，约 23.16%。"],
+["DDR_007-7176-400","完全漏检","内部复核图。最大出血块等效直径 142.5 像素，206,700 个像素均未命中。全图仍有其他命中区域。"],
+["DDR_007-2848-100","退化前","同图对照。原图 Dice 0.180，虽然覆盖了全部标注像素，误报仍较多。"],
+["blur_DDR_007-2848-100","退化后","同一张图加入模糊与压缩后，Dice 降至 0.053。"],
+["normal_460","正常图误报","新增正常图中误报面积最大，候选占有效视野 0.3734%。"]
+];const pick=document.getElementById('pick');cases.forEach(([id,title],i)=>pick.add(new Option(title+'　'+id,i)));function change(){const [id,title,caption]=cases[pick.selectedIndex];document.getElementById('caption').textContent=caption;document.getElementById('zoom').href=document.getElementById('map').src='examples/'+id+'.png'}pick.onchange=change;change()
+</script>
+<div class="scroll"><table><tr><th>逐图按类别统计覆盖率</th><th>微动脉瘤</th><th>出血</th><th>硬性渗出</th><th>软性渗出</th></tr>
+<tr><td>DDR 内部 84 张</td><td>61.48%</td><td>39.49%</td><td>62.24%</td><td>40.61%</td></tr>
+<tr><td>DDR 新增 20 张</td><td>65.42%</td><td>42.85%</td><td>67.11%</td><td>50.16%</td></tr>
+<tr><td>IDRiD 27 张</td><td>47.27%</td><td>25.00%</td><td>63.03%</td><td>34.06%</td></tr></table></div>
+<p class="note">每类只平均有该类标注的图。新增 DDR 四类分母依次为 18、15、9、7 张。IDRiD 为 27、27、27、14 张，未提供软性渗出掩膜的 13 张按无该类标注处理。以上测量联合掩膜对各类标注的覆盖，不能说明模型会给病灶分类。</p>
+<p>按原图八连通块面积换算，等效直径大于 50 像素定义为大块，长边基准为 960。IDRiD 的 8 张图中有 15 块大出血，14 块至少命中一个像素，合计仅覆盖 <b>3.71%</b> 的大出血面积。未覆盖的 1,146,253 个像素占该组全部漏检像素约 <b>22.8%</b>。这一占比按像素汇总，不能直接加到逐图平均召回率上。新增 DDR 只有 1 块大出血，单独估计不稳定。</p>
+<h3>对比度偏低时，模型更容易漏掉哪些区域？</h3>
+<p>用原图绿色通道估计病灶与邻近背景的亮度差，按数据组、类别、尺寸分别在中位数处分组。下表为组内预测覆盖面积占该组标注总面积的比例。括号内为标注块数。</p>
+<div class="scroll"><table><tr><th>事后分层 · 等效直径</th><th>较低对比度</th><th>较高对比度</th></tr>
+<tr><td>新增 DDR 出血，20–50 px</td><td>11.59%（13）</td><td>20.83%（12）</td></tr>
+<tr><td>IDRiD 出血，20–50 px</td><td>10.24%（57）</td><td>35.04%（47）</td></tr>
+<tr><td>IDRiD 出血，超过 50 px</td><td>2.68%（9）</td><td>5.96%（5）</td></tr>
+<tr><td>IDRiD 软性渗出，20–50 px</td><td>17.22%（11）</td><td>50.01%（9）</td></tr></table></div>
+<p class="note">用病灶内和外侧 3–12 px 环带的绿色通道中位数之差取绝对值。距离均折算至长边 960，环带剔除已有标注及绿色值不超过 20 的像素。277 块中有 1 块 IDRiD 大出血的有效环带少于 100 个原图像素，仅在本项排除。样本可能来自同一照片，环带也可能包含血管，组间差异不能直接解释为因果。</p>
+<p>在未人为退化的新增 DDR 图上，以绿色通道拉普拉斯方差作相对清晰度指标，最低四分之一的 5 张 Dice 均值 0.4045，其余 15 张为 0.4535。但全部 20 张的清晰度与 Dice 秩相关仅 0.047。该指标还受血管纹理和曝光影响，现有证据不足以用它设置拒绝阈值。</p>
+<p class="links"><a href="contrast_summary.csv">对比度分组结果</a><a href="contrast.csv">逐块对比度</a><a href="clarity.csv">真实图像清晰度</a></p>
+<h2 id="evidence"><span>03</span>哪些模块有贡献？</h2>
+<p>以下实验使用对齐画布，和前面的原图坐标分开统计。历史各阶段保留原有校准和训练设置。为便于核对，另在同一批 40 张上重跑传统 PCA 与两个本地参考实现。</p>
+<div class="scroll"><table><tr><th>DDR 同一组 40 张</th><th>全视野 Dice</th><th>三方法共同区域 Dice</th></tr>
+<tr><td>传统 PCA，RGB 残差</td><td>0.0513</td><td>—</td></tr><tr><td>传统 PCA，增加局部对比和噪声校准</td><td>0.0907</td><td>—</td></tr>
+<tr><td>第三阶段自适应 PCA，常规评分</td><td>0.0468</td><td>—</td></tr><tr><td>第三阶段自适应 PCA，细节评分</td><td>0.2155</td><td>—</td></tr>
+<tr><td>论文 3 本地复现</td><td>0.0459</td><td>0.0543</td></tr><tr><td>论文 4 本地复现</td><td>0.1039</td><td>0.1382</td></tr>
+<tr class="em"><td>5.6 稳定版</td><td>0.4514</td><td>0.4615</td></tr></table></div>
+<p>传统基线使用 124 张正常图、32 个主成分和至少 95% 正常图覆盖的区域，平均覆盖 61.94%。在 32 张正常图上取残差 99.5% 分位，调整版另用 32 张估计噪声。自适应方案扩大了可分析范围，配合细节评分才有明显提升。另在 120 张开发及复核图上固定细节评分，替换背景的平均 Dice 增量仅 0.0060，配对区间跨过零。</p>
+<p>参考方法和稳定版使用同一批自动定位、对齐、填充结果和同一份标注。论文 3、4 沿用本地模型及各自正常图 99.5% 分位阈值。共同区域取两个参考实现有效区域与视野的交集。稳定版使用了额外的像素监督，训练条件不同。这里仅比较本地系统，不对应论文原文成绩。</p>
+<div class="scroll"><table><tr><th>DDR 内部复核 84 张 · 对齐画布</th><th>平均 Dice</th></tr>
+<tr><td>原图 U-Net</td><td>0.2262</td></tr><tr><td>U-Net 加入 PCA 信息</td><td>0.3210</td></tr><tr><td>用网络可疑区域降权，重建背景后再次检测</td><td>0.3182</td></tr><tr><td>逐像素选择原图、首次与反馈检测</td><td>0.3486</td></tr><tr><td>加入高分辨率暗色病灶检测</td><td>0.4107</td></tr><tr><td>4.5 ED 学习式融合</td><td>0.4298</td></tr>
+<tr><td>5.2 解剖结构辅助筛选</td><td>0.4356</td></tr><tr><td>5.3 亮斑补检</td><td>0.4387</td></tr><tr><td>5.3.1 AC 微小硬性渗出专项</td><td>0.4354</td></tr><tr><td>5.4 限面积区域生长</td><td>0.4396</td></tr><tr class="em"><td>5.6 微动脉瘤补检与亮斑边界优化</td><td>0.4460</td></tr></table></div>
+<p><strong>取舍依据。</strong> 直接反馈没有稳定增益，保留能按像素选择证据的方案。AC 将 566 个微小硬性渗出块的命中数从 67 增到 304，付出部分 Dice 代价。相对 5.4，最终版多命中 127 块，正常图误报面积从 0.1570% 增至 0.1677%。单加出血补检会使它增至 0.2109%，且 Dice 降至 0.4356，故未启用。</p>
+<h2 id="risk"><span>04</span>暂停后优先解决什么？</h2>
+<ol><li><strong>提高大块出血的面积覆盖。</strong> 同时统计完全漏检和只命中少量像素的比例。现有结果没有单独量化低对比度的贡献。先增补有轮廓标注的真实大病灶，再比较大视野训练与边界细化。</li>
+<li><strong>区分软性渗出的两种失败。</strong> 新增 DDR 的 72 块中有 32 块完全未命中。已命中但覆盖不足的样本单独做轮廓实验。只做区域生长无法找回缺少种子的病灶。</li>
+<li><strong>低质量图与上游风险。</strong> 增加真实低质量数据，分开验证模糊、压缩、曝光、双中心和血管填充的影响。现有复核标记不构成自动纠错保证。</li>
+<li><strong>保留独立终测。</strong> 本轮图像一旦用于后续修改，应转为开发或复核集。新增数据先核对患者与重复照片。MAPLES-DR 训练标注中两类都没有大于 50 像素的单块，FGADR 尚未纳入。</li></ol>
+<h2 id="files"><span>05</span>交付索引</h2>
+<p class="links"><a href="../README.md">运行与复现</a><a href="brief.md">小组汇报素材</a><a href="photos.csv">逐图成绩</a><a href="components.csv">逐块覆盖</a><a href="metrics.json">分组汇总</a><a href="ordinary.csv">传统 PCA</a><a href="references.csv">本地参考对照</a><a href="ablation.csv">消融与配对区间</a><a href="ablation_photos.csv">消融逐图</a><a href="stage5.csv">第五阶段取舍</a><a href="smoke.csv">运行核验</a><a href="../basic_fusion/centers_413.csv">双中心坐标</a></p>
+</main><footer><div>本科课程实验 · 输出用于复核疑似异常区域，不提供疾病诊断。　<a href="#">返回顶部</a></div></footer></html>

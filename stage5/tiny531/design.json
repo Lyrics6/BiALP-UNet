@@ -1,0 +1,28 @@
+{
+  "model": "7179ec31242baaf8b5231db236161a6bf4cb598185510384881e6f2bf0ddf966",
+  "input": "e9c67f5bc6c379b8f7c2cbb742db08e9a26c4ac2ea67e904a4b1e8422c0b1039",
+  "code": "d2bdf3ed020d5d06d4aa6fabe5079327ceeb61334d399e17d32ae4aa8d3f7715",
+  "baseline": "0f8bc2e303484ff14c43002b21f500902de38e4b0437ab8df206d5dc1d3595c9",
+  "validation": "80 dev photos with 5.3 held-out scores. Thresholds locked before 116-photo evaluation.",
+  "budget": 0.0003,
+  "strict": 0.0001,
+  "methods": [
+    "flat",
+    "A",
+    "B",
+    "C",
+    "D",
+    "AB",
+    "AC",
+    "AD",
+    "BC",
+    "BD",
+    "CD",
+    "ABC",
+    "ABD",
+    "ACD",
+    "BCD",
+    "ABCD"
+  ],
+  "rule": "Add to 5.3 V only. Compare 15 nonempty subsets and a uniform threshold reference. Same mean incremental negative pixel budget on each grid. Choose the standard arm with most native EX tiny covered25 then hits then mean Dice among those with no average Dice decline and within .005 of best eligible Dice. Keep base if none. Strict budget for sensitivity."
+}

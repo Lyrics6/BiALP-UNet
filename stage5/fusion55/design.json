@@ -1,0 +1,32 @@
+{
+  "baseline": "5.4 limit",
+  "prior": "bf01982c5a48955cc6c33c82881b6d649ac23f0fe3e124dcf985782e05b7476e",
+  "train": "aec560c8294d9e3cba52b49ea29fd03d73ff192a76de119752355edb228b853a",
+  "data": "7d179b376c8b2adabee5c5d25012a564047af361bf327e7eab0d9b2c9a4913fb",
+  "fit": "b9d3d5b844e9b64ece1b054c3db45897f6a31c93a57c68f2da76b271f187711b",
+  "infer": "8c7c09d7576cf361cc7d05876cb240d43c863e53bcabdbb06dbd10ade5378221",
+  "signals": "f599a1f5daafd201b124c28965d185f4d3d7924ecd0b9345d54da76aa21af96d",
+  "native": "844bfb3bc5c3af5ac4914bb20c8b202bcc1d19747fdd658e922db72fd2a48532",
+  "arms": [
+    "base",
+    "H",
+    "M",
+    "L",
+    "HM",
+    "HL",
+    "ML",
+    "HML"
+  ],
+  "budget": {
+    "H": 0.0004,
+    "M": 0.00012,
+    "L": 0.00018
+  },
+  "total": 0.00055,
+  "review": {
+    "max_normal_added": 0.00025,
+    "max_components_added": 8,
+    "max_group_dice_drop": 0.002
+  },
+  "procedure": "Selection uses the 80 development images and both grids. For each branch compare raw and confirmed ranks. Balanced chooses a threshold within 0.0004 Dice of the best budget-feasible score, maximizing class-specific previously missed coverage. Strict maximizes Dice with 1/3 budget. Recall uses the balanced rank with full branch budget. Evaluate all eight masks. Rank balanced and strict combinations by mean Dice with no grid regression, and mean added FPR no more than total on either grid. Use the simplest eligible combination within 0.0002 of best, then higher mean Dice. Report recall separately. Release checks on previously reviewed groups: no more than .002 Dice loss in either DDR subgroup, nonnegative average aligned Dice gain, <=.025 percentage points mean extra normal area and <=8 extra components per normal image. If a candidate fails, follow development ranking until a candidate passes. Never remove limit pixels."
+}

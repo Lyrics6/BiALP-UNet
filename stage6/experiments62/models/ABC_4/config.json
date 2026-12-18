@@ -1,0 +1,11 @@
+{
+ "arm": "ABC",
+ "fold": 4,
+ "warm": false,
+ "parent": "4875c4166b70d72f0e8a94faf8860435e6a5f96a01c752125de49505750b04dc",
+ "seed": 620392,
+ "steps": 280,
+ "batch": 12,
+ "code": "91c1bbf23a42f19e717c40fbaae5295c5d2c47babc3362e59cf8c5a18ce19368",
+ "data": "d4c8d8f2015dcb4dd3cb0b02a9918373b96d6964528182180a7343133d3dd440"
+}

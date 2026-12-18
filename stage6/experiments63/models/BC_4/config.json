@@ -1,0 +1,10 @@
+{
+ "arm": "BC",
+ "fold": 4,
+ "parent": "46510cf73efda42197afff6873f7c7256c53b0f14f6b6d56495cddc78fffec28",
+ "seed": 63091,
+ "steps": 160,
+ "batch": 12,
+ "code": "b279ca055218438a28e66cd6d60cbfe7d89d10dd75d0d9caa7d12957f035cb18",
+ "data": "959ed716aa433e180ffb521f121bb9e528898650df98fe7996bb8fe676c704c4"
+}

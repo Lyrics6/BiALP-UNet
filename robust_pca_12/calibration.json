@@ -1,0 +1,12 @@
+{
+  "code": "b9eeadb4a8b41b0b37c9e820a83fd51dafba6318b0d3ccbcd2e305050543dc78",
+  "design": "15ec094c9c3f57afbbf6b3b10fe0c27f9b93b773cac0b604d4571f11ee4143b8",
+  "thresholds": {
+    "pilot": 32.20361328125,
+    "quality": 32.24379348754883,
+    "robust": 3.565915584564209,
+    "both": 3.5210583209991455
+  },
+  "noise_sha256": "f67190276721c9f1e83e6ca86ce5ffaee2b1145396de9c8bd41ae6e423695b0e",
+  "threshold_selection": "pooled normal 99.5th percentile"
+}

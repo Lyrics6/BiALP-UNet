@@ -1,0 +1,246 @@
+{
+  "rules": {
+    "max_normal_added": 0.00025,
+    "max_components_added": 8,
+    "max_group_dice_drop": 0.002
+  },
+  "shortlist": [
+    {
+      "method": "balanced_HL",
+      "mode": "balanced",
+      "arm": "HL",
+      "passed": false,
+      "failed": [
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": 0.0020770495193500604,
+        "dice40": 0.0020996717872606707,
+        "dice84": 0.0020878220278788273,
+        "normal_fpr": 0.0006298428084127775,
+        "normal_regions": 1.4375
+      },
+      "dev": 0.4497245177478042
+    },
+    {
+      "method": "balanced_HML",
+      "mode": "balanced",
+      "arm": "HML",
+      "passed": false,
+      "failed": [
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": 0.0020207970814192233,
+        "dice40": 0.0031189027840463623,
+        "dice84": 0.0025437045588608265,
+        "normal_fpr": 0.0006457665408023598,
+        "normal_regions": 3.5625
+      },
+      "dev": 0.44954661845234783
+    },
+    {
+      "method": "balanced_L",
+      "mode": "balanced",
+      "arm": "L",
+      "passed": true,
+      "failed": [],
+      "changes": {
+        "dice44": 0.0021994381541432517,
+        "dice40": 0.010216926987211716,
+        "dice84": 0.006017289979413976,
+        "normal_fpr": 9.069533731685285e-05,
+        "normal_regions": -0.15625
+      },
+      "dev": 0.44898129325628167
+    },
+    {
+      "method": "balanced_ML",
+      "mode": "balanced",
+      "arm": "ML",
+      "passed": true,
+      "failed": [],
+      "changes": {
+        "dice44": 0.002109496486553508,
+        "dice40": 0.011081452100790756,
+        "dice84": 0.006381856302856925,
+        "normal_fpr": 0.0001076457826562436,
+        "normal_regions": 2.0
+      },
+      "dev": 0.448892073535329
+    },
+    {
+      "method": "strict_HML",
+      "mode": "strict",
+      "arm": "HML",
+      "passed": false,
+      "failed": [
+        "dice84",
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": -4.7876013345271584e-05,
+        "dice40": -0.0018427478488390325,
+        "dice84": -0.0009025768873899831,
+        "normal_fpr": 0.0003770394028335068,
+        "normal_regions": 1.59375
+      },
+      "dev": 0.4487459114425659
+    },
+    {
+      "method": "strict_HL",
+      "mode": "strict",
+      "arm": "HL",
+      "passed": false,
+      "failed": [
+        "dice40",
+        "dice84",
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": 0.00020785615740087637,
+        "dice40": -0.002389113646200147,
+        "dice84": -0.001028796130028431,
+        "normal_fpr": 0.00037409807523345034,
+        "normal_regions": 0.90625
+      },
+      "dev": 0.44844829487559723
+    },
+    {
+      "method": "strict_ML",
+      "mode": "strict",
+      "arm": "ML",
+      "passed": true,
+      "failed": [],
+      "changes": {
+        "dice44": -4.558743455607139e-05,
+        "dice40": 0.002664748862484856,
+        "dice84": 0.0012450488973681506,
+        "normal_fpr": 1.2857904223579492e-05,
+        "normal_regions": 0.6875
+      },
+      "dev": 0.4476493344693163
+    },
+    {
+      "method": "strict_L",
+      "mode": "strict",
+      "arm": "L",
+      "passed": true,
+      "failed": [],
+      "changes": {
+        "dice44": 0.0002099463328704143,
+        "dice40": 0.0021585044623592675,
+        "dice84": 0.0011378311564365085,
+        "normal_fpr": 9.916576623522806e-06,
+        "normal_regions": 0.0
+      },
+      "dev": 0.44732939312041253
+    },
+    {
+      "method": "strict_HM",
+      "mode": "strict",
+      "arm": "HM",
+      "passed": false,
+      "failed": [
+        "dice40",
+        "dice84",
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": -0.00025317476784308957,
+        "dice40": -0.003995832819224443,
+        "dice84": -0.0020353928875485594,
+        "normal_fpr": 0.0003671228262099842,
+        "normal_regions": 1.59375
+      },
+      "dev": 0.44731627917550504
+    },
+    {
+      "method": "strict_H",
+      "mode": "strict",
+      "arm": "H",
+      "passed": false,
+      "failed": [
+        "dice40",
+        "dice84",
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": 4.097319562579305e-06,
+        "dice40": -0.004549658599500017,
+        "dice84": -0.0021643578799911967,
+        "normal_fpr": 0.00036418149860992753,
+        "normal_regions": 0.90625
+      },
+      "dev": 0.447016484399239
+    },
+    {
+      "method": "balanced_H",
+      "mode": "balanced",
+      "arm": "H",
+      "passed": false,
+      "failed": [
+        "dice40",
+        "dice84",
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": -0.00022558558449375932,
+        "dice40": -0.008125005112341654,
+        "dice84": -0.0039872139310880295,
+        "normal_fpr": 0.0005391474710959247,
+        "normal_regions": 1.59375
+      },
+      "dev": 0.4466445179716594
+    },
+    {
+      "method": "balanced_HM",
+      "mode": "balanced",
+      "arm": "HM",
+      "passed": false,
+      "failed": [
+        "dice40",
+        "dice84",
+        "normal_fpr"
+      ],
+      "changes": {
+        "dice44": -0.00028539571100105743,
+        "dice40": -0.0070187114300551134,
+        "dice84": -0.0034917365295982217,
+        "normal_fpr": 0.000555071203485507,
+        "normal_regions": 3.71875
+      },
+      "dev": 0.44649242311006787
+    },
+    {
+      "method": "strict_M",
+      "mode": "strict",
+      "arm": "M",
+      "passed": true,
+      "failed": [],
+      "changes": {
+        "dice44": -0.00025702888007755886,
+        "dice40": 0.0005136921794842153,
+        "dice84": 0.00010998114828514316,
+        "normal_fpr": 2.9413276000566854e-06,
+        "normal_regions": 0.6875
+      },
+      "dev": 0.4462216406286443
+    },
+    {
+      "method": "base",
+      "mode": "balanced",
+      "arm": "base",
+      "passed": true,
+      "failed": [],
+      "changes": {
+        "dice44": 0.0,
+        "dice40": 0.0,
+        "dice84": 0.0,
+        "normal_fpr": 0.0,
+        "normal_regions": 0.0
+      },
+      "dev": 0.44589948052135164
+    }
+  ]
+}

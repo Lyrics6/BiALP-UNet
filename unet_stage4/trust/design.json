@@ -1,0 +1,37 @@
+{
+  "code": {
+    "experts43.py": "75dd7d4f56a8a373589b02fe9af6976feba7a2eec3faa0de807821bf7909b6ed",
+    "signals43.py": "c4cd58544e920cb1320351b7e050d1d266232dad43e19767ab6b3f828e177636",
+    "gate43.py": "a30b0bdd7207a1a687b12a9b097fa2652135b9dfc110b285b3e4f773d1d5f9d7"
+  },
+  "baseline": "c53bb600b45bcc73f45a300bb9fc28af9714644107d2d636de9ea63ea232287b",
+  "folds": "82b7a3c45f146534c52d54c80cca83a0f3a2af191afe9395b21d93fa1aa267b1",
+  "arms": [
+    "feedback",
+    "A",
+    "B",
+    "C",
+    "AB",
+    "AC",
+    "BC",
+    "ABC"
+  ],
+  "control": [
+    "base",
+    "average",
+    "raw"
+  ],
+  "experts": [
+    "native raw U-Net",
+    "first PCA-guided U-Net",
+    "same guided U-Net with both feedback contexts"
+  ],
+  "A": "Protect vessels and repaired regions with a soft halo, move second-pass weight to first.",
+  "B": "Limit positive feedback at large background/residual changes and sudden increases unsupported by original experts. Move suppressed weights to first.",
+  "C": "Pixelwise normalized nonnegative weights across 3 responses. Learned on 299 OOF maps, only final expert weights change.",
+  "stats": "Primary cutoff .70; additionally calibrate on previous 80 via Dice and match negative pixel rate of 960F. Assess previously reviewed DDR 44 and 40 separately, RFMiD normal 32. Paired photo bootstrap.",
+  "seed": 241243,
+  "steps": 1400,
+  "batch": 16,
+  "patch": 96
+}

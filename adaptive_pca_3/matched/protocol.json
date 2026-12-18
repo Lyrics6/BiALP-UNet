@@ -1,0 +1,6 @@
+{
+  "code": "ec043a49fcc87d460101c0ca7770ad60ab5ce8c0b51546616994ca05f973b0ba",
+  "after": "34cd7d50d33f2271e0d5547193a037357cacb58b96088fe52c27860939b2c7cf",
+  "model": "a24eea4ea6f348f9118c87000e61c29d0c54dd4174c77c28ddd70f8b404251d5",
+  "note": "Post-hoc. Replace final background only. Same multi-scale channels, scoring and calibration rule."
+}

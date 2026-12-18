@@ -1,0 +1,19 @@
+{
+  "recipe": "7ddfbb5a939d40fc8126e67a001f80d46746bc193ae2c083c3a1218f12813df7",
+  "base": "7e5d7b1edd8075ec7792a7a7188216f2d1ab2ce2d2fa5661b3c3b407824232f8",
+  "first": "08426379e55cea64920de395cc72ff318c83a18d81ec96ea3b61b0792df76e85",
+  "folds": "82b7a3c45f146534c52d54c80cca83a0f3a2af191afe9395b21d93fa1aa267b1",
+  "context": "8099afc255bb673cd4be7893ace09db0abb61131c092e12be1a879a9fe029f37",
+  "phase3": "d8c75d43700236370804bd43539391e52e31639bcdcf6ff722915031d9234ad5",
+  "encoding": "b2086d051cd81a68c7f679dd73e496ec3c6b1c3059f5c4f2ddfa94e21efc12dd",
+  "weights": "Smoothstep on initial raw12 from .30 to .75. 3x3 maximum + local Gaussian, tempered for optic disc, repaired pixels and edge. Retain >=10% of input weight. One update only.",
+  "arms": [
+    "base",
+    "global",
+    "local",
+    "both",
+    "trained"
+  ],
+  "reuse": "Fixed 0.70 plus identical threshold grid on development 80 only. Separate 40,44,32. Second training uses combined OOF inputs regardless of results.",
+  "quality": "Compare normal RGB MAE, synthetic spots at fixed geometry, detail PCA candidates and masked network overlays. Never use lesion labels in weights or prediction."
+}

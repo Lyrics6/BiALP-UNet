@@ -1,0 +1,7127 @@
+{
+  "code": "c2856c4b79438cf8534a3978877b83484d879cfe0471f0926ab553a405554d91",
+  "summary": {
+    "base": {
+      "any_hit": 0,
+      "covered25": 0,
+      "pixels": 0
+    },
+    "standard": {
+      "any_hit": 392,
+      "covered25": 338,
+      "pixels": 7870
+    },
+    "strict": {
+      "any_hit": 240,
+      "covered25": 197,
+      "pixels": 4336
+    },
+    "G": {
+      "any_hit": 15,
+      "covered25": 9,
+      "pixels": 216
+    },
+    "L": {
+      "any_hit": 58,
+      "covered25": 29,
+      "pixels": 724
+    },
+    "U": {
+      "any_hit": 17,
+      "covered25": 11,
+      "pixels": 374
+    },
+    "D": {
+      "any_hit": 420,
+      "covered25": 395,
+      "pixels": 10747
+    },
+    "GL": {
+      "any_hit": 57,
+      "covered25": 33,
+      "pixels": 836
+    },
+    "GU": {
+      "any_hit": 36,
+      "covered25": 22,
+      "pixels": 670
+    },
+    "GD": {
+      "any_hit": 416,
+      "covered25": 396,
+      "pixels": 10913
+    },
+    "LU": {
+      "any_hit": 55,
+      "covered25": 40,
+      "pixels": 1157
+    },
+    "LD": {
+      "any_hit": 431,
+      "covered25": 407,
+      "pixels": 11357
+    },
+    "UD": {
+      "any_hit": 375,
+      "covered25": 355,
+      "pixels": 10035
+    },
+    "GLU": {
+      "any_hit": 75,
+      "covered25": 54,
+      "pixels": 1554
+    },
+    "GLD": {
+      "any_hit": 426,
+      "covered25": 401,
+      "pixels": 11332
+    },
+    "GUD": {
+      "any_hit": 397,
+      "covered25": 377,
+      "pixels": 10579
+    },
+    "LUD": {
+      "any_hit": 414,
+      "covered25": 390,
+      "pixels": 10901
+    },
+    "GLUD": {
+      "any_hit": 387,
+      "covered25": 363,
+      "pixels": 10461
+    },
+    "ED": {
+      "any_hit": 374,
+      "covered25": 346,
+      "pixels": 9456
+    },
+    "GLED": {
+      "any_hit": 399,
+      "covered25": 375,
+      "pixels": 10670
+    }
+  },
+  "rows": [
+    {
+      "id": "DDR_007-6207-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 81
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 43
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 16
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 80
+        }
+      },
+      "n": 3,
+      "pixels": 100
+    },
+    {
+      "id": "DDR_007-5851-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 29,
+          "covered25": 25,
+          "pixels": 459
+        },
+        "strict": {
+          "any_hit": 19,
+          "covered25": 13,
+          "pixels": 223
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 13
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 32,
+          "covered25": 30,
+          "pixels": 675
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 2
+        },
+        "GD": {
+          "any_hit": 32,
+          "covered25": 32,
+          "pixels": 726
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 32,
+          "covered25": 31,
+          "pixels": 713
+        },
+        "UD": {
+          "any_hit": 30,
+          "covered25": 30,
+          "pixels": 637
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 2
+        },
+        "GLD": {
+          "any_hit": 32,
+          "covered25": 31,
+          "pixels": 743
+        },
+        "GUD": {
+          "any_hit": 32,
+          "covered25": 30,
+          "pixels": 694
+        },
+        "LUD": {
+          "any_hit": 31,
+          "covered25": 29,
+          "pixels": 693
+        },
+        "GLUD": {
+          "any_hit": 28,
+          "covered25": 27,
+          "pixels": 639
+        },
+        "ED": {
+          "any_hit": 30,
+          "covered25": 30,
+          "pixels": 596
+        },
+        "GLED": {
+          "any_hit": 32,
+          "covered25": 29,
+          "pixels": 648
+        }
+      },
+      "n": 58,
+      "pixels": 1328
+    },
+    {
+      "id": "DDR_007-5883-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 23
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 27
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 48
+        },
+        "UD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 39
+        },
+        "GUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 46
+        },
+        "GLUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "GLED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        }
+      },
+      "n": 4,
+      "pixels": 116
+    },
+    {
+      "id": "DDR_20170502160732595",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 59
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 39
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 73
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 82
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 78
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 67
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 70
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 68
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 68
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 68
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 62
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 66
+        }
+      },
+      "n": 6,
+      "pixels": 136
+    },
+    {
+      "id": "DDR_007-6161-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 3
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 1,
+      "pixels": 72
+    },
+    {
+      "id": "DDR_007-6129-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 9,
+          "covered25": 7,
+          "pixels": 97
+        },
+        "strict": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 49
+        },
+        "G": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 32
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 9,
+          "covered25": 8,
+          "pixels": 142
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 7
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 7
+        },
+        "GD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 130
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 7
+        },
+        "LD": {
+          "any_hit": 8,
+          "covered25": 7,
+          "pixels": 150
+        },
+        "UD": {
+          "any_hit": 9,
+          "covered25": 7,
+          "pixels": 123
+        },
+        "GLU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "GLD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 135
+        },
+        "GUD": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 115
+        },
+        "LUD": {
+          "any_hit": 8,
+          "covered25": 7,
+          "pixels": 144
+        },
+        "GLUD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 128
+        },
+        "ED": {
+          "any_hit": 8,
+          "covered25": 8,
+          "pixels": 106
+        },
+        "GLED": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 119
+        }
+      },
+      "n": 12,
+      "pixels": 234
+    },
+    {
+      "id": "DDR_007-5935-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 18,
+          "covered25": 14,
+          "pixels": 355
+        },
+        "strict": {
+          "any_hit": 10,
+          "covered25": 6,
+          "pixels": 162
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 21,
+          "covered25": 20,
+          "pixels": 523
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 21,
+          "covered25": 18,
+          "pixels": 529
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 21,
+          "covered25": 18,
+          "pixels": 576
+        },
+        "UD": {
+          "any_hit": 17,
+          "covered25": 15,
+          "pixels": 420
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 20,
+          "covered25": 18,
+          "pixels": 578
+        },
+        "GUD": {
+          "any_hit": 21,
+          "covered25": 20,
+          "pixels": 505
+        },
+        "LUD": {
+          "any_hit": 20,
+          "covered25": 18,
+          "pixels": 537
+        },
+        "GLUD": {
+          "any_hit": 19,
+          "covered25": 18,
+          "pixels": 532
+        },
+        "ED": {
+          "any_hit": 17,
+          "covered25": 14,
+          "pixels": 340
+        },
+        "GLED": {
+          "any_hit": 22,
+          "covered25": 19,
+          "pixels": 538
+        }
+      },
+      "n": 41,
+      "pixels": 1252
+    },
+    {
+      "id": "DDR_007-2846-100",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 112
+        },
+        "strict": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 72
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 135
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 135
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 136
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 136
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 136
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 136
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 136
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 136
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 131
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 135
+        }
+      },
+      "n": 3,
+      "pixels": 136
+    },
+    {
+      "id": "DDR_007-5937-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 6,
+          "covered25": 4,
+          "pixels": 91
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 30
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 87
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 97
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 70
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 62
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 73
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 55
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 39
+        },
+        "GLUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 33
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 8
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 52
+        }
+      },
+      "n": 17,
+      "pixels": 628
+    },
+    {
+      "id": "DDR_20170504201513545",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 1,
+      "pixels": 156
+    },
+    {
+      "id": "DDR_007-5938-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 18
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 11
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 21
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 19
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 17
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 16
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 24
+        },
+        "GUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "LUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "GLUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "GLED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        }
+      },
+      "n": 2,
+      "pixels": 40
+    },
+    {
+      "id": "DDR_007-3036-100",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 4,
+      "pixels": 59
+    },
+    {
+      "id": "DDR_007-6262-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 80
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 48
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 41
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 30
+        },
+        "D": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 103
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 37
+        },
+        "GU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 35
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 106
+        },
+        "LU": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 74
+        },
+        "LD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 122
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 103
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 85
+        },
+        "GLD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 123
+        },
+        "GUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 116
+        },
+        "LUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 123
+        },
+        "GLUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 124
+        },
+        "ED": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 96
+        },
+        "GLED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 124
+        }
+      },
+      "n": 11,
+      "pixels": 236
+    },
+    {
+      "id": "DDR_007-5869-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 9,
+          "covered25": 8,
+          "pixels": 196
+        },
+        "strict": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 112
+        },
+        "G": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 9
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 14
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 19
+        },
+        "D": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 259
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 27
+        },
+        "GU": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 53
+        },
+        "GD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 263
+        },
+        "LU": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 73
+        },
+        "LD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 256
+        },
+        "UD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 259
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 83
+        },
+        "GLD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 257
+        },
+        "GUD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 260
+        },
+        "LUD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 254
+        },
+        "GLUD": {
+          "any_hit": 9,
+          "covered25": 8,
+          "pixels": 241
+        },
+        "ED": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 253
+        },
+        "GLED": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 260
+        }
+      },
+      "n": 12,
+      "pixels": 328
+    },
+    {
+      "id": "DDR_20170505094751770",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 5,
+          "covered25": 3,
+          "pixels": 55
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 28
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 15
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 5,
+          "covered25": 3,
+          "pixels": 70
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 26
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 8
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 62
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 21
+        },
+        "LD": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 78
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 71
+        },
+        "GLU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 46
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 76
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 73
+        },
+        "LUD": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 84
+        },
+        "GLUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 79
+        },
+        "ED": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 84
+        },
+        "GLED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 90
+        }
+      },
+      "n": 17,
+      "pixels": 392
+    },
+    {
+      "id": "DDR_007-5863-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 58
+        },
+        "strict": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 30
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 86
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 96
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 93
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 63
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 96
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 88
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 82
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 90
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 60
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 92
+        }
+      },
+      "n": 3,
+      "pixels": 100
+    },
+    {
+      "id": "DDR_007-6106-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 217
+        },
+        "strict": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 131
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 3,
+          "covered25": 0,
+          "pixels": 23
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 8,
+          "covered25": 7,
+          "pixels": 290
+        },
+        "GL": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 48
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 31
+        },
+        "GD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 318
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 43
+        },
+        "LD": {
+          "any_hit": 8,
+          "covered25": 7,
+          "pixels": 310
+        },
+        "UD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 260
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 54
+        },
+        "GLD": {
+          "any_hit": 9,
+          "covered25": 7,
+          "pixels": 317
+        },
+        "GUD": {
+          "any_hit": 8,
+          "covered25": 7,
+          "pixels": 305
+        },
+        "LUD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 296
+        },
+        "GLUD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 297
+        },
+        "ED": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 235
+        },
+        "GLED": {
+          "any_hit": 8,
+          "covered25": 7,
+          "pixels": 294
+        }
+      },
+      "n": 19,
+      "pixels": 612
+    },
+    {
+      "id": "DDR_007-5939-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 86
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 100
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 27
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 102
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 3
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 103
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 100
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 27
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 105
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 101
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 102
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 103
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 95
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 104
+        }
+      },
+      "n": 5,
+      "pixels": 180
+    },
+    {
+      "id": "DDR_20170524181209695",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 114
+        },
+        "strict": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 48
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 176
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 14
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "GD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 112
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 15
+        },
+        "LD": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 195
+        },
+        "UD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 132
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 11
+        },
+        "GLD": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 146
+        },
+        "GUD": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 117
+        },
+        "LUD": {
+          "any_hit": 7,
+          "covered25": 5,
+          "pixels": 166
+        },
+        "GLUD": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 134
+        },
+        "ED": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 144
+        },
+        "GLED": {
+          "any_hit": 6,
+          "covered25": 4,
+          "pixels": 109
+        }
+      },
+      "n": 14,
+      "pixels": 380
+    },
+    {
+      "id": "DDR_007-5944-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 73
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 113
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 106
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 6,
+          "covered25": 4,
+          "pixels": 113
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 92
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 6,
+          "covered25": 4,
+          "pixels": 121
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 100
+        },
+        "LUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 109
+        },
+        "GLUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 106
+        },
+        "ED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 86
+        },
+        "GLED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 118
+        }
+      },
+      "n": 10,
+      "pixels": 256
+    },
+    {
+      "id": "DDR_20170511152728021",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 64
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 27
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 88
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 50
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 15
+        },
+        "LD": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 122
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 98
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 19
+        },
+        "GLD": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 98
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 67
+        },
+        "LUD": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 112
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 88
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 86
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 83
+        }
+      },
+      "n": 9,
+      "pixels": 268
+    },
+    {
+      "id": "DDR_20170524102406516",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 96
+        },
+        "strict": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 63
+        },
+        "G": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 48
+        },
+        "L": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 49
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 130
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 54
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 2
+        },
+        "GD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 131
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 44
+        },
+        "LD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 158
+        },
+        "UD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 136
+        },
+        "GLU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 45
+        },
+        "GLD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 154
+        },
+        "GUD": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 145
+        },
+        "LUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 156
+        },
+        "GLUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 169
+        },
+        "ED": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 137
+        },
+        "GLED": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 164
+        }
+      },
+      "n": 12,
+      "pixels": 384
+    },
+    {
+      "id": "DDR_007-5800-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 194
+        },
+        "strict": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 117
+        },
+        "G": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 21
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 11
+        },
+        "D": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 278
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 0,
+          "pixels": 7
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 29
+        },
+        "GD": {
+          "any_hit": 11,
+          "covered25": 10,
+          "pixels": 266
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 38
+        },
+        "LD": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 296
+        },
+        "UD": {
+          "any_hit": 10,
+          "covered25": 9,
+          "pixels": 269
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 61
+        },
+        "GLD": {
+          "any_hit": 11,
+          "covered25": 10,
+          "pixels": 285
+        },
+        "GUD": {
+          "any_hit": 11,
+          "covered25": 11,
+          "pixels": 284
+        },
+        "LUD": {
+          "any_hit": 12,
+          "covered25": 11,
+          "pixels": 298
+        },
+        "GLUD": {
+          "any_hit": 10,
+          "covered25": 9,
+          "pixels": 289
+        },
+        "ED": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 261
+        },
+        "GLED": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 290
+        }
+      },
+      "n": 14,
+      "pixels": 384
+    },
+    {
+      "id": "DDR_007-6236-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 24
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 18
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 27
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 20
+        },
+        "LU": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 41
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 29
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 26
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 38
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 22
+        },
+        "GUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 50
+        },
+        "LUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 34
+        },
+        "GLUD": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 36
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 34
+        }
+      },
+      "n": 4,
+      "pixels": 79
+    },
+    {
+      "id": "DDR_20170503161702278",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 57
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 43
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 30
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 38
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 60
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 19
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 22
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 61
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 48
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 63
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 63
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 48
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 65
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 63
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 63
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 63
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 63
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 65
+        }
+      },
+      "n": 4,
+      "pixels": 112
+    },
+    {
+      "id": "DDR_007-5886-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 60
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 42
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 66
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 71
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 71
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 71
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 65
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 66
+        }
+      },
+      "n": 3,
+      "pixels": 92
+    },
+    {
+      "id": "DDR_20170514222317943",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 61
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 5
+        },
+        "G": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 23
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 108
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 18
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 116
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 114
+        },
+        "UD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 75
+        },
+        "GLU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 18
+        },
+        "GLD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 108
+        },
+        "GUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 84
+        },
+        "LUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 97
+        },
+        "GLUD": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 81
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 50
+        },
+        "GLED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 58
+        }
+      },
+      "n": 11,
+      "pixels": 236
+    },
+    {
+      "id": "DDR_007-2976-100",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 325
+        },
+        "strict": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 249
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 42
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 57
+        },
+        "D": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 397
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 24
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 55
+        },
+        "GD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 401
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 78
+        },
+        "LD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 406
+        },
+        "UD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 405
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 76
+        },
+        "GLD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 407
+        },
+        "GUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 408
+        },
+        "LUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 407
+        },
+        "GLUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 408
+        },
+        "ED": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 405
+        },
+        "GLED": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 408
+        }
+      },
+      "n": 9,
+      "pixels": 576
+    },
+    {
+      "id": "DDR_20170528180525740",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 28
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "G": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 3
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 34
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 35
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 44
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 44
+        },
+        "GUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 5
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 32
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 32
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 4
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 11
+        }
+      },
+      "n": 6,
+      "pixels": 104
+    },
+    {
+      "id": "DDR_007-5846-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 2,
+          "pixels": 49
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 15
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 64
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 42
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 89
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 60
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 71
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 74
+        },
+        "LUD": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 77
+        },
+        "GLUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 89
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 56
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 71
+        }
+      },
+      "n": 6,
+      "pixels": 156
+    },
+    {
+      "id": "DDR_007-5844-300",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 10,
+          "covered25": 9,
+          "pixels": 232
+        },
+        "strict": {
+          "any_hit": 9,
+          "covered25": 7,
+          "pixels": 145
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 300
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 3
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 284
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 2
+        },
+        "LD": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 303
+        },
+        "UD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 284
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "GLD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 290
+        },
+        "GUD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 291
+        },
+        "LUD": {
+          "any_hit": 10,
+          "covered25": 9,
+          "pixels": 290
+        },
+        "GLUD": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 279
+        },
+        "ED": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 275
+        },
+        "GLED": {
+          "any_hit": 9,
+          "covered25": 9,
+          "pixels": 285
+        }
+      },
+      "n": 15,
+      "pixels": 428
+    },
+    {
+      "id": "DDR_20170505100939670",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 93
+        },
+        "strict": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 73
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 22
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 111
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 34
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 9
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 110
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 21
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 111
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 109
+        },
+        "GLU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 32
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 112
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 109
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 111
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 111
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 107
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 110
+        }
+      },
+      "n": 17,
+      "pixels": 524
+    },
+    {
+      "id": "DDR_20170502095044024",
+      "role": "lesion_confirm",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 125
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 42
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 175
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 0,
+          "pixels": 5
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 195
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 189
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 152
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 205
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 178
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 171
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 182
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 138
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 161
+        }
+      },
+      "n": 7,
+      "pixels": 464
+    },
+    {
+      "id": "DDR_20170522100404106",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 123
+        },
+        "strict": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 61
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 166
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 177
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 177
+        },
+        "UD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 141
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 181
+        },
+        "GUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 131
+        },
+        "LUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 155
+        },
+        "GLUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 144
+        },
+        "ED": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 132
+        },
+        "GLED": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 160
+        }
+      },
+      "n": 12,
+      "pixels": 260
+    },
+    {
+      "id": "DDR_20170602084034474",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 1,
+      "pixels": 36
+    },
+    {
+      "id": "DDR_007-5941-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 21,
+          "covered25": 20,
+          "pixels": 512
+        },
+        "strict": {
+          "any_hit": 15,
+          "covered25": 14,
+          "pixels": 299
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 30
+        },
+        "U": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 25
+        },
+        "D": {
+          "any_hit": 23,
+          "covered25": 22,
+          "pixels": 650
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 32
+        },
+        "GU": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 50
+        },
+        "GD": {
+          "any_hit": 24,
+          "covered25": 23,
+          "pixels": 676
+        },
+        "LU": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 53
+        },
+        "LD": {
+          "any_hit": 21,
+          "covered25": 20,
+          "pixels": 628
+        },
+        "UD": {
+          "any_hit": 21,
+          "covered25": 21,
+          "pixels": 615
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 51
+        },
+        "GLD": {
+          "any_hit": 23,
+          "covered25": 22,
+          "pixels": 656
+        },
+        "GUD": {
+          "any_hit": 23,
+          "covered25": 22,
+          "pixels": 633
+        },
+        "LUD": {
+          "any_hit": 22,
+          "covered25": 21,
+          "pixels": 618
+        },
+        "GLUD": {
+          "any_hit": 21,
+          "covered25": 20,
+          "pixels": 591
+        },
+        "ED": {
+          "any_hit": 19,
+          "covered25": 19,
+          "pixels": 545
+        },
+        "GLED": {
+          "any_hit": 21,
+          "covered25": 20,
+          "pixels": 619
+        }
+      },
+      "n": 54,
+      "pixels": 1372
+    },
+    {
+      "id": "DDR_007-5843-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 52
+        },
+        "strict": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 29
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 63
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 8
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 63
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 66
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 61
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 66
+        },
+        "GUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 63
+        },
+        "LUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 63
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 62
+        },
+        "ED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 57
+        },
+        "GLED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 67
+        }
+      },
+      "n": 4,
+      "pixels": 68
+    },
+    {
+      "id": "DDR_20170504152807089",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 6
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 6,
+      "pixels": 180
+    },
+    {
+      "id": "DDR_007-5942-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 1,
+      "pixels": 32
+    },
+    {
+      "id": "DDR_007-5873-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 16,
+          "covered25": 16,
+          "pixels": 357
+        },
+        "strict": {
+          "any_hit": 13,
+          "covered25": 12,
+          "pixels": 269
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 18,
+          "covered25": 18,
+          "pixels": 451
+        },
+        "GL": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 42
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 9
+        },
+        "GD": {
+          "any_hit": 17,
+          "covered25": 17,
+          "pixels": 448
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 19
+        },
+        "LD": {
+          "any_hit": 18,
+          "covered25": 18,
+          "pixels": 480
+        },
+        "UD": {
+          "any_hit": 17,
+          "covered25": 17,
+          "pixels": 467
+        },
+        "GLU": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 42
+        },
+        "GLD": {
+          "any_hit": 18,
+          "covered25": 18,
+          "pixels": 472
+        },
+        "GUD": {
+          "any_hit": 17,
+          "covered25": 17,
+          "pixels": 460
+        },
+        "LUD": {
+          "any_hit": 18,
+          "covered25": 18,
+          "pixels": 478
+        },
+        "GLUD": {
+          "any_hit": 17,
+          "covered25": 17,
+          "pixels": 464
+        },
+        "ED": {
+          "any_hit": 17,
+          "covered25": 17,
+          "pixels": 461
+        },
+        "GLED": {
+          "any_hit": 18,
+          "covered25": 18,
+          "pixels": 475
+        }
+      },
+      "n": 20,
+      "pixels": 536
+    },
+    {
+      "id": "DDR_20170521093537739",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 6,
+          "covered25": 4,
+          "pixels": 130
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 54
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 187
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 60
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 5
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 198
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "LD": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 181
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 167
+        },
+        "GLU": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 84
+        },
+        "GLD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 178
+        },
+        "GUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 159
+        },
+        "LUD": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 168
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 94
+        },
+        "ED": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 174
+        },
+        "GLED": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 219
+        }
+      },
+      "n": 12,
+      "pixels": 660
+    },
+    {
+      "id": "DDR_20170505100940129",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 90
+        },
+        "strict": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 41
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 121
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 84
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 109
+        },
+        "UD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 102
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 4
+        },
+        "GLD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 86
+        },
+        "GUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 76
+        },
+        "LUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 108
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 68
+        },
+        "ED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 72
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 70
+        }
+      },
+      "n": 21,
+      "pixels": 388
+    },
+    {
+      "id": "DDR_20170527183435821",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 70
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 34
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 101
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 102
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 108
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 89
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 106
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 101
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 105
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 105
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 84
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 106
+        }
+      },
+      "n": 3,
+      "pixels": 108
+    },
+    {
+      "id": "DDR_007-6107-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 38
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 4
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 55
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 59
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 54
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 39
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 63
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 51
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 41
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 46
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 35
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 53
+        }
+      },
+      "n": 4,
+      "pixels": 140
+    },
+    {
+      "id": "DDR_20170525181244148",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 40
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 17
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 41
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 59
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 49
+        },
+        "UD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 31
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 64
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 45
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 56
+        },
+        "GLUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 31
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 32
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 51
+        }
+      },
+      "n": 9,
+      "pixels": 300
+    },
+    {
+      "id": "DDR_007-7253-400",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 4
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 20
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 25
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 30
+        },
+        "UD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 14
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 32
+        },
+        "GUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 29
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 31
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 34
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 33
+        }
+      },
+      "n": 5,
+      "pixels": 100
+    },
+    {
+      "id": "DDR_007-6126-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 59
+        },
+        "strict": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 27
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 76
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 55
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 16
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 52
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 78
+        },
+        "GLU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 20
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 49
+        },
+        "GUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 73
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 65
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 56
+        },
+        "ED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 62
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 51
+        }
+      },
+      "n": 13,
+      "pixels": 227
+    },
+    {
+      "id": "DDR_20170503161702100",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 15,
+          "covered25": 14,
+          "pixels": 357
+        },
+        "strict": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 260
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 5,
+          "covered25": 3,
+          "pixels": 65
+        },
+        "U": {
+          "any_hit": 5,
+          "covered25": 3,
+          "pixels": 81
+        },
+        "D": {
+          "any_hit": 17,
+          "covered25": 17,
+          "pixels": 460
+        },
+        "GL": {
+          "any_hit": 5,
+          "covered25": 3,
+          "pixels": 56
+        },
+        "GU": {
+          "any_hit": 4,
+          "covered25": 2,
+          "pixels": 71
+        },
+        "GD": {
+          "any_hit": 17,
+          "covered25": 16,
+          "pixels": 468
+        },
+        "LU": {
+          "any_hit": 8,
+          "covered25": 7,
+          "pixels": 217
+        },
+        "LD": {
+          "any_hit": 18,
+          "covered25": 17,
+          "pixels": 490
+        },
+        "UD": {
+          "any_hit": 17,
+          "covered25": 16,
+          "pixels": 459
+        },
+        "GLU": {
+          "any_hit": 9,
+          "covered25": 8,
+          "pixels": 236
+        },
+        "GLD": {
+          "any_hit": 18,
+          "covered25": 17,
+          "pixels": 488
+        },
+        "GUD": {
+          "any_hit": 17,
+          "covered25": 16,
+          "pixels": 475
+        },
+        "LUD": {
+          "any_hit": 17,
+          "covered25": 16,
+          "pixels": 482
+        },
+        "GLUD": {
+          "any_hit": 16,
+          "covered25": 15,
+          "pixels": 474
+        },
+        "ED": {
+          "any_hit": 17,
+          "covered25": 16,
+          "pixels": 455
+        },
+        "GLED": {
+          "any_hit": 18,
+          "covered25": 18,
+          "pixels": 503
+        }
+      },
+      "n": 23,
+      "pixels": 668
+    },
+    {
+      "id": "DDR_20170502085516832",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 160
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 88
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 3
+        },
+        "D": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 201
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 21
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 52
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 207
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 69
+        },
+        "LD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 206
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 202
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 77
+        },
+        "GLD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 208
+        },
+        "GUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 204
+        },
+        "LUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 204
+        },
+        "GLUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 207
+        },
+        "ED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 212
+        },
+        "GLED": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 212
+        }
+      },
+      "n": 4,
+      "pixels": 224
+    },
+    {
+      "id": "DDR_20170505094752269",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 33,
+          "covered25": 22,
+          "pixels": 405
+        },
+        "strict": {
+          "any_hit": 11,
+          "covered25": 8,
+          "pixels": 148
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 5,
+          "covered25": 2,
+          "pixels": 67
+        },
+        "U": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 21
+        },
+        "D": {
+          "any_hit": 43,
+          "covered25": 39,
+          "pixels": 770
+        },
+        "GL": {
+          "any_hit": 7,
+          "covered25": 4,
+          "pixels": 92
+        },
+        "GU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 29
+        },
+        "GD": {
+          "any_hit": 48,
+          "covered25": 44,
+          "pixels": 908
+        },
+        "LU": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 54
+        },
+        "LD": {
+          "any_hit": 50,
+          "covered25": 46,
+          "pixels": 1027
+        },
+        "UD": {
+          "any_hit": 36,
+          "covered25": 31,
+          "pixels": 730
+        },
+        "GLU": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 118
+        },
+        "GLD": {
+          "any_hit": 49,
+          "covered25": 45,
+          "pixels": 1021
+        },
+        "GUD": {
+          "any_hit": 42,
+          "covered25": 38,
+          "pixels": 865
+        },
+        "LUD": {
+          "any_hit": 45,
+          "covered25": 43,
+          "pixels": 924
+        },
+        "GLUD": {
+          "any_hit": 45,
+          "covered25": 42,
+          "pixels": 954
+        },
+        "ED": {
+          "any_hit": 43,
+          "covered25": 35,
+          "pixels": 714
+        },
+        "GLED": {
+          "any_hit": 45,
+          "covered25": 43,
+          "pixels": 938
+        }
+      },
+      "n": 91,
+      "pixels": 2268
+    },
+    {
+      "id": "DDR_20170504113211634",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 100
+        },
+        "strict": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 75
+        },
+        "G": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 12
+        },
+        "L": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 29
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 124
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 33
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 7
+        },
+        "GD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 113
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 15
+        },
+        "LD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 123
+        },
+        "UD": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 110
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 27
+        },
+        "GLD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 117
+        },
+        "GUD": {
+          "any_hit": 5,
+          "covered25": 5,
+          "pixels": 98
+        },
+        "LUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 118
+        },
+        "GLUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 111
+        },
+        "ED": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 110
+        },
+        "GLED": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 106
+        }
+      },
+      "n": 9,
+      "pixels": 200
+    },
+    {
+      "id": "DDR_007-2852-100",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 42
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 35
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 53
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 53
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 56
+        },
+        "UD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 51
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 55
+        },
+        "GUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 53
+        },
+        "LUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 55
+        },
+        "GLUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 55
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 52
+        },
+        "GLED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 55
+        }
+      },
+      "n": 1,
+      "pixels": 56
+    },
+    {
+      "id": "DDR_20170504152732434",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 47
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 17
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 2
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 69
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 13
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 63
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 76
+        },
+        "UD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 70
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 6
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 73
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 64
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 73
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 65
+        },
+        "ED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 69
+        },
+        "GLED": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 64
+        }
+      },
+      "n": 5,
+      "pixels": 140
+    },
+    {
+      "id": "DDR_007-5803-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 28
+        },
+        "strict": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 18
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 36
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 43
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 43
+        },
+        "UD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 36
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 44
+        },
+        "GUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 36
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 39
+        },
+        "GLUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 36
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 34
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 40
+        }
+      },
+      "n": 3,
+      "pixels": 72
+    },
+    {
+      "id": "DDR_20170615104926501",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 12,
+          "covered25": 8,
+          "pixels": 174
+        },
+        "strict": {
+          "any_hit": 7,
+          "covered25": 5,
+          "pixels": 80
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 8,
+          "covered25": 4,
+          "pixels": 66
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 14,
+          "covered25": 13,
+          "pixels": 277
+        },
+        "GL": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 26
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 3
+        },
+        "GD": {
+          "any_hit": 15,
+          "covered25": 14,
+          "pixels": 283
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 11
+        },
+        "LD": {
+          "any_hit": 15,
+          "covered25": 14,
+          "pixels": 265
+        },
+        "UD": {
+          "any_hit": 12,
+          "covered25": 10,
+          "pixels": 232
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 20
+        },
+        "GLD": {
+          "any_hit": 14,
+          "covered25": 12,
+          "pixels": 267
+        },
+        "GUD": {
+          "any_hit": 12,
+          "covered25": 12,
+          "pixels": 267
+        },
+        "LUD": {
+          "any_hit": 13,
+          "covered25": 11,
+          "pixels": 233
+        },
+        "GLUD": {
+          "any_hit": 13,
+          "covered25": 11,
+          "pixels": 235
+        },
+        "ED": {
+          "any_hit": 13,
+          "covered25": 11,
+          "pixels": 236
+        },
+        "GLED": {
+          "any_hit": 13,
+          "covered25": 11,
+          "pixels": 242
+        }
+      },
+      "n": 50,
+      "pixels": 1036
+    },
+    {
+      "id": "DDR_007-6258-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 23
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 1
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 34
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 46
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 26
+        },
+        "UD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 34
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 31
+        },
+        "GUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 49
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 28
+        },
+        "GLUD": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 36
+        },
+        "ED": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 29
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 30
+        }
+      },
+      "n": 4,
+      "pixels": 104
+    },
+    {
+      "id": "DDR_007-5856-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 20,
+          "covered25": 20,
+          "pixels": 467
+        },
+        "strict": {
+          "any_hit": 18,
+          "covered25": 16,
+          "pixels": 281
+        },
+        "G": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 2
+        },
+        "L": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 19
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 24,
+          "covered25": 23,
+          "pixels": 644
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 0,
+          "pixels": 13
+        },
+        "GU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 8
+        },
+        "GD": {
+          "any_hit": 23,
+          "covered25": 23,
+          "pixels": 657
+        },
+        "LU": {
+          "any_hit": 2,
+          "covered25": 0,
+          "pixels": 7
+        },
+        "LD": {
+          "any_hit": 24,
+          "covered25": 23,
+          "pixels": 665
+        },
+        "UD": {
+          "any_hit": 21,
+          "covered25": 21,
+          "pixels": 644
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 24
+        },
+        "GLD": {
+          "any_hit": 24,
+          "covered25": 24,
+          "pixels": 672
+        },
+        "GUD": {
+          "any_hit": 23,
+          "covered25": 22,
+          "pixels": 657
+        },
+        "LUD": {
+          "any_hit": 23,
+          "covered25": 22,
+          "pixels": 653
+        },
+        "GLUD": {
+          "any_hit": 23,
+          "covered25": 22,
+          "pixels": 655
+        },
+        "ED": {
+          "any_hit": 22,
+          "covered25": 22,
+          "pixels": 644
+        },
+        "GLED": {
+          "any_hit": 23,
+          "covered25": 22,
+          "pixels": 677
+        }
+      },
+      "n": 31,
+      "pixels": 948
+    },
+    {
+      "id": "DDR_007-5951-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 11,
+          "covered25": 10,
+          "pixels": 200
+        },
+        "strict": {
+          "any_hit": 6,
+          "covered25": 5,
+          "pixels": 102
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 13,
+          "covered25": 12,
+          "pixels": 266
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 13,
+          "covered25": 12,
+          "pixels": 276
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 12,
+          "covered25": 12,
+          "pixels": 273
+        },
+        "UD": {
+          "any_hit": 11,
+          "covered25": 11,
+          "pixels": 260
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 12,
+          "covered25": 12,
+          "pixels": 276
+        },
+        "GUD": {
+          "any_hit": 12,
+          "covered25": 10,
+          "pixels": 267
+        },
+        "LUD": {
+          "any_hit": 12,
+          "covered25": 12,
+          "pixels": 284
+        },
+        "GLUD": {
+          "any_hit": 10,
+          "covered25": 10,
+          "pixels": 245
+        },
+        "ED": {
+          "any_hit": 11,
+          "covered25": 11,
+          "pixels": 233
+        },
+        "GLED": {
+          "any_hit": 11,
+          "covered25": 11,
+          "pixels": 262
+        }
+      },
+      "n": 33,
+      "pixels": 876
+    },
+    {
+      "id": "DDR_20170614102011786",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 3,
+      "pixels": 67
+    },
+    {
+      "id": "DDR_20170524111743769",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 9,
+          "covered25": 7,
+          "pixels": 150
+        },
+        "strict": {
+          "any_hit": 6,
+          "covered25": 4,
+          "pixels": 63
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 10,
+          "covered25": 7,
+          "pixels": 218
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 10,
+          "covered25": 7,
+          "pixels": 225
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 10,
+          "covered25": 8,
+          "pixels": 232
+        },
+        "UD": {
+          "any_hit": 8,
+          "covered25": 6,
+          "pixels": 198
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 10,
+          "covered25": 8,
+          "pixels": 235
+        },
+        "GUD": {
+          "any_hit": 8,
+          "covered25": 6,
+          "pixels": 206
+        },
+        "LUD": {
+          "any_hit": 9,
+          "covered25": 7,
+          "pixels": 230
+        },
+        "GLUD": {
+          "any_hit": 10,
+          "covered25": 7,
+          "pixels": 212
+        },
+        "ED": {
+          "any_hit": 8,
+          "covered25": 6,
+          "pixels": 180
+        },
+        "GLED": {
+          "any_hit": 9,
+          "covered25": 7,
+          "pixels": 218
+        }
+      },
+      "n": 26,
+      "pixels": 712
+    },
+    {
+      "id": "DDR_007-5932-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 15,
+          "covered25": 15,
+          "pixels": 333
+        },
+        "strict": {
+          "any_hit": 11,
+          "covered25": 10,
+          "pixels": 227
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 54
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 16,
+          "covered25": 16,
+          "pixels": 449
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 55
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 16,
+          "covered25": 16,
+          "pixels": 444
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 42
+        },
+        "LD": {
+          "any_hit": 16,
+          "covered25": 16,
+          "pixels": 433
+        },
+        "UD": {
+          "any_hit": 15,
+          "covered25": 15,
+          "pixels": 413
+        },
+        "GLU": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 44
+        },
+        "GLD": {
+          "any_hit": 16,
+          "covered25": 15,
+          "pixels": 420
+        },
+        "GUD": {
+          "any_hit": 16,
+          "covered25": 15,
+          "pixels": 419
+        },
+        "LUD": {
+          "any_hit": 16,
+          "covered25": 15,
+          "pixels": 410
+        },
+        "GLUD": {
+          "any_hit": 15,
+          "covered25": 12,
+          "pixels": 345
+        },
+        "ED": {
+          "any_hit": 15,
+          "covered25": 14,
+          "pixels": 387
+        },
+        "GLED": {
+          "any_hit": 15,
+          "covered25": 14,
+          "pixels": 371
+        }
+      },
+      "n": 27,
+      "pixels": 712
+    },
+    {
+      "id": "DDR_20170605153241003",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "strict": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 3
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "UD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLUD": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "ED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLED": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        }
+      },
+      "n": 2,
+      "pixels": 44
+    },
+    {
+      "id": "DDR_007-5888-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 62
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 39
+        },
+        "G": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 26
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 95
+        },
+        "GL": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 4
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 94
+        },
+        "LU": {
+          "any_hit": 1,
+          "covered25": 0,
+          "pixels": 2
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 86
+        },
+        "UD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "GLU": {
+          "any_hit": 1,
+          "covered25": 1,
+          "pixels": 13
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 94
+        },
+        "GUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 88
+        },
+        "LUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "GLUD": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 69
+        },
+        "ED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 71
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 71
+        }
+      },
+      "n": 5,
+      "pixels": 192
+    },
+    {
+      "id": "DDR_007-6084-300",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 4,
+          "covered25": 3,
+          "pixels": 25
+        },
+        "strict": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 9
+        },
+        "G": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "L": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "U": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "D": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 40
+        },
+        "GL": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 38
+        },
+        "LU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "LD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 33
+        },
+        "UD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 35
+        },
+        "GLU": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "GLD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 34
+        },
+        "GUD": {
+          "any_hit": 4,
+          "covered25": 4,
+          "pixels": 36
+        },
+        "LUD": {
+          "any_hit": 3,
+          "covered25": 3,
+          "pixels": 30
+        },
+        "GLUD": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 25
+        },
+        "ED": {
+          "any_hit": 4,
+          "covered25": 2,
+          "pixels": 14
+        },
+        "GLED": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 9
+        }
+      },
+      "n": 4,
+      "pixels": 55
+    },
+    {
+      "id": "DDR_20170502085446271",
+      "role": "fresh",
+      "stats": {
+        "base": {
+          "any_hit": 0,
+          "covered25": 0,
+          "pixels": 0
+        },
+        "standard": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 236
+        },
+        "strict": {
+          "any_hit": 5,
+          "covered25": 4,
+          "pixels": 148
+        },
+        "G": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 39
+        },
+        "L": {
+          "any_hit": 3,
+          "covered25": 1,
+          "pixels": 46
+        },
+        "U": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 88
+        },
+        "D": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 288
+        },
+        "GL": {
+          "any_hit": 2,
+          "covered25": 1,
+          "pixels": 57
+        },
+        "GU": {
+          "any_hit": 2,
+          "covered25": 2,
+          "pixels": 116
+        },
+        "GD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 282
+        },
+        "LU": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 105
+        },
+        "LD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 261
+        },
+        "UD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 297
+        },
+        "GLU": {
+          "any_hit": 3,
+          "covered25": 2,
+          "pixels": 114
+        },
+        "GLD": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 295
+        },
+        "GUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 296
+        },
+        "LUD": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 285
+        },
+        "GLUD": {
+          "any_hit": 7,
+          "covered25": 7,
+          "pixels": 318
+        },
+        "ED": {
+          "any_hit": 6,
+          "covered25": 6,
+          "pixels": 291
+        },
+        "GLED": {
+          "any_hit": 7,
+          "covered25": 6,
+          "pixels": 297
+        }
+      },
+      "n": 8,
+      "pixels": 396
+    }
+  ]
+}

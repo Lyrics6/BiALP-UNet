@@ -1,0 +1,10 @@
+{
+ "arm": "multi",
+ "fold": 1,
+ "parent": "b87408551b0795c2e1c611e00caca8b5bb538834685957d40c2ee0a9554f42f1",
+ "seed": 64191,
+ "steps": 580,
+ "batch": 12,
+ "code": "8d661ca3c7ec4e42ed7169934b51dce5a26e0f0c842c9380f5b0292388c0c2c2",
+ "data": "045fe5a11ad40dcc1f64db7d63ca24a3a3a74dbad2b9e9c12736d998bb37e3de"
+}

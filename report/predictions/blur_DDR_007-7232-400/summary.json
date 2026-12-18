@@ -1,0 +1,39 @@
+{
+  "source": "57b14e386920d3c90fe2ca5997cee22d7a5b126de527f62058c5dbde351f1c27",
+  "selection": "86270505385749f1ce7516b957f91560c7a91bc9d85e532ebb268be3cab76ad4",
+  "primary": "balanced_ML",
+  "baseline": "AC + 5.4 limit",
+  "centers": [
+    [
+      664.8300045004054,
+      511.83551501740715
+    ],
+    [
+      1171.9112661988304,
+      602.8273697022292
+    ]
+  ],
+  "review": [],
+  "device": "cuda",
+  "version": "5.6",
+  "stable_digest": "21d15380598da590177deca47b8d69a62ca1b7302de20adc91521f75e594fa33",
+  "limit_level": 1,
+  "aligned": {
+    "prior_pixels": 3475,
+    "branches": {
+      "M": 14,
+      "L": 283
+    },
+    "pixels": 3772,
+    "added": 297
+  },
+  "native": {
+    "prior_pixels": 27233,
+    "branches": {
+      "M": 142,
+      "L": 2230
+    },
+    "pixels": 29605,
+    "added": 2372
+  }
+}

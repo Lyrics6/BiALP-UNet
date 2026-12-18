@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.1　TJDR 大病灶评估 · 5.6 稳定版</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 "Microsoft YaHei",sans-serif;background:#0c1921;color:#e7f0f4;font-variant-numeric:tabular-nums}
+main{max-width:1200px;margin:auto;padding:28px 4% 60px}h1{font-size:clamp(25px,3vw,34px);margin:4px 0 6px;letter-spacing:.04em}h2{font-size:22px;margin:27px 0 10px}h3{font-size:17px;margin:0 0 5px}
+header,.bar,nav,.key,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:9px}small,p,footer{color:#aec5d0}small{font-size:14px}p{margin:5px 0 10px}strong,a{color:#80e6d4}a{text-underline-offset:3px}nav,.key{justify-content:flex-start;gap:9px}.key{font-size:15px;color:#d8e7ee;margin:10px 0}i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px}button,select{background:#1a3343;border:1px solid #415a68;color:#e7f0f4;padding:7px 10px;font:inherit;border-radius:6px;cursor:pointer;max-width:100%}button:hover,select:hover{border-color:#82e9d7}input{accent-color:#80e6d4;width:16px;height:16px;vertical-align:middle}label{cursor:pointer}section{border-top:1px solid #294553;margin-top:20px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;background:#122834;border-radius:10px;overflow:hidden}td,th{padding:9px 13px;text-align:right;border-bottom:1px solid #27404f}th{font-size:14px;color:#b9d0db;font-weight:500;background:#193442}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:bold;color:#80e6d4}#bars{margin:12px 0 5px}.stripe{display:flex;height:11px;gap:2px;border-radius:5px;overflow:hidden;margin:5px 0 9px}.stripe span{min-width:0}.red{background:#ff8074}.gold{background:#f8bf61}.blue{background:#778ddf}.green{background:#50dbc9}#pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:7px 0}figure{margin:0;min-width:0}figcaption{margin-bottom:5px;color:#c1dbe7}.crop{width:100%;aspect-ratio:1;position:relative;overflow:hidden;border-radius:8px;background:#050c13}.crop img,.crop canvas{position:absolute;display:block}.crop canvas{width:100%;height:100%;inset:0;image-rendering:pixelated;cursor:pointer}.navline{margin:12px 0}.info{background:#142d3b;padding:11px 14px;border-radius:7px}#detail{font-size:17px}#links{font-size:14px;display:flex;gap:14px;flex-wrap:wrap}#all{max-height:360px;overflow:auto}#all th{position:sticky;top:0}#all table{overflow:visible}#all a{font-size:15px}summary{cursor:pointer;font-size:18px;margin:14px 0}footer{margin-top:20px;font-size:14px}#no{margin:16px 0;color:#ffc478}
+@media(max-width:700px){main{padding:15px 12px}.bar{gap:6px}button,select{font-size:14px;padding:6px}#pair{gap:6px}td,th{padding:7px 10px}body{font-size:15px}#detail{font-size:15px}figcaption{font-size:13px}}
+</style>
+<main>
+<header><strong>6.1 · TJDR 训练集专项评估</strong><small>5.6 稳定版　/　balanced_ML　/　原图坐标</small></header>
+<h1>大病灶漏检与覆盖</h1>
+<p id="intro"></p>
+<div class="scroll"><table><thead><tr><th>类型</th><th>张数</th><th>标注块</th><th>完全漏检</th><th>有命中但不足 10%</th><th>覆盖至少一半</th><th>总面积覆盖率</th></tr></thead><tbody id="score"></tbody></table></div>
+<div class="key"><span><i class="red"></i>完全漏检</span><span><i class="gold"></i>命中但不足 10%</span><span><i class="blue"></i>10% 至不足 50%</span><span><i class="green"></i>至少 50%</span></div>
+<div id="bars"></div>
+<small>条形长度按标注块数占比计算。总面积覆盖率按原图命中像素总数除以标注像素总数计算。模型只输出合并掩膜，类型来自人工标注。</small>
+<section>
+<h2>逐块核对</h2>
+<nav>
+<select id="type" aria-label="病灶类型"><option value="all">两类全部</option><option value="HE">大出血</option><option value="SE">大软性渗出</option><option value="weak">大出血 · 绿通道差值 ≤ 6</option><option value="big">出血面积 ≥ 7023 样例</option></select>
+<select id="filter" aria-label="覆盖筛选"><option value="all">全部覆盖情况</option><option value="miss">完全漏检</option><option value="low">有命中但不足 10%</option><option value="mid">10% 至不足 50%</option><option value="good">覆盖至少一半</option><option value="out">视野外有漏检</option></select>
+<select id="sort" aria-label="排序"><option value="miss_px">漏掉像素多的在前</option><option value="diameter960">面积大的在前</option><option value="coverage">覆盖率高的在前</option><option value="id">按图号</option></select>
+</nav>
+<div id="no" hidden>此组合没有标注块，可以更换筛选条件。</div>
+<div id="inspector">
+<div class="bar navline"><nav><button id="prev" aria-label="上一块">‹</button><select id="pick" aria-label="选择标注块"></select><button id="next" aria-label="下一块">›</button></nav><label><input id="showFP" type="checkbox"> 显示附近标注外预测</label></div>
+<div class="info" id="detail"></div>
+<div class="key"><span><i style="background:#19ffe2"></i>已覆盖</span><span><i style="background:#ffad42"></i>视野内漏检</span><span><i style="background:#e66afd"></i>有效视野外漏检</span><span id="fpKey" hidden><i style="background:#76a9ff"></i>四类标注外预测</span></div>
+<div id="pair">
+<figure><figcaption>原图局部</figcaption><div class="crop"><img alt="原图局部" id="left"></div></figure>
+<figure><figcaption>人工标注内的命中与漏检</figcaption><div class="crop"><img alt="病灶局部" id="right"><canvas id="layer" title="点击切换叠加图"></canvas></div></figure>
+</div>
+<div class="bar"><small id="note"></small><div id="links"></div></div>
+</div></section>
+<section><h2>困难样本和误差来源</h2>
+<div class="scroll"><table><thead><tr><th>按条件分组</th><th>标注块</th><th>完全漏检</th><th>覆盖 ≥ 25%</th><th>覆盖率中位数</th><th>总面积覆盖率</th></tr></thead><tbody id="subset"></tbody></table></div>
+<p id="breakdown"></p>
+<div class="scroll"><table><thead><tr><th>输出范围检查</th><th>标注像素</th><th>范围外漏掉</th><th>范围内漏掉</th><th>范围内覆盖率</th></tr></thead><tbody id="fov"></tbody></table></div>
+<p><small>这里的范围指 5.6 把对齐图的有效视野映回原图后允许输出的位置。超出范围的标注仍计入总漏检。范围内覆盖率只看允许预测的区域，用来检查可见区域内的识别能力。</small></p>
+<small>以 DDR_007-7023-400 的第 11 块出血作参照。等效直径为 89.09 px，绿通道差值为 6。颜色差取病灶内部与周围背景的绿色通道中位数之差的绝对值。两种困难样本单独统计，不能相加。</small>
+<details><summary id="sum"></summary><div id="all"><table><thead><tr><th>原图</th><th>Dice</th><th>精确率</th><th>召回率</th><th>大出血覆盖</th><th>大软性渗出覆盖</th><th>5.6 掩膜</th></tr></thead><tbody id="photos"></tbody></table></div></details>
+<details><summary>指标和数据范围</summary>
+<p>使用 TJDR 训练集内含大型病灶的照片。5.6 配置和权重冻结，推理只输入原图。没有使用 TJDR 测试集。样本由标注尺寸筛选，不能代表随机人群或整个数据库。以后用这些图训练时，本页成绩只能当作增训前基线。</p>
+<p>每类标注在原图分辨率上按八连通划分。等效直径按长边 960 px 折算，严格大于 50 px 纳入。所有标注像素均保留，包括预测有效视野之外的像素。至少有一个像素重叠算触及，零重叠算完全漏检。右图默认只给当前块着色。覆盖率不惩罚标注以外的误报，应结合整图精确率阅读。</p>
+<p>整图 Dice、精确率和召回率基于全部尺寸的四类标注并集，先逐图计算后等权平均。总面积覆盖率按原图像素加权，高分辨率和大面积标注的贡献更大。每块等权和分辨率归一化结果另见汇总文件。</p></details>
+</section>
+<footer><a href="photos.csv">逐图 CSV</a><a href="lesions.csv">逐块 CSV</a><a href="summary.json">指标汇总</a><a href="../../large_lesion_study/tjdr/compare.html">7023 原图对照</a><a href="README.md">复核说明</a></footer>
+</main>
+<script>
+const M=@@METRICS@@,B=@@PATCHES@@,P=@@PHOTOS@@;
+const $=id=>document.getElementById(id),pct=x=>x>0&&x<.00005?'&lt;0.01%':(x*100).toFixed(2)+'%',fmt=n=>n.toLocaleString('zh-CN'),label=k=>k==='HE'?'大出血':'大软性渗出';
+$('intro').innerHTML=M.photos+' 张图，'+B.length+' 块大病灶。按整图计算的四类病灶平均 Dice 为 <strong>'+M.dice.toFixed(4)+'</strong>，平均精确率为 '+pct(M.precision)+'，平均召回率为 '+pct(M.recall)+'。';
+const tr=xs=>'<tr>'+xs.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+for(const k of ['HE','SE']){
+ const g=M[k].large;
+ if(!g)continue;
+$('fov').innerHTML+=tr([label(k),fmt(g.area),fmt(g.outside_field),fmt(g.miss_px-g.outside_field),pct(g.hit/Math.max(g.area-g.outside_field,1))]);
+ $('score').innerHTML+=tr([label(k),g.photos,g.n,g.missed+' ('+pct(g.missed/g.n)+')',g.tiny_overlap,g.ge50,pct(g.coverage)]);
+ const vals=[g.missed,g.tiny_overlap,g.ge10-g.ge50,g.ge50];
+ $('bars').innerHTML+='<small>'+label(k)+'　'+vals.join(' / ')+' 块</small><div class="stripe">'+vals.map((v,i)=>v?'<span class="'+['red','gold','blue','green'][i]+'" style="flex:'+v+'" title="'+v+' 块"></span>':'').join('')+'</div>';
+}
+for(const [name,g] of [['出血 · 绿通道差值 ≤ 6',M.HE.low6],['出血 · 绿通道差值 > 6',M.HE.above6],['出血 · 面积 ≥ 7023 样例',M.HE.ge7023],['出血 · 等效直径 > 100 px',M.HE.gt100],['软性渗出 · 等效直径 > 100 px',M.SE.gt100]])if(g)$('subset').innerHTML+=tr([name,g.n,g.missed,g.ge25,pct(g.median),pct(g.coverage)]);
+$('breakdown').innerHTML=['HE','SE'].map(k=>{const g=M[k].large;if(!g)return '';return label(k)+'共漏掉 '+fmt(g.miss_px)+' 像素，其中 '+pct(g.missed_whole_px/Math.max(g.miss_px,1))+' 来自完全没命中的块，'+pct(1-g.missed_whole_px/Math.max(g.miss_px,1))+' 来自命中后未盖住的部分。'}).join('<br>');
+const src=r=>'../../TJDR/train/image/'+r.id+'.png',mask=r=>'runs/'+r.id+'/stable_native.png';
+function photoCov(r,k){const b=B.filter(x=>x.id===r.id&&x.kind===k);return b.length?pct(b.reduce((s,a)=>s+a.hit,0)/b.reduce((s,a)=>s+a.area,0)):'—'}
+$('sum').textContent='展开 '+P.length+' 张照片的整图成绩';
+$('photos').innerHTML=P.map(r=>tr(['<a href="'+src(r)+'">'+r.id+'</a>',r.dice.toFixed(4),pct(r.precision),pct(r.recall),photoCov(r,'HE'),photoCov(r,'SE'),'<a href="'+mask(r)+'">查看</a>'])).join('');
+let rows=[],i=0;
+function draw(){
+ const b=rows[i];if(!b)return;
+ $('pick').value=i;
+ $('detail').innerHTML='<b>'+b.id+'　'+label(b.kind)+' #'+b.index+'</b>　覆盖 <strong>'+pct(b.coverage)+'</strong>　命中 '+fmt(b.hit)+' / '+fmt(b.area)+' px　漏掉 '+fmt(b.miss_px)+' px';
+ $('note').textContent='等效直径 '+b.diameter960.toFixed(2)+' px　绿通道差值 '+b.abs_green_diff+'　有效视野外 '+fmt(b.outside_field)+' px';
+ $('links').innerHTML='<a href="'+src(b)+'">完整原图</a><a href="'+mask(b)+'">完整掩膜</a>';
+ for(const id of ['left','right']){
+  const im=$(id);im.src=src(b);im.style.width=b.long_side/b.side*100+'%';im.style.left=-b.left/b.side*100+'%';im.style.top=-b.top/b.side*100+'%';
+ }
+ const c=$('layer');c.width=c.height=b.side;c.style.opacity=1;
+ const ctx=c.getContext('2d'),data=ctx.createImageData(b.side,b.side),pixels=new Uint32Array(data.data.buffer);
+ const colors=[[25,255,226,202],[255,173,66,162],[230,106,253,190],[118,169,255,196]];
+ $('fpKey').hidden=!$('showFP').checked;
+ b.parts.forEach((runs,j)=>{if(j===3&&!$('showFP').checked)return;const z=new Uint32Array(new Uint8Array(colors[j]).buffer)[0];for(let n=0;n<runs.length;n+=2)pixels.fill(z,runs[n],runs[n+1])});
+ ctx.putImageData(data,0,0)
+}
+function filter(){
+ const t=$('type').value,f=$('filter').value,s=$('sort').value;
+ rows=B.filter(b=>t==='all'||b.kind===t||(t==='weak'&&b.kind==='HE'&&b.low6)||(t==='big'&&b.kind==='HE'&&b.ge7023)).filter(b=>({all:true,miss:b.missed,low:b.hit&&b.coverage<.1,mid:b.coverage>=.1&&b.coverage<.5,good:b.coverage>=.5,out:b.outside_field>0})[f]);
+ rows.sort((a,b)=>s==='id'?a.id.localeCompare(b.id):b[s]-a[s]);
+ $('inspector').hidden=!rows.length;$('no').hidden=!!rows.length;
+ $('pick').innerHTML=rows.map((b,j)=>'<option value="'+j+'">'+b.num+' · '+label(b.kind)+' #'+b.index+'　'+(j+1)+'/'+rows.length+'</option>').join('');
+ i=0;draw()
+}
+for(const id of ['type','filter','sort'])$(id).onchange=filter;
+$('pick').onchange=e=>{i=+e.target.value;draw()};
+$('showFP').onchange=draw;
+$('layer').onclick=()=>{$('layer').style.opacity=$('layer').style.opacity==='0'?1:0};
+$('prev').onclick=()=>{i=(i+rows.length-1)%rows.length;draw()};
+$('next').onclick=()=>{i=(i+1)%rows.length;draw()};
+filter();
+</script></html>

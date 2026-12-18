@@ -1,0 +1,1354 @@
+{
+  "code": "c2856c4b79438cf8534a3978877b83484d879cfe0471f0926ab553a405554d91",
+  "summary": {
+    "base": {
+      "components": 44.46875,
+      "extra": 0.0,
+      "area": 0.006294709842556494
+    },
+    "standard": {
+      "components": 66.90625,
+      "extra": 25.5,
+      "area": 0.00667745772706639
+    },
+    "strict": {
+      "components": 50.71875,
+      "extra": 6.90625,
+      "area": 0.006372523190177406
+    },
+    "UD": {
+      "components": 26.15625,
+      "extra": 18.28125,
+      "area": 0.0015787601536392578
+    },
+    "GLUD": {
+      "components": 22.8125,
+      "extra": 13.625,
+      "area": 0.0009409131757987914
+    },
+    "ED": {
+      "components": 27.03125,
+      "extra": 17.28125,
+      "area": 0.0015544369785407805
+    },
+    "GLED": {
+      "components": 23.34375,
+      "extra": 13.84375,
+      "area": 0.000946045247616796
+    }
+  },
+  "rows": [
+    {
+      "id": "rfmid_train_1255",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 183,
+          "extra": 0,
+          "area": 0.025165976168942214
+        },
+        "standard": {
+          "components": 219,
+          "extra": 41,
+          "area": 0.0260282755197822
+        },
+        "strict": {
+          "components": 197,
+          "extra": 15,
+          "area": 0.025358841596267494
+        },
+        "UD": {
+          "components": 98,
+          "extra": 32,
+          "area": 0.005693808690660969
+        },
+        "GLUD": {
+          "components": 75,
+          "extra": 16,
+          "area": 0.0037500148104850336
+        },
+        "ED": {
+          "components": 93,
+          "extra": 25,
+          "area": 0.0055707171039380094
+        },
+        "GLED": {
+          "components": 76,
+          "extra": 15,
+          "area": 0.003455779841152611
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1284",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 38,
+          "extra": 0,
+          "area": 0.01141652438727858
+        },
+        "standard": {
+          "components": 39,
+          "extra": 1,
+          "area": 0.011420467465008471
+        },
+        "strict": {
+          "components": 38,
+          "extra": 0,
+          "area": 0.01141652438727858
+        },
+        "UD": {
+          "components": 1,
+          "extra": 1,
+          "area": 0.00019846824573786158
+        },
+        "GLUD": {
+          "components": 1,
+          "extra": 2,
+          "area": 0.00015640874995235447
+        },
+        "ED": {
+          "components": 2,
+          "extra": 1,
+          "area": 0.00026352902828106784
+        },
+        "GLED": {
+          "components": 1,
+          "extra": 2,
+          "area": 0.00022278389173885786
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1869",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 6,
+          "extra": 0,
+          "area": 0.0001963072044159773
+        },
+        "standard": {
+          "components": 10,
+          "extra": 4,
+          "area": 0.00021909286207140324
+        },
+        "strict": {
+          "components": 6,
+          "extra": 0,
+          "area": 0.0001963072044159773
+        },
+        "UD": {
+          "components": 3,
+          "extra": 3,
+          "area": 3.797609609237656e-05
+        },
+        "GLUD": {
+          "components": 1,
+          "extra": 1,
+          "area": 1.0516457379427356e-05
+        },
+        "ED": {
+          "components": 4,
+          "extra": 3,
+          "area": 5.199803926494637e-05
+        },
+        "GLED": {
+          "components": 3,
+          "extra": 2,
+          "area": 3.6223353195805334e-05
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1859",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 40,
+          "extra": 0,
+          "area": 0.0024296625006662827
+        },
+        "standard": {
+          "components": 53,
+          "extra": 13,
+          "area": 0.00258195571430496
+        },
+        "strict": {
+          "components": 43,
+          "extra": 3,
+          "area": 0.0024671500609465724
+        },
+        "UD": {
+          "components": 8,
+          "extra": 8,
+          "area": 0.00025011231624505855
+        },
+        "GLUD": {
+          "components": 3,
+          "extra": 3,
+          "area": 3.221587211587405e-05
+        },
+        "ED": {
+          "components": 6,
+          "extra": 6,
+          "area": 3.9244789668428384e-05
+        },
+        "GLED": {
+          "components": 4,
+          "extra": 4,
+          "area": 1.3472091975729148e-05
+        }
+      }
+    },
+    {
+      "id": "rfmid_validation_441",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 59,
+          "extra": 0,
+          "area": 0.010009661505088743
+        },
+        "standard": {
+          "components": 69,
+          "extra": 18,
+          "area": 0.010293320135419025
+        },
+        "strict": {
+          "components": 64,
+          "extra": 6,
+          "area": 0.010118912856909688
+        },
+        "UD": {
+          "components": 18,
+          "extra": 6,
+          "area": 0.0016183679164319298
+        },
+        "GLUD": {
+          "components": 11,
+          "extra": 4,
+          "area": 0.0008305735301086196
+        },
+        "ED": {
+          "components": 21,
+          "extra": 10,
+          "area": 0.002053398901694844
+        },
+        "GLED": {
+          "components": 18,
+          "extra": 8,
+          "area": 0.001225457934280705
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1876",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 14,
+          "extra": 0,
+          "area": 0.003359962805012657
+        },
+        "standard": {
+          "components": 35,
+          "extra": 21,
+          "area": 0.0034963990778547533
+        },
+        "strict": {
+          "components": 15,
+          "extra": 1,
+          "area": 0.0033710885096650167
+        },
+        "UD": {
+          "components": 15,
+          "extra": 7,
+          "area": 0.0013304000510611287
+        },
+        "GLUD": {
+          "components": 12,
+          "extra": 7,
+          "area": 0.0001686422599936642
+        },
+        "ED": {
+          "components": 15,
+          "extra": 4,
+          "area": 0.00018445247186807021
+        },
+        "GLED": {
+          "components": 9,
+          "extra": 5,
+          "area": 5.035845263699695e-05
+        }
+      }
+    },
+    {
+      "id": "rfmid_validation_560",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 19,
+          "extra": 0,
+          "area": 0.0035702124223733313
+        },
+        "standard": {
+          "components": 60,
+          "extra": 41,
+          "area": 0.004000252758401584
+        },
+        "strict": {
+          "components": 30,
+          "extra": 11,
+          "area": 0.0036503696006534273
+        },
+        "UD": {
+          "components": 43,
+          "extra": 25,
+          "area": 0.0013223008971753078
+        },
+        "GLUD": {
+          "components": 26,
+          "extra": 20,
+          "area": 0.0005669511368862271
+        },
+        "ED": {
+          "components": 38,
+          "extra": 26,
+          "area": 0.0009022070723204976
+        },
+        "GLED": {
+          "components": 32,
+          "extra": 20,
+          "area": 0.000627215292819438
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_148",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 15,
+          "extra": 0,
+          "area": 0.005598080207135546
+        },
+        "standard": {
+          "components": 29,
+          "extra": 15,
+          "area": 0.005773719151354722
+        },
+        "strict": {
+          "components": 18,
+          "extra": 3,
+          "area": 0.005619130567491402
+        },
+        "UD": {
+          "components": 14,
+          "extra": 13,
+          "area": 0.0010992235048323733
+        },
+        "GLUD": {
+          "components": 14,
+          "extra": 10,
+          "area": 0.0019261079725608552
+        },
+        "ED": {
+          "components": 14,
+          "extra": 12,
+          "area": 0.0023234335242776436
+        },
+        "GLED": {
+          "components": 14,
+          "extra": 14,
+          "area": 0.0021931844195757825
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1863",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 78,
+          "extra": 0,
+          "area": 0.004327075632200327
+        },
+        "standard": {
+          "components": 114,
+          "extra": 38,
+          "area": 0.00492130939849492
+        },
+        "strict": {
+          "components": 91,
+          "extra": 13,
+          "area": 0.004434798797715801
+        },
+        "UD": {
+          "components": 38,
+          "extra": 25,
+          "area": 0.0011586094812778309
+        },
+        "GLUD": {
+          "components": 30,
+          "extra": 16,
+          "area": 0.0006205791056869635
+        },
+        "ED": {
+          "components": 41,
+          "extra": 23,
+          "area": 0.0010221991684239984
+        },
+        "GLED": {
+          "components": 25,
+          "extra": 15,
+          "area": 0.0004180127183589547
+        }
+      }
+    },
+    {
+      "id": "rfmid_validation_565",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 14,
+          "extra": 0,
+          "area": 0.0013112994492308467
+        },
+        "standard": {
+          "components": 26,
+          "extra": 16,
+          "area": 0.0014779157412641909
+        },
+        "strict": {
+          "components": 19,
+          "extra": 5,
+          "area": 0.0013615766461251189
+        },
+        "UD": {
+          "components": 16,
+          "extra": 22,
+          "area": 0.00047997184476973923
+        },
+        "GLUD": {
+          "components": 11,
+          "extra": 9,
+          "area": 0.0002864630985836446
+        },
+        "ED": {
+          "components": 15,
+          "extra": 15,
+          "area": 0.0007757888404499926
+        },
+        "GLED": {
+          "components": 10,
+          "extra": 7,
+          "area": 0.0003449249554374496
+        }
+      }
+    },
+    {
+      "id": "rfmid_test_616",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 20,
+          "extra": 0,
+          "area": 0.002484361517919131
+        },
+        "standard": {
+          "components": 61,
+          "extra": 43,
+          "area": 0.003343702401120187
+        },
+        "strict": {
+          "components": 27,
+          "extra": 7,
+          "area": 0.002623097069226113
+        },
+        "UD": {
+          "components": 30,
+          "extra": 29,
+          "area": 0.002450994739756692
+        },
+        "GLUD": {
+          "components": 13,
+          "extra": 13,
+          "area": 0.0005163069884082642
+        },
+        "ED": {
+          "components": 34,
+          "extra": 29,
+          "area": 0.0017579023652948042
+        },
+        "GLED": {
+          "components": 17,
+          "extra": 13,
+          "area": 0.00030732558833825247
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_815",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 121,
+          "extra": 0,
+          "area": 0.01496137120209446
+        },
+        "standard": {
+          "components": 142,
+          "extra": 24,
+          "area": 0.015180751942310113
+        },
+        "strict": {
+          "components": 122,
+          "extra": 3,
+          "area": 0.01498047643172285
+        },
+        "UD": {
+          "components": 43,
+          "extra": 17,
+          "area": 0.0019263341873590578
+        },
+        "GLUD": {
+          "components": 29,
+          "extra": 5,
+          "area": 0.0011496077828117496
+        },
+        "ED": {
+          "components": 50,
+          "extra": 16,
+          "area": 0.0021167276826212903
+        },
+        "GLED": {
+          "components": 30,
+          "extra": 10,
+          "area": 0.0010672576551031716
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_320",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 47,
+          "extra": 0,
+          "area": 0.011106862907400546
+        },
+        "standard": {
+          "components": 52,
+          "extra": 6,
+          "area": 0.011246790854361942
+        },
+        "strict": {
+          "components": 50,
+          "extra": 3,
+          "area": 0.011136425149716333
+        },
+        "UD": {
+          "components": 9,
+          "extra": 9,
+          "area": 0.00035803160138009685
+        },
+        "GLUD": {
+          "components": 10,
+          "extra": 7,
+          "area": 0.00035737466266196825
+        },
+        "ED": {
+          "components": 8,
+          "extra": 9,
+          "area": 0.001560229455555468
+        },
+        "GLED": {
+          "components": 8,
+          "extra": 10,
+          "area": 0.0006707344312093191
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_578",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 51,
+          "extra": 0,
+          "area": 0.008340452376884355
+        },
+        "standard": {
+          "components": 58,
+          "extra": 16,
+          "area": 0.008434423751757856
+        },
+        "strict": {
+          "components": 51,
+          "extra": 0,
+          "area": 0.008340452376884355
+        },
+        "UD": {
+          "components": 9,
+          "extra": 9,
+          "area": 0.000938399463771735
+        },
+        "GLUD": {
+          "components": 7,
+          "extra": 6,
+          "area": 0.0005171711330450668
+        },
+        "ED": {
+          "components": 5,
+          "extra": 3,
+          "area": 0.0003331712381878639
+        },
+        "GLED": {
+          "components": 6,
+          "extra": 4,
+          "area": 0.00045211402736341296
+        }
+      }
+    },
+    {
+      "id": "rfmid_test_594",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 13,
+          "extra": 0,
+          "area": 0.004120310009292788
+        },
+        "standard": {
+          "components": 52,
+          "extra": 40,
+          "area": 0.004616549590017158
+        },
+        "strict": {
+          "components": 27,
+          "extra": 14,
+          "area": 0.00422622907074457
+        },
+        "UD": {
+          "components": 44,
+          "extra": 24,
+          "area": 0.0023337304810480955
+        },
+        "GLUD": {
+          "components": 20,
+          "extra": 18,
+          "area": 0.00048570619339767285
+        },
+        "ED": {
+          "components": 38,
+          "extra": 25,
+          "area": 0.0005319360599981742
+        },
+        "GLED": {
+          "components": 21,
+          "extra": 16,
+          "area": 0.00038388344923960646
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_271",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 57,
+          "extra": 0,
+          "area": 0.006934897604523371
+        },
+        "standard": {
+          "components": 88,
+          "extra": 32,
+          "area": 0.007461773539382825
+        },
+        "strict": {
+          "components": 66,
+          "extra": 10,
+          "area": 0.007115127325062061
+        },
+        "UD": {
+          "components": 21,
+          "extra": 19,
+          "area": 0.0007886694705324407
+        },
+        "GLUD": {
+          "components": 21,
+          "extra": 19,
+          "area": 0.000686056928911873
+        },
+        "ED": {
+          "components": 24,
+          "extra": 20,
+          "area": 0.001681267028090841
+        },
+        "GLED": {
+          "components": 27,
+          "extra": 24,
+          "area": 0.0007610430170192109
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1882",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 21,
+          "extra": 0,
+          "area": 0.0037642716213309893
+        },
+        "standard": {
+          "components": 38,
+          "extra": 17,
+          "area": 0.00392498807776105
+        },
+        "strict": {
+          "components": 26,
+          "extra": 5,
+          "area": 0.0038127787699989714
+        },
+        "UD": {
+          "components": 20,
+          "extra": 16,
+          "area": 0.0021395743526925557
+        },
+        "GLUD": {
+          "components": 30,
+          "extra": 8,
+          "area": 0.000441239725835258
+        },
+        "ED": {
+          "components": 29,
+          "extra": 10,
+          "area": 0.0011425478993482509
+        },
+        "GLED": {
+          "components": 27,
+          "extra": 10,
+          "area": 0.0008614402064651262
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1852",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 10,
+          "extra": 0,
+          "area": 0.002704459986644642
+        },
+        "standard": {
+          "components": 24,
+          "extra": 15,
+          "area": 0.002864372825361122
+        },
+        "strict": {
+          "components": 13,
+          "extra": 3,
+          "area": 0.0027167609742382174
+        },
+        "UD": {
+          "components": 10,
+          "extra": 11,
+          "area": 0.002361789617966471
+        },
+        "GLUD": {
+          "components": 25,
+          "extra": 6,
+          "area": 0.0006490235358895957
+        },
+        "ED": {
+          "components": 11,
+          "extra": 14,
+          "area": 0.0023547604821987137
+        },
+        "GLED": {
+          "components": 14,
+          "extra": 5,
+          "area": 0.0002319614803359927
+        }
+      }
+    },
+    {
+      "id": "rfmid_validation_440",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 48,
+          "extra": 0,
+          "area": 0.009476713448914036
+        },
+        "standard": {
+          "components": 66,
+          "extra": 21,
+          "area": 0.009894126004604705
+        },
+        "strict": {
+          "components": 56,
+          "extra": 8,
+          "area": 0.00955506060053421
+        },
+        "UD": {
+          "components": 25,
+          "extra": 18,
+          "area": 0.0019863307263702687
+        },
+        "GLUD": {
+          "components": 25,
+          "extra": 8,
+          "area": 0.00145040987411127
+        },
+        "ED": {
+          "components": 29,
+          "extra": 15,
+          "area": 0.0031937985925164646
+        },
+        "GLED": {
+          "components": 31,
+          "extra": 11,
+          "area": 0.002206887833872436
+        }
+      }
+    },
+    {
+      "id": "rfmid_test_574",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 11,
+          "extra": 0,
+          "area": 0.0011783019606057103
+        },
+        "standard": {
+          "components": 21,
+          "extra": 15,
+          "area": 0.0012553762216562325
+        },
+        "strict": {
+          "components": 13,
+          "extra": 2,
+          "area": 0.001186476503444402
+        },
+        "UD": {
+          "components": 7,
+          "extra": 12,
+          "area": 0.0013552224234716817
+        },
+        "GLUD": {
+          "components": 9,
+          "extra": 5,
+          "area": 0.00010159788956659742
+        },
+        "ED": {
+          "components": 10,
+          "extra": 20,
+          "area": 0.001320188668448717
+        },
+        "GLED": {
+          "components": 8,
+          "extra": 4,
+          "area": 6.65641345436328e-05
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1705",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 17,
+          "extra": 0,
+          "area": 0.0007864938419975141
+        },
+        "standard": {
+          "components": 52,
+          "extra": 37,
+          "area": 0.001386444437091818
+        },
+        "strict": {
+          "components": 27,
+          "extra": 10,
+          "area": 0.0008855171167363447
+        },
+        "UD": {
+          "components": 31,
+          "extra": 34,
+          "area": 0.0019396702773991769
+        },
+        "GLUD": {
+          "components": 36,
+          "extra": 43,
+          "area": 0.002418065355598509
+        },
+        "ED": {
+          "components": 33,
+          "extra": 34,
+          "area": 0.0016224400259903483
+        },
+        "GLED": {
+          "components": 43,
+          "extra": 49,
+          "area": 0.00253926510024891
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1544",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 17,
+          "extra": 0,
+          "area": 0.002571122014377715
+        },
+        "standard": {
+          "components": 62,
+          "extra": 47,
+          "area": 0.0031802247412527824
+        },
+        "strict": {
+          "components": 32,
+          "extra": 15,
+          "area": 0.002673843676350227
+        },
+        "UD": {
+          "components": 42,
+          "extra": 40,
+          "area": 0.0018754108274081772
+        },
+        "GLUD": {
+          "components": 47,
+          "extra": 47,
+          "area": 0.0022474362237100078
+        },
+        "ED": {
+          "components": 50,
+          "extra": 44,
+          "area": 0.0021000478182961616
+        },
+        "GLED": {
+          "components": 57,
+          "extra": 53,
+          "area": 0.0024423348787789606
+        }
+      }
+    },
+    {
+      "id": "rfmid_validation_349",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 40,
+          "extra": 0,
+          "area": 0.011019959093322958
+        },
+        "standard": {
+          "components": 44,
+          "extra": 5,
+          "area": 0.011210558970287452
+        },
+        "strict": {
+          "components": 42,
+          "extra": 2,
+          "area": 0.011096856285063805
+        },
+        "UD": {
+          "components": 3,
+          "extra": 2,
+          "area": 0.00022937709331244182
+        },
+        "GLUD": {
+          "components": 4,
+          "extra": 2,
+          "area": 8.478408320144699e-05
+        },
+        "ED": {
+          "components": 5,
+          "extra": 3,
+          "area": 0.00023529226190789162
+        },
+        "GLED": {
+          "components": 5,
+          "extra": 2,
+          "area": 8.14978784261971e-05
+        }
+      }
+    },
+    {
+      "id": "rfmid_validation_598",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 33,
+          "extra": 0,
+          "area": 0.0024287551455432696
+        },
+        "standard": {
+          "components": 46,
+          "extra": 13,
+          "area": 0.0024810180101354725
+        },
+        "strict": {
+          "components": 34,
+          "extra": 1,
+          "area": 0.002433452931124591
+        },
+        "UD": {
+          "components": 5,
+          "extra": 5,
+          "area": 6.987956052215887e-05
+        },
+        "GLUD": {
+          "components": 3,
+          "extra": 3,
+          "area": 3.4646168662246834e-05
+        },
+        "ED": {
+          "components": 6,
+          "extra": 6,
+          "area": 6.518177494083726e-05
+        },
+        "GLED": {
+          "components": 2,
+          "extra": 2,
+          "area": 2.5250597499603624e-05
+        }
+      }
+    },
+    {
+      "id": "rfmid_test_521",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 146,
+          "extra": 0,
+          "area": 0.01430151372865078
+        },
+        "standard": {
+          "components": 233,
+          "extra": 98,
+          "area": 0.016521128352425807
+        },
+        "strict": {
+          "components": 178,
+          "extra": 34,
+          "area": 0.014793012504046018
+        },
+        "UD": {
+          "components": 114,
+          "extra": 75,
+          "area": 0.0064114967871507335
+        },
+        "GLUD": {
+          "components": 118,
+          "extra": 77,
+          "area": 0.004626455605044697
+        },
+        "ED": {
+          "components": 79,
+          "extra": 55,
+          "area": 0.0038035827455881388
+        },
+        "GLED": {
+          "components": 72,
+          "extra": 39,
+          "area": 0.002280327089890546
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_910",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 28,
+          "extra": 0,
+          "area": 0.0018000728710537495
+        },
+        "standard": {
+          "components": 44,
+          "extra": 21,
+          "area": 0.002338055921299262
+        },
+        "strict": {
+          "components": 34,
+          "extra": 10,
+          "area": 0.0019296360261862263
+        },
+        "UD": {
+          "components": 14,
+          "extra": 14,
+          "area": 0.0006208508550510557
+        },
+        "GLUD": {
+          "components": 9,
+          "extra": 9,
+          "area": 0.0005024682767574223
+        },
+        "ED": {
+          "components": 15,
+          "extra": 13,
+          "area": 0.0005761285476956832
+        },
+        "GLED": {
+          "components": 15,
+          "extra": 14,
+          "area": 0.0004906300189280589
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1855",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 11,
+          "extra": 0,
+          "area": 0.0014465251466298425
+        },
+        "standard": {
+          "components": 24,
+          "extra": 15,
+          "area": 0.0016445508653665322
+        },
+        "strict": {
+          "components": 14,
+          "extra": 3,
+          "area": 0.0014553132702424174
+        },
+        "UD": {
+          "components": 16,
+          "extra": 19,
+          "area": 0.0008313564937495935
+        },
+        "GLUD": {
+          "components": 7,
+          "extra": 5,
+          "area": 9.725523464582983e-05
+        },
+        "ED": {
+          "components": 16,
+          "extra": 9,
+          "area": 0.0008747112369049634
+        },
+        "GLED": {
+          "components": 7,
+          "extra": 6,
+          "area": 9.608348483081983e-05
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1819",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 17,
+          "extra": 0,
+          "area": 0.0017978897649792405
+        },
+        "standard": {
+          "components": 44,
+          "extra": 41,
+          "area": 0.0022168894983430466
+        },
+        "strict": {
+          "components": 21,
+          "extra": 9,
+          "area": 0.001877587616360328
+        },
+        "UD": {
+          "components": 22,
+          "extra": 36,
+          "area": 0.001660762579514722
+        },
+        "GLUD": {
+          "components": 21,
+          "extra": 16,
+          "area": 0.0008397575075669007
+        },
+        "ED": {
+          "components": 29,
+          "extra": 30,
+          "area": 0.001480856400294179
+        },
+        "GLED": {
+          "components": 27,
+          "extra": 21,
+          "area": 0.0006252765251736797
+        }
+      }
+    },
+    {
+      "id": "rfmid_validation_559",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 23,
+          "extra": 0,
+          "area": 0.0029644974223033667
+        },
+        "standard": {
+          "components": 34,
+          "extra": 12,
+          "area": 0.0031839381118737896
+        },
+        "strict": {
+          "components": 26,
+          "extra": 3,
+          "area": 0.0030013634581511975
+        },
+        "UD": {
+          "components": 11,
+          "extra": 10,
+          "area": 0.0014442123249594767
+        },
+        "GLUD": {
+          "components": 10,
+          "extra": 4,
+          "area": 0.0001468789682191364
+        },
+        "ED": {
+          "components": 12,
+          "extra": 16,
+          "area": 0.0017678141951793268
+        },
+        "GLED": {
+          "components": 6,
+          "extra": 4,
+          "area": 0.00015975282200726787
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_378",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 138,
+          "extra": 0,
+          "area": 0.02308216222535583
+        },
+        "standard": {
+          "components": 180,
+          "extra": 54,
+          "area": 0.02391562636899277
+        },
+        "strict": {
+          "components": 147,
+          "extra": 14,
+          "area": 0.023216147004947583
+        },
+        "UD": {
+          "components": 69,
+          "extra": 22,
+          "area": 0.004625102048456515
+        },
+        "GLUD": {
+          "components": 69,
+          "extra": 28,
+          "area": 0.0035722706676448433
+        },
+        "ED": {
+          "components": 84,
+          "extra": 35,
+          "area": 0.006468049555978381
+        },
+        "GLED": {
+          "components": 81,
+          "extra": 28,
+          "area": 0.004740039972125912
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_1822",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 6,
+          "extra": 0,
+          "area": 0.0006435036496350365
+        },
+        "standard": {
+          "components": 17,
+          "extra": 12,
+          "area": 0.0007369343065693431
+        },
+        "strict": {
+          "components": 7,
+          "extra": 1,
+          "area": 0.000647007299270073
+        },
+        "UD": {
+          "components": 10,
+          "extra": 9,
+          "area": 0.0001272992700729927
+        },
+        "GLUD": {
+          "components": 9,
+          "extra": 8,
+          "area": 0.00014715328467153284
+        },
+        "ED": {
+          "components": 12,
+          "extra": 8,
+          "area": 0.00012846715328467152
+        },
+        "GLED": {
+          "components": 14,
+          "extra": 11,
+          "area": 0.00022481751824817518
+        }
+      }
+    },
+    {
+      "id": "rfmid_train_90",
+      "role": "round_holdout",
+      "stats": {
+        "base": {
+          "components": 82,
+          "extra": 0,
+          "area": 0.006131455140003968
+        },
+        "standard": {
+          "components": 105,
+          "extra": 24,
+          "area": 0.006427714650197002
+        },
+        "strict": {
+          "components": 89,
+          "extra": 7,
+          "area": 0.006223420398157016
+        },
+        "UD": {
+          "components": 28,
+          "extra": 13,
+          "area": 0.0008565906902255382
+        },
+        "GLUD": {
+          "components": 24,
+          "extra": 11,
+          "area": 0.0006890825414467711
+        },
+        "ED": {
+          "components": 37,
+          "extra": 14,
+          "area": 0.0014399131847963036
+        },
+        "GLED": {
+          "components": 37,
+          "extra": 15,
+          "area": 0.000971547262916849
+        }
+      }
+    }
+  ]
+}

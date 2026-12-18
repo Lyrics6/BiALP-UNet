@@ -1,0 +1,1194 @@
+{
+  "code": {
+    "inputs.py": "1120d3efe592148663e4f881064717af3b601ad0cc3c390f17e7fe2a7ef41dee",
+    "fit_local.py": "7376b87ef578ed8bdc0f2548a9d5df617ea9eef44a9ddb60c6d9af107727945e",
+    "phase3.py": "769c20a7819c6ebecb9a0b9a3652fd5229ca78363630664dc1db8efe99926824",
+    "generate.py": "29f74cbf6767203a2ef253ec64c8ca4a8225b19954f59228c1f02bf856137616",
+    "global_fit.py": "483b0f88c044b0d9a0b01492b451e09ddb6ed556f8fe1f9e74d18acc2a936b75",
+    "probe.py": "ba6937010d5074eba968f8930f06d88e15087f29f5c43803ee9494b8d3248de5",
+    "score.py": "3277cd1aa660a3a4dbb671d8b1c33cc19358c1931dee3b7ce493156be68d8ec3",
+    "model/fit.json": "c2cc22f737efc22d50d4806d1557da70de5de5484c663cfbd57d72736ef1ca9d",
+    "training.json": "cca0d124d1a8440234a950542664e2f68913b50a02391040a6b3e7ec7842467d"
+  },
+  "base": "05702ad33e96acc13abe85d2b73a35b2a9ac482fae5a5ec200e2ac84299dd0b1",
+  "base_run": "c44312e3c0f9a961cb2071e020c463e9f1f01dd213cc1596a7bb19c3cbfef49b",
+  "calibration": "Spatial noise from 32, pooled normal pixel quantile 0.995 on disjoint 32 per arm",
+  "reference": [
+    "rfmid_train_1809",
+    "rfmid_test_503",
+    "rfmid_train_1010",
+    "rfmid_validation_566",
+    "rfmid_validation_477",
+    "rfmid_train_893",
+    "rfmid_test_529",
+    "rfmid_test_446",
+    "rfmid_validation_184",
+    "rfmid_train_1786",
+    "rfmid_validation_421",
+    "rfmid_train_117",
+    "rfmid_train_883",
+    "rfmid_train_1745",
+    "rfmid_train_1193",
+    "rfmid_train_1886",
+    "rfmid_train_498",
+    "rfmid_train_1743",
+    "rfmid_test_475",
+    "rfmid_train_1817",
+    "normal_IDRiD_259",
+    "normal_IDRiD_298",
+    "normal_IDRiD_143",
+    "normal_IDRiD_149",
+    "normal_IDRiD_335",
+    "normal_IDRiD_251",
+    "normal_IDRiD_205",
+    "normal_IDRiD_171",
+    "normal_IDRiD_342",
+    "normal_IDRiD_175",
+    "normal_IDRiD_331",
+    "normal_IDRiD_227"
+  ],
+  "threshold": [
+    "rfmid_test_533",
+    "rfmid_test_522",
+    "rfmid_train_1137",
+    "rfmid_validation_383",
+    "rfmid_validation_345",
+    "rfmid_validation_382",
+    "rfmid_train_940",
+    "rfmid_train_1894",
+    "rfmid_train_420",
+    "rfmid_train_1733",
+    "rfmid_validation_150",
+    "rfmid_test_532",
+    "rfmid_test_494",
+    "rfmid_train_1767",
+    "rfmid_train_1901",
+    "rfmid_test_245",
+    "rfmid_train_154",
+    "rfmid_train_530",
+    "rfmid_validation_609",
+    "rfmid_train_1874",
+    "normal_IDRiD_395",
+    "normal_IDRiD_393",
+    "normal_IDRiD_144",
+    "normal_IDRiD_378",
+    "normal_IDRiD_396",
+    "normal_IDRiD_305",
+    "normal_IDRiD_355",
+    "normal_IDRiD_235",
+    "normal_IDRiD_160",
+    "normal_IDRiD_179",
+    "normal_IDRiD_358",
+    "normal_IDRiD_230"
+  ],
+  "masks": "Whole aligned FOV. Zero response on unsupported pixels. No scoring of teacher examples.",
+  "primary": "adaptive vs frozen full both. Same feature and calibration method. Local-only ablation.",
+  "optional": "Select adaptive/contrast/detail by highest development mean Dice; lock before scoring earlier confirmation photos.",
+  "rows": [
+    {
+      "id": "normal_IDRiD_393",
+      "role": "normal_calibration",
+      "sha": "38a9963eac7ffbd679d1ac0961aad82d234f229b0de4ae7b4d475a9d970690a5"
+    },
+    {
+      "id": "normal_IDRiD_355",
+      "role": "normal_calibration",
+      "sha": "9be7318509cfc20d78998bda35e154442af8059b40a21b9ec5e97ae122b25cad"
+    },
+    {
+      "id": "normal_IDRiD_342",
+      "role": "normal_calibration",
+      "sha": "ab95a5ab33df7b21285e098114ccb5b1b09ef999f04d7a5ecbb0b29487ce78e7"
+    },
+    {
+      "id": "normal_IDRiD_378",
+      "role": "normal_calibration",
+      "sha": "6cd8caf63c1e6b203b3c422569e0e538affd16330d5f34ed6933f360e94321b6"
+    },
+    {
+      "id": "normal_IDRiD_179",
+      "role": "normal_calibration",
+      "sha": "cbc35a5103898b707e33d0f7b5f1d8d3afcdda3ddda243ed721e6051fb45779f"
+    },
+    {
+      "id": "normal_IDRiD_143",
+      "role": "normal_calibration",
+      "sha": "427ce1088d279c2f00f361baef1c4e8533d970a86c2d5a3f64e15b4788705fa2"
+    },
+    {
+      "id": "normal_IDRiD_305",
+      "role": "normal_calibration",
+      "sha": "96a23bfa45bd8bca14b8a7b99db603f336163c827c0ff3f60fb5435909418cfb"
+    },
+    {
+      "id": "normal_IDRiD_171",
+      "role": "normal_calibration",
+      "sha": "a644a1a029073eefec870720d32d92a5b7950c996acef39dca117646a5f7e0aa"
+    },
+    {
+      "id": "normal_IDRiD_259",
+      "role": "normal_calibration",
+      "sha": "092dc811e6fbf47442849afef25d15472d876b2b6722729faf10142f90580c0a"
+    },
+    {
+      "id": "normal_IDRiD_335",
+      "role": "normal_calibration",
+      "sha": "79fa39f9ae746ccacadd483193c747778e03326ccec65b3c237531463ca9be4e"
+    },
+    {
+      "id": "normal_IDRiD_175",
+      "role": "normal_calibration",
+      "sha": "b8fec927b919a651944837cd5110714b6160233c2c8e2c565b9c5ba08e5270ca"
+    },
+    {
+      "id": "normal_IDRiD_160",
+      "role": "normal_calibration",
+      "sha": "ad474a8e07851ec71cfe8491bffcfd2781e13b583ed5ca1805bb18f948aaea86"
+    },
+    {
+      "id": "normal_IDRiD_395",
+      "role": "normal_calibration",
+      "sha": "18de113a02844b9f41de250d364bb5d94b9e48c2bb1f695fbe4b3983a3d2c2ec"
+    },
+    {
+      "id": "normal_IDRiD_358",
+      "role": "normal_calibration",
+      "sha": "e60c9a49b07e9d6c037f879b410064b23c2d44ac80e929729feb18b53de88898"
+    },
+    {
+      "id": "normal_IDRiD_298",
+      "role": "normal_calibration",
+      "sha": "36e80a240d66a5da76fcac0386ba5bdb82eb5382f554f00df1d612cb0dca9e26"
+    },
+    {
+      "id": "normal_IDRiD_235",
+      "role": "normal_calibration",
+      "sha": "a8ed4ff3f8911b0385c97ce994a56699aafae58eb5156cb3ec757b3fe43083f8"
+    },
+    {
+      "id": "normal_IDRiD_396",
+      "role": "normal_calibration",
+      "sha": "903ea93f9c7eb3dd99216b1c2d9de8c850eab46dcb5d243f579a3469ccb14db5"
+    },
+    {
+      "id": "normal_IDRiD_251",
+      "role": "normal_calibration",
+      "sha": "93eaccb7c13620f3234624bebd35f5953b3acfa23159bf5942b7afcbf809883a"
+    },
+    {
+      "id": "normal_IDRiD_205",
+      "role": "normal_calibration",
+      "sha": "9a95debe5ee5dd3c1b5066a25d862c343e23c0ab878c879ba8c15eadb3a9dd96"
+    },
+    {
+      "id": "normal_IDRiD_331",
+      "role": "normal_calibration",
+      "sha": "dfbe2dbe3073f20be22e5e9ac2a85e37e2cdc905605e90ce01600218073332ba"
+    },
+    {
+      "id": "normal_IDRiD_149",
+      "role": "normal_calibration",
+      "sha": "6a1454d34f8833bb0f50fe2697ed6a84be2120c437d888dce17daaa1ec708872"
+    },
+    {
+      "id": "normal_IDRiD_230",
+      "role": "normal_calibration",
+      "sha": "fd3f3b3d72e9336ae25d39c2876df940d3a3b1625e201a1cb8c61ad169f21ed6"
+    },
+    {
+      "id": "normal_IDRiD_144",
+      "role": "normal_calibration",
+      "sha": "45df62130a0b78b3d8e3628c76f66678ff394292313eefa45870521f48eaaca3"
+    },
+    {
+      "id": "normal_IDRiD_227",
+      "role": "normal_calibration",
+      "sha": "f33ce1fc90966cd916ee0e055e4f9383191a77a8d0068c43a1160eac8ef82a98"
+    },
+    {
+      "id": "rfmid_train_1767",
+      "role": "normal_calibration",
+      "sha": "791de2934489d10920040ae3033626350242cdfddf42cef6ada67ffdc1c31e37"
+    },
+    {
+      "id": "rfmid_test_529",
+      "role": "normal_calibration",
+      "sha": "243abdb8ef3a71b89cfc763909c419fe20f5812bed7ac9d607602e4fd2a20ba8"
+    },
+    {
+      "id": "rfmid_train_1817",
+      "role": "normal_calibration",
+      "sha": "ea0429b132072578ba3a5fd916e3bf0c8bf6dfbf2bd97093483eaf51abd8ee8b"
+    },
+    {
+      "id": "rfmid_test_532",
+      "role": "normal_calibration",
+      "sha": "5bdc3049130caa2cb26a45d9b7638b4ab0aba1058578c9196b9c7eb7061ba008"
+    },
+    {
+      "id": "rfmid_train_1193",
+      "role": "normal_calibration",
+      "sha": "89fe4ae54aef0183f6aa3bea43900e48bebaf4796fb2d4efdb4dd46b2bf2695e"
+    },
+    {
+      "id": "rfmid_validation_150",
+      "role": "normal_calibration",
+      "sha": "59698c5e3f2d9679ec760e313f2b3396ddf33e187145e8dc0e63dd2c61bc68f3"
+    },
+    {
+      "id": "rfmid_train_420",
+      "role": "normal_calibration",
+      "sha": "3440192afd6a02926d212028f17ed7e03bb78a6f0a6b038166b9a45fcaf3838b"
+    },
+    {
+      "id": "rfmid_train_940",
+      "role": "normal_calibration",
+      "sha": "2477d213e749064f68c0a8050291711de12ac2893c037ad814d0e33ef06ceee2"
+    },
+    {
+      "id": "rfmid_test_245",
+      "role": "normal_calibration",
+      "sha": "97847eb41b1af8cbab3aafe574717faf7132b1f2ad684e5ec190d1b9b2ad210d"
+    },
+    {
+      "id": "rfmid_validation_477",
+      "role": "normal_calibration",
+      "sha": "14b061ed5b9c3bb5cca30619e248700ba09f93937fe2d2e73589f5660a2ef192"
+    },
+    {
+      "id": "rfmid_test_533",
+      "role": "normal_calibration",
+      "sha": "05b30b3e5163a5bf36d65db82519827855cb7526591b492b3dd36f42924cba83"
+    },
+    {
+      "id": "rfmid_train_1809",
+      "role": "normal_calibration",
+      "sha": "01f93f3f656e24d1ac2dd358fe8aa3fb174579b09c43af531cc43e33c0c5a06a"
+    },
+    {
+      "id": "rfmid_train_117",
+      "role": "normal_calibration",
+      "sha": "599108eb11df0b6b544ecc24be420cf4d34070b00152f5915bb13902bc3d7c7a"
+    },
+    {
+      "id": "rfmid_test_475",
+      "role": "normal_calibration",
+      "sha": "e00421f95b684d39ab120f2be2056625c310e4d5051a2dae80bc447b00edc8db"
+    },
+    {
+      "id": "rfmid_train_1786",
+      "role": "normal_calibration",
+      "sha": "42114da524ce371b871a815e3059af3f6e1728fc64fe7a879672a260577a82c1"
+    },
+    {
+      "id": "rfmid_validation_609",
+      "role": "normal_calibration",
+      "sha": "e27fb5bf4306199932178664fe43cbacd67c7680eb5992e4d28547cadf204fec"
+    },
+    {
+      "id": "rfmid_test_522",
+      "role": "normal_calibration",
+      "sha": "0a5defd3b84c2df612f3d613d97c41809bb20529a3c7dc8e2a5d6f4032a839dc"
+    },
+    {
+      "id": "rfmid_train_530",
+      "role": "normal_calibration",
+      "sha": "c56a187e43e33e39fdbddbe3360441ef672e90eaa084ac774fdea40f29a094a5"
+    },
+    {
+      "id": "rfmid_train_1733",
+      "role": "normal_calibration",
+      "sha": "5191ce38b7cae50a981a06095568759a214e429888ebe8b3f59d4729e6ddc219"
+    },
+    {
+      "id": "rfmid_validation_421",
+      "role": "normal_calibration",
+      "sha": "583d98f8ebaf1f85cd3846a172b43b2e59bd97bcaad4dcfadc89505f42fffbe4"
+    },
+    {
+      "id": "rfmid_train_1743",
+      "role": "normal_calibration",
+      "sha": "c45d474e1e89fa6e9d9d32593f4af27f0d9ba1eacfefed4c93f0da4667c1189f"
+    },
+    {
+      "id": "rfmid_train_1874",
+      "role": "normal_calibration",
+      "sha": "fa5600fc1e52f89f683a2e619918f043168f19f640d24da638f343bf763a71f6"
+    },
+    {
+      "id": "rfmid_test_446",
+      "role": "normal_calibration",
+      "sha": "27a164102211a7e50e8f9c82026987e244eebef998e6d65f3baa3128c6b1b45e"
+    },
+    {
+      "id": "rfmid_train_1010",
+      "role": "normal_calibration",
+      "sha": "0b0fa9e2b3a6e6aa25a028ae2eedcc0620cc5c77e19dde9b1c88b29a8135dc30"
+    },
+    {
+      "id": "rfmid_validation_184",
+      "role": "normal_calibration",
+      "sha": "2a98026d197e6f1e89d1049c9f443ef1ef1da9878a8953b2a954ccbaf5494c6b"
+    },
+    {
+      "id": "rfmid_train_154",
+      "role": "normal_calibration",
+      "sha": "b8056ff29d8423b27b69c8c3a1effe4249b63af0de58dadec715cb7c66e7c27a"
+    },
+    {
+      "id": "rfmid_validation_566",
+      "role": "normal_calibration",
+      "sha": "0c801f4b91f9609dd7171d3c7b3c0bb212d72f0ce859f2c845f79ca5edc834ab"
+    },
+    {
+      "id": "rfmid_test_494",
+      "role": "normal_calibration",
+      "sha": "69cefb4358ce6d7de4a1f2b686ff9634c97e05c328d2329e8b3f8724153f948c"
+    },
+    {
+      "id": "rfmid_train_1886",
+      "role": "normal_calibration",
+      "sha": "961476ba10891a96254a225023f98eaaa1b479500f738bc206314826b4895e79"
+    },
+    {
+      "id": "rfmid_validation_383",
+      "role": "normal_calibration",
+      "sha": "1271a11b1d93846377e9b301af3d810ecec8d1f3726cc9b6d5d82beaf4eb4098"
+    },
+    {
+      "id": "rfmid_validation_345",
+      "role": "normal_calibration",
+      "sha": "19275dab1ed58edf7639a7d585f94bef58ec45dab2063c590f6444dcb2976f0e"
+    },
+    {
+      "id": "rfmid_train_1901",
+      "role": "normal_calibration",
+      "sha": "8e3dd9e640effff3c09f62ef260df4500eb6b37c4f7946a07a1c42e1414d9ac6"
+    },
+    {
+      "id": "rfmid_test_503",
+      "role": "normal_calibration",
+      "sha": "09a00f2201e2a966e15685bd116da6de053b7a4cf99bc77cdcd1e1a16707bde3"
+    },
+    {
+      "id": "rfmid_train_498",
+      "role": "normal_calibration",
+      "sha": "9a93ccdc106960096527a1f20af21876c3fddea966ba6b229bcb6ce96875cecd"
+    },
+    {
+      "id": "rfmid_train_883",
+      "role": "normal_calibration",
+      "sha": "5f784bc30c930cf545037e444ae380ba486af36a5b6df67ca73a603819b9cc40"
+    },
+    {
+      "id": "rfmid_validation_382",
+      "role": "normal_calibration",
+      "sha": "241460eb08f3f01d92e3e1449e768be96e6aa02dbeaa00efa0bf1e2bf910dcca"
+    },
+    {
+      "id": "rfmid_train_1894",
+      "role": "normal_calibration",
+      "sha": "2a22051252b81e5dd6cc2511a9ca6661ee227ee3dd6800a26a4bc31871bb95f4"
+    },
+    {
+      "id": "rfmid_train_1137",
+      "role": "normal_calibration",
+      "sha": "0c20e165209dd7364cfff8b23e3e3cc1b07d946ab006c4f8f16d254276a71c74"
+    },
+    {
+      "id": "rfmid_train_1745",
+      "role": "normal_calibration",
+      "sha": "6d74f066e2d44e0dffda45313e2892863e34da74a2b9c681bfad2990ee716bc8"
+    },
+    {
+      "id": "rfmid_train_893",
+      "role": "normal_calibration",
+      "sha": "1c6eff3e446274ef81197c323a043c11845091ce23be78b196a5b3d5ab23d37f"
+    },
+    {
+      "id": "rfmid_train_1255",
+      "role": "round_holdout",
+      "sha": "a352fcfe4b4bd6414e6e86744916eb26db398725cd44fb939ebd30150675759f"
+    },
+    {
+      "id": "rfmid_train_1284",
+      "role": "round_holdout",
+      "sha": "6cce7f1e9f57eb2d145705db8bc6380437255a14784203498378b88cea32ec01"
+    },
+    {
+      "id": "rfmid_train_1869",
+      "role": "round_holdout",
+      "sha": "0abeeb43af78b1adc5ad4966af698b37da8a5666cf69a255946457d7a30f2fb1"
+    },
+    {
+      "id": "rfmid_train_1859",
+      "role": "round_holdout",
+      "sha": "cc2e41c6bc9451a6fbee4d747df2fec5b98cff8429a83e9376eca8ab11a5cb5a"
+    },
+    {
+      "id": "rfmid_validation_441",
+      "role": "round_holdout",
+      "sha": "a040806d8570507cc33ea7360c1cd777ca61a3afaf0320e7aeb3444dfd218091"
+    },
+    {
+      "id": "rfmid_train_1876",
+      "role": "round_holdout",
+      "sha": "9c48e9b5e99b209d195257499dcf6f4b6e7373aabbe1d876feee42071eb1fc5e"
+    },
+    {
+      "id": "rfmid_validation_560",
+      "role": "round_holdout",
+      "sha": "02dfbb949218326a5e09f7706d72d03f878b46405be3d9add0a9621dcace293d"
+    },
+    {
+      "id": "rfmid_train_148",
+      "role": "round_holdout",
+      "sha": "0ed9481126c0c892152c7498d2cf93c8be7ed071b302d1c8b9bec737d43bfe36"
+    },
+    {
+      "id": "rfmid_train_1863",
+      "role": "round_holdout",
+      "sha": "c8ca9b3b79801fc8f5fc4e0054fdc3fbcc8fc3c4e5dc88b81514617cf40c1e0f"
+    },
+    {
+      "id": "rfmid_validation_565",
+      "role": "round_holdout",
+      "sha": "9d9b6a47c3f96007e89c7261361fd9736ffe6278c96d63a1bb4b331837f8cf9a"
+    },
+    {
+      "id": "rfmid_test_616",
+      "role": "round_holdout",
+      "sha": "9cb37976aaa766230a8c9981eee32903b56ccd06ecc64221e115c95d31c0ebf7"
+    },
+    {
+      "id": "rfmid_train_815",
+      "role": "round_holdout",
+      "sha": "7b2a78a082d0c7909d3dcc3cf261e69e8570af121e847fbdfeb3543d9fdf24a8"
+    },
+    {
+      "id": "rfmid_train_320",
+      "role": "round_holdout",
+      "sha": "43a4b9f43670fa4fc8ada921f5608cb47b045435fa9530fd19a3a106a24d8c4f"
+    },
+    {
+      "id": "rfmid_train_578",
+      "role": "round_holdout",
+      "sha": "3d66d7879617301633f05d9dd16d898484f6ef7c49deeb2713c9b1a112b65b21"
+    },
+    {
+      "id": "rfmid_test_594",
+      "role": "round_holdout",
+      "sha": "a435a3c25852fe0c25ea66a1095ffa8aa72c4b22a897f92e6c0ef361288a25a5"
+    },
+    {
+      "id": "rfmid_train_271",
+      "role": "round_holdout",
+      "sha": "198f2468de70dde847b44555502f950e8a0e4a7dcf9c003d75d2dba6e83668b0"
+    },
+    {
+      "id": "rfmid_train_1882",
+      "role": "round_holdout",
+      "sha": "b3b11f6275409a7c1ddffb9fb665e821a1ea58dfd44c17138ca15020c5479744"
+    },
+    {
+      "id": "rfmid_train_1852",
+      "role": "round_holdout",
+      "sha": "ad4282f4c880a64a2ef636a1ed38004b668b1a85b15c9cd73ad7d16fb62f7f60"
+    },
+    {
+      "id": "rfmid_validation_440",
+      "role": "round_holdout",
+      "sha": "8662f4e4e6ddbcd0fef79db5f39a3e8953f5a540528a3109e6711fa091250e5d"
+    },
+    {
+      "id": "rfmid_test_574",
+      "role": "round_holdout",
+      "sha": "36d25398fdf174045b036bf38ba672ba6d30ab6b8eccd8275c899e69702d35c6"
+    },
+    {
+      "id": "rfmid_train_1705",
+      "role": "round_holdout",
+      "sha": "2467c361b23d0a9e10b54999cd4752c346a4228c694111eb140bbb74b11dc53d"
+    },
+    {
+      "id": "rfmid_train_1544",
+      "role": "round_holdout",
+      "sha": "41189f938a36379c6f51b457638a1387b84b176df3370b2ae5f8dadc4c568ba5"
+    },
+    {
+      "id": "rfmid_validation_349",
+      "role": "round_holdout",
+      "sha": "3aadd813d565d729afdbb134e272f53835aa8aae4e52e2b73c30f4842d11ac81"
+    },
+    {
+      "id": "rfmid_validation_598",
+      "role": "round_holdout",
+      "sha": "00a8efebb39636b0564ceb3d484ee530b3f55f4ad14713608fb746b6b65e65e2"
+    },
+    {
+      "id": "rfmid_test_521",
+      "role": "round_holdout",
+      "sha": "3f43e9009760c6426b9d5f997077574abdb1b8b25860f10e650e86a7fc747eb7"
+    },
+    {
+      "id": "rfmid_train_910",
+      "role": "round_holdout",
+      "sha": "5f18f65b5250474cdbb391dbfb9e6bbd502eaaaa9d21854959861fa1d4d774a5"
+    },
+    {
+      "id": "rfmid_train_1855",
+      "role": "round_holdout",
+      "sha": "bdf2341f11f6c95f37951d5241c1bf372a1445c6322a065bd06fda994f8b8bda"
+    },
+    {
+      "id": "rfmid_train_1819",
+      "role": "round_holdout",
+      "sha": "2dd7a578866c6925bdb510a5fa92c2a3c6e0e70f01a834ffdb8788145d4e6767"
+    },
+    {
+      "id": "rfmid_validation_559",
+      "role": "round_holdout",
+      "sha": "914ec1392f9db0681a74ad83c173164f2b752cafecf46e368fe52052da7627a8"
+    },
+    {
+      "id": "rfmid_train_378",
+      "role": "round_holdout",
+      "sha": "465af6fa6853bb18083dab59eb8d4299cec7557b6d6c1a600b3fb4737e266db9"
+    },
+    {
+      "id": "rfmid_train_1822",
+      "role": "round_holdout",
+      "sha": "472306664da347b6a60969f027b950206736f8e6c696a9627ce56a8b5c117130"
+    },
+    {
+      "id": "rfmid_train_90",
+      "role": "round_holdout",
+      "sha": "91ce9747a08b21b6461b3d5851ff99b8b4da3c1f88364592567195070744971d"
+    },
+    {
+      "id": "DDR_007-4220-200",
+      "role": "lesion_dev",
+      "sha": "b80ed2df04090164d2c40220288f3ef93b2f0a1629eea813d984b556957fa24b"
+    },
+    {
+      "id": "DDR_007-4568-200",
+      "role": "lesion_dev",
+      "sha": "66ffef974c95d280fefcef23e16b33f35c726806cd92a1bdeec964f954d95585"
+    },
+    {
+      "id": "DDR_007-4655-200",
+      "role": "lesion_dev",
+      "sha": "b977da37d36b389a0d09136cdf98f69ec805e60264e4ecb8f8413571e6fd2099"
+    },
+    {
+      "id": "DDR_007-3520-200",
+      "role": "lesion_dev",
+      "sha": "c1318c6a668276ec9be9b669881f2a3f087a516821d8380bf5ad273a6df5be33"
+    },
+    {
+      "id": "DDR_007-3638-200",
+      "role": "lesion_dev",
+      "sha": "3e20cd9ad32d17345977e2b5045a460e921c0dfbeaf0ff0679e5c4325114b84b"
+    },
+    {
+      "id": "DDR_007-4266-200",
+      "role": "lesion_dev",
+      "sha": "988fcc389482634c3db5f99b73200288e616e889802d62669e0bf495f185354a"
+    },
+    {
+      "id": "DDR_007-4038-200",
+      "role": "lesion_dev",
+      "sha": "e639edbb067b1b65e454498d92d60697c6e98c8bf6efd0ea37f9c29d1a5c75fe"
+    },
+    {
+      "id": "DDR_007-2764-100",
+      "role": "lesion_dev",
+      "sha": "a03675dcf93dd87b334b9c661e97a182c76d59a9dceeea6e076d39eab707876a"
+    },
+    {
+      "id": "DDR_007-2771-100",
+      "role": "lesion_dev",
+      "sha": "19b41c07d22933350a64bdd03e9f275b666a19ad8d89812509817ae4222a0518"
+    },
+    {
+      "id": "DDR_007-5106-300",
+      "role": "lesion_dev",
+      "sha": "bd4732dbdd40d29d5fabe0880aa81d8290405649be0577df3d9bdccdb9620315"
+    },
+    {
+      "id": "DDR_007-2345-100",
+      "role": "lesion_dev",
+      "sha": "a957caf21926d5055855a3b9ff70b4f1bf348f5a63a96c4eb64c79b481f0851c"
+    },
+    {
+      "id": "DDR_007-3452-200",
+      "role": "lesion_dev",
+      "sha": "9194625e96777b284a801aa9e8a2ae0e83b473d69ca78d557954160362f34a48"
+    },
+    {
+      "id": "DDR_007-3553-200",
+      "role": "lesion_dev",
+      "sha": "6caeaeddaed26d1391ec3a2bdb64889f44b376b654240e998e04a8f0ba72e0a1"
+    },
+    {
+      "id": "DDR_007-4733-200",
+      "role": "lesion_dev",
+      "sha": "9815b6c3a46386bf5e080c12aeb0238195793942850174c6816b3341622537d0"
+    },
+    {
+      "id": "DDR_007-3503-200",
+      "role": "lesion_dev",
+      "sha": "43dee8eae9aa1a7543705830ce11a4cdf6855ce64631f5d0b173d56f50a2c867"
+    },
+    {
+      "id": "DDR_007-2697-100",
+      "role": "lesion_dev",
+      "sha": "c2f4df28e0569e3a13c0879a50cf377278fa38b7feb09b7a3657fc2fe30f45d7"
+    },
+    {
+      "id": "DDR_007-4743-200",
+      "role": "lesion_dev",
+      "sha": "648d856d718c45d318f76f1e12534f9b2f4875c2268aa39961138ba58d48cfab"
+    },
+    {
+      "id": "DDR_007-5135-300",
+      "role": "lesion_dev",
+      "sha": "e5263ea5ba9d33295ea228972639d8cc737c4da08ffaf3aaeebf30aae0a917a0"
+    },
+    {
+      "id": "DDR_007-3370-200",
+      "role": "lesion_dev",
+      "sha": "347d1d3eeac2233f6ab49b6fcb62caa43538e7a4efe44fee1383ada620041a0b"
+    },
+    {
+      "id": "DDR_007-1774-100",
+      "role": "lesion_dev",
+      "sha": "7714411398671092bf447824296ce8aaf8addec3d9cde7794e0b67e1dc37c99f"
+    },
+    {
+      "id": "DDR_007-2787-100",
+      "role": "lesion_dev",
+      "sha": "fccf0d9943560c7b68c19400869d479355b6011e5db741545b0411379627f1bd"
+    },
+    {
+      "id": "DDR_007-3463-200",
+      "role": "lesion_dev",
+      "sha": "97cad0b5741a066370431772e0e52a729fff4514a1fc6d30e9985f01469b43ae"
+    },
+    {
+      "id": "DDR_007-4557-200",
+      "role": "lesion_dev",
+      "sha": "64618f17fbd9c231ef05aa3f4a6cc3f95af92ea7204b648a332d1478f9d91032"
+    },
+    {
+      "id": "DDR_007-4273-200",
+      "role": "lesion_dev",
+      "sha": "13d3098f8977a5264988e0facf561caa53b21ceb2237c0312083384d20a85de5"
+    },
+    {
+      "id": "DDR_007-2684-100",
+      "role": "lesion_dev",
+      "sha": "a4dfc6f581175eeb8e9c604c9b66dfb7c72cf2ab6a6a8a7c051f0da863a2c316"
+    },
+    {
+      "id": "DDR_007-4610-200",
+      "role": "lesion_dev",
+      "sha": "33c8162e7fdaba3bbe0f44dcf77e885331f79869198c89ebb06146a94232f997"
+    },
+    {
+      "id": "DDR_007-3458-200",
+      "role": "lesion_dev",
+      "sha": "b5d3db4091291b5170665914835e46ec9e0996dec505f4cd4b1a2cf0a154fe71"
+    },
+    {
+      "id": "DDR_007-5312-300",
+      "role": "lesion_dev",
+      "sha": "849d86c6925c301484dc2942935fecf113aae14724ef2c0360647291a2eb04dd"
+    },
+    {
+      "id": "DDR_007-6957-400",
+      "role": "lesion_dev",
+      "sha": "7e78bb4881412fc03d6c5e8aad994682381d5b236c768509f7a07b0e32c4bfa8"
+    },
+    {
+      "id": "DDR_007-4747-200",
+      "role": "lesion_dev",
+      "sha": "ade4e3c2db974a1a267faed145d2558d5a59f25dc0fa88de7d2223998f52982c"
+    },
+    {
+      "id": "DDR_007-4244-200",
+      "role": "lesion_dev",
+      "sha": "fd50218e3c3def1ff1cb3668886973d287ae8946fe34bd6f481e457d54ad7386"
+    },
+    {
+      "id": "DDR_007-5469-300",
+      "role": "lesion_dev",
+      "sha": "0a44814776b424ce22895cb73c2afe14bbbe0ce295f430b7add734e8c6767f30"
+    },
+    {
+      "id": "DDR_007-5567-300",
+      "role": "lesion_dev",
+      "sha": "c4b03f5b47e7525e1a6777126d9e64713a9f786a218b2e7c167ecc8da72c5bdd"
+    },
+    {
+      "id": "DDR_007-5640-300",
+      "role": "lesion_dev",
+      "sha": "e653a9051cae2a84f022201d0ecbcbc880432fe49e2990904466096b865ce7a8"
+    },
+    {
+      "id": "DDR_007-5311-300",
+      "role": "lesion_dev",
+      "sha": "c2c365faffc5182da4bb6f8a66497baf970eae6d3d73e946b1df807479d1460e"
+    },
+    {
+      "id": "DDR_007-5126-300",
+      "role": "lesion_dev",
+      "sha": "f2437f9581781d5005b356a58ad5f831bf6001372bbb702a49777a504e75fa36"
+    },
+    {
+      "id": "DDR_007-3339-200",
+      "role": "lesion_dev",
+      "sha": "7e2afd7efec873841aee54e91f08ea33659e4ebcd4c9bc97ee72a4b1172b7a4c"
+    },
+    {
+      "id": "DDR_007-4269-200",
+      "role": "lesion_dev",
+      "sha": "2849e02fc41e5dd0d8a57080cf7b134d332919e4026116e9ab8a4b1058805e98"
+    },
+    {
+      "id": "DDR_007-4105-200",
+      "role": "lesion_dev",
+      "sha": "dca9bf3d3359becdd6a412cfeea2ae37ad72dbcf22527bcd38a08a9f20685ba5"
+    },
+    {
+      "id": "DDR_007-2300-100",
+      "role": "lesion_dev",
+      "sha": "1b693010b32b03444a07c24f82b946b64994360a9d5888528f21893bfea6a703"
+    },
+    {
+      "id": "DDR_007-2287-100",
+      "role": "lesion_dev",
+      "sha": "39bab9085d090d542ea69d8077eefa95ed22e140227c2005b63e327f72e9c392"
+    },
+    {
+      "id": "DDR_007-4895-300",
+      "role": "lesion_dev",
+      "sha": "ca979cc537464f7297a71a1a5434075d542be0e514aadecc3f59c39b07a8eb61"
+    },
+    {
+      "id": "DDR_007-4246-200",
+      "role": "lesion_dev",
+      "sha": "e141a8796fae7fb22d7f56b506974739d6aaebf16a89f26d8df77d4967e3c29f"
+    },
+    {
+      "id": "DDR_007-2272-100",
+      "role": "lesion_dev",
+      "sha": "cf8211fa4479af0cce025b266e9ec83cc44e4940b25b324e3ab630585cb47ffa"
+    },
+    {
+      "id": "DDR_007-5397-300",
+      "role": "lesion_dev",
+      "sha": "9fe8b7e8166673c796800097d1acc1263eb53a17dfd42153938d8013706db4b1"
+    },
+    {
+      "id": "DDR_007-3781-200",
+      "role": "lesion_dev",
+      "sha": "36afc18e37ea2ff1927f87f15ececa0ec28d5aeda524b5c0a49d77588ef3dec6"
+    },
+    {
+      "id": "DDR_007-2234-100",
+      "role": "lesion_dev",
+      "sha": "daad4203f034be79f673cd124e6073b01857c941303d28daf814c5fba928c1b7"
+    },
+    {
+      "id": "DDR_007-5685-300",
+      "role": "lesion_dev",
+      "sha": "10407f4f558db8e269bdf3747a992c02bba1ee2550121a559629fab395c0d8f4"
+    },
+    {
+      "id": "DDR_007-3499-200",
+      "role": "lesion_dev",
+      "sha": "557db28ecc13524535a0f29a83aeeddd4d3fe99ee61d3b8e52a407592ce6c644"
+    },
+    {
+      "id": "DDR_007-1889-100",
+      "role": "lesion_dev",
+      "sha": "5c404f555cb5b773d48dac5b00314858d2095f6d4768ea382e57f1b50c9a9113"
+    },
+    {
+      "id": "DDR_007-6674-400",
+      "role": "lesion_dev",
+      "sha": "39e6e756e320c3bd7fa29f09522ad786c7ca70232ff6932a615c79cd44db5863"
+    },
+    {
+      "id": "DDR_007-5511-300",
+      "role": "lesion_dev",
+      "sha": "d09d07c8b6c4dfe2f2361e39c3cbe4a46a90e927eb4bf34c7f099faa6e1bd5c6"
+    },
+    {
+      "id": "DDR_007-3400-200",
+      "role": "lesion_dev",
+      "sha": "8fea6336e11674c0d184223e0ad0f9e0d35403c7f13675e0c0146366ad13c679"
+    },
+    {
+      "id": "DDR_007-4885-300",
+      "role": "lesion_dev",
+      "sha": "50b843caf19158fc0f83739b1da616a63fee93fb5860726b3468f615ad98113a"
+    },
+    {
+      "id": "DDR_007-3416-200",
+      "role": "lesion_dev",
+      "sha": "02a87c0dc01c5f3005433c417ce69a89490c72985a3aecfc039e1092052d77f4"
+    },
+    {
+      "id": "DDR_007-5345-300",
+      "role": "lesion_dev",
+      "sha": "e0459b7253ab13ffa13dff06b225563d3ced2652d33daba926a7ad93265beb12"
+    },
+    {
+      "id": "DDR_007-5452-300",
+      "role": "lesion_dev",
+      "sha": "a5acfc685803ac4150145888f32c07d272604e928f608f98bfe3f3730cca1aa0"
+    },
+    {
+      "id": "DDR_007-2840-100",
+      "role": "lesion_dev",
+      "sha": "cb712eae86c3a86ac6583f26cef0b31c10d4338714114f6528f51614d7697695"
+    },
+    {
+      "id": "DDR_007-4566-200",
+      "role": "lesion_dev",
+      "sha": "0dbb7df580575fcbe8ceb5b418901d2243bd2d9a03f839745ca199aae0581dbb"
+    },
+    {
+      "id": "DDR_007-4894-300",
+      "role": "lesion_dev",
+      "sha": "5b4e0f3146a414fd0f0b3911c45cfda543a9b8e58116aeef8bea13b3a20797c3"
+    },
+    {
+      "id": "DDR_007-5331-300",
+      "role": "lesion_dev",
+      "sha": "aec3e7f22b97c147f36c61548639db1934a093c92a28e4d6e91d076b13040692"
+    },
+    {
+      "id": "DDR_007-2278-100",
+      "role": "lesion_dev",
+      "sha": "21da8f39f6c82bba454b09368006549e19a544ddce4d7056238647db6efefbf0"
+    },
+    {
+      "id": "DDR_007-3386-200",
+      "role": "lesion_dev",
+      "sha": "a738f21f2fae4cff1bef85d57ad455e5ebaa2053e5033e804163ea7954ac4366"
+    },
+    {
+      "id": "DDR_007-5337-300",
+      "role": "lesion_dev",
+      "sha": "36298961a6c573cf1569e9db5e839fd7656c66afd2e71515453fce1a5aaa55b1"
+    },
+    {
+      "id": "DDR_007-3434-200",
+      "role": "lesion_dev",
+      "sha": "22ee12e1fd3c52f236602429df195e0602e948c6040d2e84cfe8ee36c199a025"
+    },
+    {
+      "id": "DDR_007-4090-200",
+      "role": "lesion_dev",
+      "sha": "6892c787bb9fc0f7cfeb8961c191f84535bd9a82523e2c6d2a8847ce1d46cf60"
+    },
+    {
+      "id": "DDR_007-3445-200",
+      "role": "lesion_dev",
+      "sha": "5748c394bfc555236f4889b8c84aa0397c6a96975768be1df40c44b85d3ff260"
+    },
+    {
+      "id": "DDR_007-3554-200",
+      "role": "lesion_dev",
+      "sha": "0bb05746788023f06fafbcfa90bc8f79bbd550b3e76b4037d56d8f6535830782"
+    },
+    {
+      "id": "DDR_007-1971-100",
+      "role": "lesion_dev",
+      "sha": "29b2192f523e5abdd82d189bcdbf5fecf8cc2ceb6352bf8b6329ecdebf39405e"
+    },
+    {
+      "id": "DDR_007-3387-200",
+      "role": "lesion_dev",
+      "sha": "5ea2561b8c285cc0ee7fac1f0e0e2a2a9cce2d03e138d1dcbfa98fe38e5affe2"
+    },
+    {
+      "id": "DDR_007-5172-300",
+      "role": "lesion_dev",
+      "sha": "b17f087adfc8484dcc38cc3f41964b655b0fde602f4ae5527391b6dea05fc2e7"
+    },
+    {
+      "id": "DDR_007-5526-300",
+      "role": "lesion_dev",
+      "sha": "c121ae8d39c40cf030496806a504768dac32ba70787633ebf147ef0540c1c6e4"
+    },
+    {
+      "id": "DDR_007-3377-200",
+      "role": "lesion_dev",
+      "sha": "4e9a8ddc874d54965ef41a1d2145543a9a491f714e2c2c46e2588d07b5478ebe"
+    },
+    {
+      "id": "DDR_007-3440-200",
+      "role": "lesion_dev",
+      "sha": "e7c17190698691a27343825733722271646f18f485b641332aab0ee133c721a1"
+    },
+    {
+      "id": "DDR_007-6519-400",
+      "role": "lesion_dev",
+      "sha": "5a604ac264809ae9c8b63650f24a5758c4e324dc798368ea76d1e787c2ee4973"
+    },
+    {
+      "id": "DDR_007-4815-300",
+      "role": "lesion_dev",
+      "sha": "d1a513c11a0d9a8284060e23a40c8679cb98e82e935ad5b815f3858efbe20ff7"
+    },
+    {
+      "id": "DDR_007-2126-100",
+      "role": "lesion_dev",
+      "sha": "d26ae5554c772ddd6110728e7244451455f95008edad04edd5c86a30dba3e37b"
+    },
+    {
+      "id": "DDR_007-2841-100",
+      "role": "lesion_dev",
+      "sha": "a0e3c7d1bf294e7bb50f19da11a0b4487e3a36f971341950dc5128acbffa1fd9"
+    },
+    {
+      "id": "DDR_007-2295-100",
+      "role": "lesion_dev",
+      "sha": "90c3b4e0b13fabba66876e532cb17148da0d0422fba5ff86e263a53cab664147"
+    },
+    {
+      "id": "DDR_007-2682-100",
+      "role": "lesion_dev",
+      "sha": "39d22ae3ea270fdd7a7165da604b3c65cd5ae2c8a75b71efadcff60fcec00753"
+    },
+    {
+      "id": "DDR_007-6207-300",
+      "role": "lesion_confirm",
+      "sha": "20416f506366343c6cbf895fca0e3c526ca0bf85890d66e7e19677bdb732f1d3"
+    },
+    {
+      "id": "DDR_007-5851-300",
+      "role": "lesion_confirm",
+      "sha": "e440f01c17670656ae4828335e8ea4b2d0318b36beef3cd3ea6e4ac3daadd5aa"
+    },
+    {
+      "id": "DDR_007-5883-300",
+      "role": "lesion_confirm",
+      "sha": "3c0d4c024549951edd46198af5446d62841f6af74f3a7cb8d58b113f1a71a764"
+    },
+    {
+      "id": "DDR_20170502160732595",
+      "role": "lesion_confirm",
+      "sha": "1b5ead43f41923226411a9ed595e9dfbb2a098edc83479efe861ab5817baabe2"
+    },
+    {
+      "id": "DDR_007-6161-300",
+      "role": "lesion_confirm",
+      "sha": "227296481eb7134ad711c7780d6426460eea1bb291fd90b901359935f89e1b65"
+    },
+    {
+      "id": "DDR_007-6129-300",
+      "role": "lesion_confirm",
+      "sha": "42a1209c6661b17a777e5ed6892dc50098bc18a0fe5fee664282637f9a2ae9b0"
+    },
+    {
+      "id": "DDR_007-5935-300",
+      "role": "lesion_confirm",
+      "sha": "07929dc233f616130b8db73ade358c53cce555b7ecb53ea45d91fd26a1d101b6"
+    },
+    {
+      "id": "DDR_007-2846-100",
+      "role": "lesion_confirm",
+      "sha": "220a16c8802eb7a0bcff925ec1d5cc61887ec80df54a3590d703d202679eabea"
+    },
+    {
+      "id": "DDR_007-7019-400",
+      "role": "lesion_confirm",
+      "sha": "4404211527b5722d66efa9a2275842906b9c7637ca9b1fd2f15109116a7eaaae"
+    },
+    {
+      "id": "DDR_007-5937-300",
+      "role": "lesion_confirm",
+      "sha": "547dd6fc315bcc3e391d4d278a2f361c0de18e174c3e86ef9bf732abcaf96c89"
+    },
+    {
+      "id": "DDR_20170504201513545",
+      "role": "lesion_confirm",
+      "sha": "e070c00a47fe99e25cade0d60a79140fa5738130a8e67447d543f3984c2036a2"
+    },
+    {
+      "id": "DDR_007-5938-300",
+      "role": "lesion_confirm",
+      "sha": "74dc8dc1cc2f12fcc99553dc4d4c162e38fbd96cffea6958f95a774dc7e7a8a9"
+    },
+    {
+      "id": "DDR_20170501235455424",
+      "role": "lesion_confirm",
+      "sha": "9835908c3614610003f8ac9216363bb3d924dd2d5c1eb77a59f236253343bc91"
+    },
+    {
+      "id": "DDR_007-3036-100",
+      "role": "lesion_confirm",
+      "sha": "4ca95b187d6d1ebd3d5aee13dc18d6669cdd5d60b73cf58cd1f3735ad2746b99"
+    },
+    {
+      "id": "DDR_007-6262-300",
+      "role": "lesion_confirm",
+      "sha": "39aafaf432f306938fd72d969e45b04e1798e18db302c176634392d9ccb29b49"
+    },
+    {
+      "id": "DDR_007-5869-300",
+      "role": "lesion_confirm",
+      "sha": "f0a822f673551625a5ab24117233affddaeac14f0c2f6ffd0ec927876fee8cca"
+    },
+    {
+      "id": "DDR_20170505094751770",
+      "role": "lesion_confirm",
+      "sha": "fd007905bf7c1e669f8d2a7b517a37ea78a7001886f2f3c4c0aea2805d8f8ba4"
+    },
+    {
+      "id": "DDR_007-5863-300",
+      "role": "lesion_confirm",
+      "sha": "68d99eb5e8fb370f2f5f6451317c3809642cbcc99b2343709d575e7f338aa768"
+    },
+    {
+      "id": "DDR_007-6106-300",
+      "role": "lesion_confirm",
+      "sha": "34736525e09bef6612330fc6052e8c3baa9d9b11cd74b36138498ec51df226ee"
+    },
+    {
+      "id": "DDR_007-5939-300",
+      "role": "lesion_confirm",
+      "sha": "2c60468fb3402cae1b4cf292b50361bb0444fd73792e9e8fe3eca76d92862176"
+    },
+    {
+      "id": "DDR_20170524181209695",
+      "role": "lesion_confirm",
+      "sha": "abd865bf0048eda89f198232b99a119328a942a5e801fa91cc13a40b17e1879f"
+    },
+    {
+      "id": "DDR_007-5849-300",
+      "role": "lesion_confirm",
+      "sha": "851fc91f59acf13abc36a2069ccebae8c7ecd59d94a3d6a16778455baaccf4d2"
+    },
+    {
+      "id": "DDR_007-5944-300",
+      "role": "lesion_confirm",
+      "sha": "067606c677468942d00cf0e15ec9fdd4b4e074b5c916d5ce9ae461a38d6ce501"
+    },
+    {
+      "id": "DDR_20170511152728021",
+      "role": "lesion_confirm",
+      "sha": "f35a3eb92511a14003ec8d4e852d1fa0230b3d81d7a71ef06c9c8df9163b7162"
+    },
+    {
+      "id": "DDR_20170524102406516",
+      "role": "lesion_confirm",
+      "sha": "05b81e5e02cc0cfbf6f746b8e3806e99c30e35afed0af42d254141299fcb2618"
+    },
+    {
+      "id": "DDR_007-7176-400",
+      "role": "lesion_confirm",
+      "sha": "05e4bf4bda4f324162d0104099785c435188bbf287ce7c89e1a08ed51005b570"
+    },
+    {
+      "id": "DDR_007-5800-300",
+      "role": "lesion_confirm",
+      "sha": "d64ae020475c25c20730befae8e2efbc12b6a6eab01152bbd123a7f3ff01ee8b"
+    },
+    {
+      "id": "DDR_007-6236-300",
+      "role": "lesion_confirm",
+      "sha": "89cb72d433357f40ae11e98ab5ed1f603650b33d614606732ece1e76215aed7c"
+    },
+    {
+      "id": "DDR_20170503161702278",
+      "role": "lesion_confirm",
+      "sha": "20f251d60a8557c6ad261b1c4378a63e83053891a5b946abb3d7e5cf19ebb167"
+    },
+    {
+      "id": "DDR_007-5886-300",
+      "role": "lesion_confirm",
+      "sha": "7ebf2500bd147bfedfe904f19cfb0fc713c8e4da7a086070263d8461509ac89d"
+    },
+    {
+      "id": "DDR_20170514222317943",
+      "role": "lesion_confirm",
+      "sha": "64730cff71563a9703f43acafa63fd10c5f4e43ebb747a2344c44bb7809dcfe9"
+    },
+    {
+      "id": "DDR_007-3038-100",
+      "role": "lesion_confirm",
+      "sha": "86ab6ccbaef6998c4fde705692ce1cb17bdd2624d13079620d4b1a9273a5279f"
+    },
+    {
+      "id": "DDR_007-4035-200",
+      "role": "lesion_confirm",
+      "sha": "e7b6979e99d0103d1e13f891c708f8402d7317a7c9b510a8c266562591f8370a"
+    },
+    {
+      "id": "DDR_007-6240-300",
+      "role": "lesion_confirm",
+      "sha": "d120cb79786a2fa73233a74b92fe871e6049e59ccf6583b40e6dd98bd16490bf"
+    },
+    {
+      "id": "DDR_007-2976-100",
+      "role": "lesion_confirm",
+      "sha": "481656bcbbad9a2e45d7e6f9e68d08962f8680d1030f17987f58807538f83224"
+    },
+    {
+      "id": "DDR_20170528180525740",
+      "role": "lesion_confirm",
+      "sha": "713cf439b3834d2e4ae63a7a0a5fc48b5e47149c14d23c13181849d62dcdd2a5"
+    },
+    {
+      "id": "DDR_007-5846-300",
+      "role": "lesion_confirm",
+      "sha": "7991cf84b5a0740220e98dcc0ed61c51c0a6816ce08b0cf6b134df8cf6c2d53a"
+    },
+    {
+      "id": "DDR_007-5844-300",
+      "role": "lesion_confirm",
+      "sha": "344f2ed0eb25544ed34fd42f6b8935d9b75a515565d99add5bc5577eeea7ee61"
+    },
+    {
+      "id": "DDR_20170505100939670",
+      "role": "lesion_confirm",
+      "sha": "637a6b734c1e926e057b785ae67ac876e67af7518de4e7694c4ef93a1136ff46"
+    },
+    {
+      "id": "DDR_20170502095044024",
+      "role": "lesion_confirm",
+      "sha": "a3af1ca2493cb5582e081e88e286c84aa8790fa9b38fbf10c8efaf603765db57"
+    },
+    {
+      "id": "teacher_115",
+      "role": "geometry_example",
+      "sha": "024818861562a80082b40f294e9fe0eec6ca0fb8c100e5e9c2bdb629ab9f0c9f"
+    },
+    {
+      "id": "teacher_081",
+      "role": "geometry_example",
+      "sha": "f2fbaa805adc29970accd94849f1f21db911c5f5314694b429441d11e9eced3d"
+    },
+    {
+      "id": "teacher_022",
+      "role": "geometry_example",
+      "sha": "b0dffed30ee657a0ceed19c07e9c5d716d6e611035173d994fb216ed7b4142b9"
+    },
+    {
+      "id": "teacher_089",
+      "role": "geometry_example",
+      "sha": "d758738231b1fc042a07ca40a7dc9161110e97acfb8ce56ab2c4acf490a23b56"
+    },
+    {
+      "id": "teacher_035",
+      "role": "geometry_example",
+      "sha": "bfbfd05f7982e74deb957e15c5eccca2ee58c885766f7cc88244f262eff220f5"
+    }
+  ]
+}

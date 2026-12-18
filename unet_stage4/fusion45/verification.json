@@ -1,0 +1,41 @@
+{
+  "exact_overlap": 0,
+  "training": 299,
+  "dev": 80,
+  "heldout": [
+    20,
+    20,
+    20,
+    20
+  ],
+  "controls_matched": 196,
+  "isolated_heads": 17,
+  "rows": 3920,
+  "micro": 854,
+  "normal": 32,
+  "smoke": "DDR_007-6162-300",
+  "score_quantized_error": {
+    "G": 0,
+    "L": 0,
+    "U": 0,
+    "D": 0,
+    "GL": 0,
+    "GU": 0,
+    "GD": 0,
+    "LU": 0,
+    "LD": 0,
+    "UD": 0,
+    "GLU": 0,
+    "GLD": 0,
+    "GUD": 0,
+    "LUD": 0,
+    "GLUD": 0,
+    "ED": 0,
+    "GLED": 0
+  },
+  "aligned_replay": 17,
+  "native_replay": 4,
+  "primary": "ED",
+  "summary": "44673199a71c736acffb7f206f20903fa923f7f7b572631c5d90ac0bbbae355c",
+  "entry": "8e3cfc13fa740f32acea0137c604b3904594b3afc083d7bafe508cbd99924520"
+}

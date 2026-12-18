@@ -1,0 +1,51 @@
+{
+  "method_version": "balanced_centers_v1",
+  "group": "replay75",
+  "postprocess": {
+    "name": "bilateral_025",
+    "kind": "bilateral",
+    "strength": 0.25,
+    "prior": {
+      "mean": [
+        0.8602567405309117,
+        0.10172788185622092
+      ],
+      "covariance": [
+        [
+          0.04,
+          4.560060136637866e-19
+        ],
+        [
+          -2.9892553535913366e-19,
+          0.04000000000000001
+        ]
+      ],
+      "minimum_sigma_radius": 0.2,
+      "training_counts": [
+        83,
+        378
+      ],
+      "source_weights": "equal",
+      "orientation": "equal left/right mixture, no frame-center decision"
+    }
+  },
+  "weights": {
+    "replay75_a": {
+      "filename": "member_0.pt",
+      "sha256": "c8dbe3190f616d79b1a1affc00a65813c8cc8fe3398d6024e461a7d38b0832ad"
+    },
+    "replay75_b": {
+      "filename": "member_1.pt",
+      "sha256": "7210bdbc93e481ee8a8815ad03edc7445be972b52845b93284c87786d7aaba8a"
+    }
+  },
+  "training_pool_counts": {
+    "IDRiD": 83,
+    "PALM": 399
+  },
+  "validation_selection_sha256": "ab96711cb1ca583d2ab4eb1b4f860581a70808ebe7cb69bc43ca72e6cafe3e69",
+  "protocol_sha256": "9c74f0f095f4a550262e44ac420c2980242369613d993adff96c01f09ae363c3",
+  "selection_metric": "Minimize worst relative meanFOV over two centers and two validation domains",
+  "validation_meets_adequacy": true,
+  "config_sha256_without_self": "4322558eb74fd8e66c81e184d71c102019b9fce2247e08411ee240d0bd7378cd"
+}

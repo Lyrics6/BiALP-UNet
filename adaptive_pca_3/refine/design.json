@@ -1,0 +1,23 @@
+{
+  "code": "d8c75d43700236370804bd43539391e52e31639bcdcf6ff722915031d9234ad5",
+  "source": "3a8a8ed0767a708e86b5f1570f3a13ead1d74e686f8a19edd2703dd2ba88e14f",
+  "base": "5b947578caa8da240274170d012b6b259f9902996c4937dc18cf4a0f5b2fecc7",
+  "arms": [
+    "base",
+    "large",
+    "dark",
+    "both"
+  ],
+  "large": [
+    0.5,
+    1.0
+  ],
+  "dark": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "scoring": "Frozen spatial noise, primary pooled 99.5% normal calibration per arm, secondary frozen threshold. Fixed full FOV.",
+  "selection": "Individually select large and dark strength by mean of overall Dice and targeted recall on 80 development photos. For large use union components >=100 px, dark average MA and HE. Combine unmodified. Evaluate earlier confirmation separately."
+}

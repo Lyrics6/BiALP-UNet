@@ -1,0 +1,6879 @@
+[
+  {
+    "sig": {
+      "image": "431097a08b753393cc19af789b0b5651cf831bb61f5988f2386f303901ad6a1c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5395-300",
+    "pools": [
+      0,
+      0,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      2,
+      700,
+      10
+    ],
+    "patches": "895f9c2d617de6d706fd5ed087f88d98e97f88b15ccb882e862459c848e8c75c"
+  },
+  {
+    "sig": {
+      "image": "866bd143ce0661c90aaad3c67ff1d197946445ba26de450c8ae96638cbc1dab3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2832-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "13df434cc9939e5e2a8181b55baac1709b7074360f71c45a81b3d29cfbe6399b"
+  },
+  {
+    "sig": {
+      "image": "c7aaeef503d39d61b3217045c370d5d94c139db14111c68617abc931bb5f717f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3645-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      17,
+      32,
+      0,
+      700,
+      10
+    ],
+    "patches": "11c6c5c46e659f3b7d813a06a8c76551da6f980e82f5b40e712008b5d267dd7f"
+  },
+  {
+    "sig": {
+      "image": "f331063c26449282aed365a0a88a4c4c68d19274fd8c122044485f5d315d333a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4687-200",
+    "pools": [
+      36,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      6,
+      13,
+      0,
+      700,
+      10
+    ],
+    "patches": "b346a8f12f753525c89d7e804a4583aa196c64704c496ca8a9c4152638c90a3e"
+  },
+  {
+    "sig": {
+      "image": "e20b3e88f31c672da41ee5bd045df43e093b6984d52f6e846c1bae786eef5c18",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3924-200",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "a2efddce0ec98d1a7a4f897d9f303c7f9e3d6b297d8e22744d183ab23bfa4c08"
+  },
+  {
+    "sig": {
+      "image": "db9e950dac68a37662a2fa9c5fe519a9a7434821307db50b2f4725147be798f3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4571-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      10,
+      13,
+      0,
+      700,
+      10
+    ],
+    "patches": "10563edbbefcaad919c2510960c8201166d0b2a9d3932c656e49080986851089"
+  },
+  {
+    "sig": {
+      "image": "e1b1ac298b705a65314801908469f2da83b2514aaeb974ea81621bc3e663016c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4952-300",
+    "pools": [
+      40,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      17,
+      14,
+      1,
+      700,
+      10
+    ],
+    "patches": "e3b75aaad31a64ccdf93ef581d41b17829d7a0ea2c7cbdfe2df1e532d88b76cd"
+  },
+  {
+    "sig": {
+      "image": "51b0bfb18ad1b877dfd7e837b94c13342fd7b35deb0af1645fc90779cb130aab",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4250-200",
+    "pools": [
+      40,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      28,
+      34,
+      1,
+      700,
+      10
+    ],
+    "patches": "2a9826fe09d2c6205303b60f2987f6bd33286465776673cb65ab6c85bd4c3212"
+  },
+  {
+    "sig": {
+      "image": "db6a3547b8d473f8f0a937a446504a22e9f8b31aa989070b430c0983f62c1deb",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2788-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "e44637a8d38d6902a05f3955badef52a5a8770bff6102bf969566af61c61978d"
+  },
+  {
+    "sig": {
+      "image": "c43bda2c3fae0f70db200678f27313d1a5755607b5cacfbdb3a3d70c7766c229",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5459-300",
+    "pools": [
+      0,
+      0,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      3,
+      700,
+      10
+    ],
+    "patches": "889568890eef259fa4df4659f88e75d3c4990a69e1e7bd2e36d84fb60d7c3c8c"
+  },
+  {
+    "sig": {
+      "image": "41f2817c36f47117780cc7741affebc070caa7facc9795ed537eda215ede12d6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6847-400",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "ff492d07d04e4ea85d90dd95da056a5c466fe2b357ca9732d80693877b745746"
+  },
+  {
+    "sig": {
+      "image": "e608484f23d20621ee125df6a8dd27fef0b56f1ad2b7646e3bb5be832d2b23e9",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6676-400",
+    "pools": [
+      0,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      9,
+      10,
+      700,
+      10
+    ],
+    "patches": "bfd3cdea1ae45fdad4468d155d978335f27044fc64080afaeb732b5c09a5bed7"
+  },
+  {
+    "sig": {
+      "image": "d5ef07cb1d329b35202a8ac68b6f420fd4b41e062d3c122d1919bee61d165b75",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2232-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "52a7c4db4b38e35cbf7fe79be363188613dfcf9db68e229c7eef24194af321ba"
+  },
+  {
+    "sig": {
+      "image": "c5f8020957c09ae8c5ab11a09cb9adca8a08de202e8838a57af25624297297e9",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6577-400",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "2213108512d012fb2f7e227c1c0fa29cf72c3d34098fab4991e843fc4fc5e890"
+  },
+  {
+    "sig": {
+      "image": "6b608bfc2a98edbfcc626e44380db78a1b3ecfa95918e876149cd9482be16569",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2125-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "a141f0d3476fc3c2f2b23e3a0e702d28f891f7e1f8419642cee2b64a47b1d8ca"
+  },
+  {
+    "sig": {
+      "image": "7b3096094528d1ca8c4c5780848ad8dc05fb8ea34f248dbc9f523f8d8000d263",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2574-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "3b81edcf37e44dc3caa1dbf8148aad964ac07a5512721cdda46fd9bfb562f44b"
+  },
+  {
+    "sig": {
+      "image": "0ba074a8fee24e95a6a6c321a2586507d94cf539af192bb0c24a229225bacec3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3500-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      23,
+      45,
+      0,
+      700,
+      10
+    ],
+    "patches": "a282b14cca16f016368bc3e4d1655e6a92f78cec5591810442310d2571ab641b"
+  },
+  {
+    "sig": {
+      "image": "6b086cac4b29e16961c4888b5c5aa54c96b8db846ffd985755ee9aa6ecabfed7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6894-400",
+    "pools": [
+      40,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      135,
+      98,
+      2,
+      700,
+      10
+    ],
+    "patches": "05184fc9f4dcbcb200774655585663144a1bd9a538c7036ed017f004ca1b3785"
+  },
+  {
+    "sig": {
+      "image": "379ba791d08290e84463d570dfc5f1511b4d4e142b0f474a6c09e861833b5987",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3627-200",
+    "pools": [
+      40,
+      30,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      11,
+      5,
+      0,
+      700,
+      10
+    ],
+    "patches": "96753fc79a9d438162ad5e2904ea021e121161bc4cee44cd90cc90b15db5a106"
+  },
+  {
+    "sig": {
+      "image": "1494167290a6c31481602899d249d41527252e992b9557eacefb29a03dce3905",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3987-200",
+    "pools": [
+      18,
+      24,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      4,
+      0,
+      700,
+      10
+    ],
+    "patches": "1ced22c6613c337064185ababd1836fdba376f201b57284161bc713118966c99"
+  },
+  {
+    "sig": {
+      "image": "31baf94c69f916d4a65998bd22e06899f05eabe4b13f032b6e63e222dc4511e2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6363-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      187,
+      215,
+      0,
+      700,
+      10
+    ],
+    "patches": "fa974c6ab63ed478675c34dfd582ff02530d45084b2b0b52baa53b537f608ccb"
+  },
+  {
+    "sig": {
+      "image": "c21ec7c9e810d99c78f555518e2da7b89c01fc58b0ae4a101740a68096a35855",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3448-200",
+    "pools": [
+      40,
+      36,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      41,
+      65,
+      4,
+      700,
+      10
+    ],
+    "patches": "776b02f729b05627f9aa86abc455afad8dbab069ce198d2dd9ae6e2cef8b0858"
+  },
+  {
+    "sig": {
+      "image": "647e197f525664d90028e13d832df3efd40f25f039b422375f172ff888350159",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3784-200",
+    "pools": [
+      0,
+      12,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      0,
+      700,
+      10
+    ],
+    "patches": "d0030d283c4b374a124a762390a7b895071d3ecf8b616c99cd99145351f979db"
+  },
+  {
+    "sig": {
+      "image": "a729c4888cfb8fe3a2ed61c5df2bdfbad48563e3fe3db38907beb8285624fbed",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3669-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      45,
+      57,
+      0,
+      700,
+      10
+    ],
+    "patches": "b56a18049990b2798fc93b25f11460aaaec181973404e7cba8f68ffcb4983de1"
+  },
+  {
+    "sig": {
+      "image": "5ab9851ca40215488a5186bf356337670b074694f06ef4247881950253585e2a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3372-200",
+    "pools": [
+      18,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      23,
+      0,
+      700,
+      10
+    ],
+    "patches": "24a53ba4e0c6656daa6acae03bfe21165ac8918ee1cafc583e7627d479ca95ee"
+  },
+  {
+    "sig": {
+      "image": "9eac8103479f6de50ed0bafc4f1041f7326cad8f07970916fd8cb9fdcc5b9ffd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5396-300",
+    "pools": [
+      0,
+      0,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      3,
+      700,
+      10
+    ],
+    "patches": "95672b0681c0f7d6d4d3cbe065aa2f57c5aaf94fbdede4ffa65f57deaf339810"
+  },
+  {
+    "sig": {
+      "image": "cdb82397d008fe115fce72438751cdbb11f72cfdc8aa6d1aa1a712d5f71faeda",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6361-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      35,
+      48,
+      0,
+      700,
+      10
+    ],
+    "patches": "15d9ea889223efe810e7f0b7438239f47350f9dedd50590d8a2ff06c1cc1406f"
+  },
+  {
+    "sig": {
+      "image": "ad54cbec3ec888d1550069b026ed8efca367570455808cb24f5f227b5b715ab2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5467-300",
+    "pools": [
+      24,
+      18,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      3,
+      6,
+      700,
+      10
+    ],
+    "patches": "4551b8136baadfc1724f958fef60922da8bb9b6d4bbd5f4e1b0d568f0be57062"
+  },
+  {
+    "sig": {
+      "image": "927fe13d4aa3de79e9ac6fadea77c7969c0d3b770b148f14e2f14629acc6f06d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5394-300",
+    "pools": [
+      12,
+      24,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      4,
+      3,
+      700,
+      10
+    ],
+    "patches": "af9e72d45a39553b73997f5e85e05690483354e9b4258378df81298fcb69e3f9"
+  },
+  {
+    "sig": {
+      "image": "2af6af29b9ab5ea9b6cf8ff52f792168cff76fc6703446dc1170033612e04dd8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2383-100",
+    "pools": [
+      6,
+      6,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      1,
+      0,
+      700,
+      10
+    ],
+    "patches": "440234c3c86680a4e286c79284b157cb65d69dd2e684cd75de93e55a3ffa1a9c"
+  },
+  {
+    "sig": {
+      "image": "bb9e7f1bb0e0b3d86b80d71753eab1154be40fbe45c8e304850da948bcbcec02",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6590-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      75,
+      91,
+      0,
+      700,
+      10
+    ],
+    "patches": "afc484fdf70f4dc5d098cfba9a075bc5b6746091e73d8930fe16590649adf2e6"
+  },
+  {
+    "sig": {
+      "image": "41afe8ecd9b19f4c6024f5db96f811b8d0e4d1de0753495c6b132e61cbc1a321",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4586-200",
+    "pools": [
+      12,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      6,
+      0,
+      700,
+      10
+    ],
+    "patches": "6811c46f4f76b2c5bd2b2eae1df40abab09ac8ddfee75c74c741deb8098bf37c"
+  },
+  {
+    "sig": {
+      "image": "f7474a40b637e22f77e6cc34dc9ba71e346aa5ca2bfced0e1ecd2754f3c3e39e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1819-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "677cc9a6058a47e7e76918325aac18e2b353e6e35d2da544d9c626f14a2704f5"
+  },
+  {
+    "sig": {
+      "image": "9db06465f1b74e0068471ae1f80afd43794e49b6e1029cbeb99a322783139457",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5694-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      11,
+      10,
+      8,
+      700,
+      10
+    ],
+    "patches": "41acd05d2e692ee99f3c3bbb7dfccbf67a350b9a946578c6d655b19351aa4d08"
+  },
+  {
+    "sig": {
+      "image": "cdf608cd48dcd283412d1d40c33b61d5fb02859dfbc90d7835431c32023efe97",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4674-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      10,
+      21,
+      0,
+      700,
+      10
+    ],
+    "patches": "502f6ad9802faf95b8f777d899a0bdc7ecf5d1bcbbc66f2cad7c86a10574f311"
+  },
+  {
+    "sig": {
+      "image": "e7dd1283da8cbe6a7ea63f10c0e5c142299777c86c6534f8fff2ff37bb50019a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6713-400",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "04046d37753d5283d420d488a818765bae58f4729619f8a73b4c1183f225db86"
+  },
+  {
+    "sig": {
+      "image": "10e6cbe9a4900c626d26173f26ceeeba6e9b1f81ba6a81f7fc0a067ce8440392",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5892-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      72,
+      80,
+      12,
+      700,
+      10
+    ],
+    "patches": "cdbddb17ab706c3e04c7286b576e43b1520586d2a800cb9dc24d9711db83971c"
+  },
+  {
+    "sig": {
+      "image": "f5c8fee0ca8252465833bdecd389eb643ba57771f87bfd2125a2f44191176953",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4662-200",
+    "pools": [
+      0,
+      12,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      0,
+      700,
+      10
+    ],
+    "patches": "c6f4acf033b56f35be6b0ef918c5e5a8e88b4a5b960f510e91bd18a300b9d8d5"
+  },
+  {
+    "sig": {
+      "image": "265aebae1ab4f8e76741f155bed4e80187f324e44f473d19bca264e61f69921d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5625-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      28,
+      54,
+      82,
+      700,
+      10
+    ],
+    "patches": "9ab5c8c8e493a4d899d87a884daaac0002801b9dbc954a9eed39c90de2a10b3e"
+  },
+  {
+    "sig": {
+      "image": "036f251212e5bffb35ea467d8bb94690b9b5e47328a906c4454ffde75ffa3cac",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6606-400",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      150,
+      149,
+      22,
+      700,
+      10
+    ],
+    "patches": "28b9b27c5917970558ec05a89aa842872bde29a333623c2af02b52576de39115"
+  },
+  {
+    "sig": {
+      "image": "e8f86df7ec04bc77ae7900a4f251d4d38cfc90339919b483b26b4e7f294aa625",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1824-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "d296f9a8d06af545468d26747df058e05c1f3bfcd2e32d1dd03b3fe77feec6cb"
+  },
+  {
+    "sig": {
+      "image": "3a94401d4d762b44ef7a5eda68e8dab0d00bb5e585e6e8cb9dfc3fe041dfb8b3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4605-200",
+    "pools": [
+      12,
+      30,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      5,
+      0,
+      700,
+      10
+    ],
+    "patches": "eafc60b8359622de57a46839c1124b9f35e2b9e7bf6897bb070cb998daf5f53e"
+  },
+  {
+    "sig": {
+      "image": "4c1891c2e1ddbbab249a85581b7a5dfcb61e85959fc61a9ae48b86f6aed97f94",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6547-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      157,
+      108,
+      0,
+      700,
+      10
+    ],
+    "patches": "ccf8dfa0ad59e672e1fce20478db7e2379c4990fbc9d6df79e2f92c33929242c"
+  },
+  {
+    "sig": {
+      "image": "289af684be639a25c764ea23d3fa108fb92003adfe81abde068ce83f4fb37f45",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2245-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "772ef9a2b881eb1a5ba3dfae97cda0a3723267d3f76515951c813df69ab98791"
+  },
+  {
+    "sig": {
+      "image": "3f4678ea27393447cbe95a2d1b72ce68d8abdd2da2a13ecef73b9ce858b99e9b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3933-200",
+    "pools": [
+      18,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "ccf23f2466b0d0ff1ac274cafa4ed03fd14d0f78f54f6cfc9580dd2c2386291a"
+  },
+  {
+    "sig": {
+      "image": "69971be658b1d56e81304814bf6ea46e1ebcb54ba6e05490e298f70fe5cd70c9",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2326-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "ba9215e5be490448bd84b2ca9f39598262a1fbda9cd244ae86bd098f3b822209"
+  },
+  {
+    "sig": {
+      "image": "b1d659b4fdc0f09d01bb81867f1e1216f0bf5d06c87b40c22325121f62b1bae4",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4283-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      6,
+      0,
+      700,
+      10
+    ],
+    "patches": "de7009b48a905f02b9235380e1c1ac299a3c4f310e28c61d1cd1ade61d5dc504"
+  },
+  {
+    "sig": {
+      "image": "cfd06c4fd587b544eded33177255a5f32010cc38fe09c6c8159d3e3fa184d3f1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4107-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      87,
+      78,
+      0,
+      700,
+      10
+    ],
+    "patches": "16c7fa602edeb66d00ba90ffcdc660e6d18c4ba9df0d4dbcdc32b117b3513366"
+  },
+  {
+    "sig": {
+      "image": "4b48e09ac07b33049097170a65cff9800d48be396a279e240a65ea1453ef0d4d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2700-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "3c9fb5f1b931f9b5e5d75dc22b6517a1761d8b77784dfe626fba0d4232a4baa0"
+  },
+  {
+    "sig": {
+      "image": "f5c4b6091e622fe0769b0c5519eeea1eb76ddcf4ec64d65c5a021229b3ba0ec7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2218-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "7c8545ad1242c6c308e48b6746a51bf8d34dd03e789bcfb3c77d668d9ca3f218"
+  },
+  {
+    "sig": {
+      "image": "4c2fb0fb23bb3e5ad90e19762d9eefaa9e08f064cf955ab3f34c805e6e2997e1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5133-300",
+    "pools": [
+      18,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      15,
+      1,
+      700,
+      10
+    ],
+    "patches": "036b711d2791018296763185bf7c4cb92a2cb760323b2b479e3c5fa6071582c1"
+  },
+  {
+    "sig": {
+      "image": "c561772c4780f0f10e9e17455e68fd3fd68a335865ffafe84d75644fb3622a90",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3939-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      14,
+      74,
+      0,
+      700,
+      10
+    ],
+    "patches": "a6ab5b58391d1c23ee7ac508d79cba06cc13fb5271d20e1af4e70a9fe1b594d0"
+  },
+  {
+    "sig": {
+      "image": "577a8a22f1555281f2adc354721357b4ab5f75b00483e6a7db67de678998ec5f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3077-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "4ea54a2cb1e2a5fc4c97d29cdd5da72b6483512f81a6d361cfe787caf900f7b6"
+  },
+  {
+    "sig": {
+      "image": "36c066a9a496cd5375739c98616c28ebe537044cf59f58e4402477b591757dad",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2757-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "14c75fcd8257f6e0920880d7b24697c96b7b6a5ddce22493828da554899a5187"
+  },
+  {
+    "sig": {
+      "image": "9ddcf59c66e12e09038b9e84e450d73fe1e56458a1e6fa96349ab598cd140aa5",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4240-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      14,
+      10,
+      0,
+      700,
+      10
+    ],
+    "patches": "a8e046613170642897a69d1945be7c7583c54e011e75378a503ad197a9603e1c"
+  },
+  {
+    "sig": {
+      "image": "6e5ed577b66775b21f1d0ffa597ed5353e54cdbf686aadd78e4c873f362f858e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3466-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      35,
+      69,
+      0,
+      700,
+      10
+    ],
+    "patches": "64f68697d4bbd489c90cc1b20be274eae4e9197cc5da7d807301508b14a21910"
+  },
+  {
+    "sig": {
+      "image": "3d999f81619231536344261748a87baf609046a34bf5ade50af734703a212243",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3787-200",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "4aef9a0d33b7df102582a63c8ad3868982fccacc8b3261a7e1196b3f1ea981c0"
+  },
+  {
+    "sig": {
+      "image": "6fc4ae7f10d8b558cf0bf21dd5653f1f5e091bc7859cf917b7ae644417e8869a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3459-200",
+    "pools": [
+      6,
+      6,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      1,
+      0,
+      700,
+      10
+    ],
+    "patches": "10cb9389b9bcdfe22df4febe6a5aef61e24321f376f8fbb5dcaba257487ad648"
+  },
+  {
+    "sig": {
+      "image": "3840d7fb7fd6dcc1daca84af93f8f979581ddd3a47f396961373f60461f3f263",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4936-300",
+    "pools": [
+      30,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      5,
+      8,
+      2,
+      700,
+      10
+    ],
+    "patches": "274a54933679566eadeefa3c8f0a9f6c5f13485db93f2b00b7e405e39a465a4c"
+  },
+  {
+    "sig": {
+      "image": "9a5eaa1c9bc59fa7a57d425932a8fa81545db01b90b52ff87f27bf48e6114c56",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2765-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "3b63e72f994364bbef9f0d1c6d908a1f6c30dd0354ffa5f33bea404515d4bdc9"
+  },
+  {
+    "sig": {
+      "image": "f8ffd5c298e12a9d7fad37977f5cd5e9fa69e582bfba3a91accabb9cdd195741",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2155-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "35db56215cdc6ea82594aaec4cd05dac9fa4693c9777c18fecb9f1df946ca896"
+  },
+  {
+    "sig": {
+      "image": "82e26a20f12480dec28b9062c55868d867fec0896f082350f19acdb2b45ed042",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3418-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      7,
+      27,
+      0,
+      700,
+      10
+    ],
+    "patches": "b3e9eb7d57a7040c7e48351da7d462b72c75ca4a39b90dabf9ea51a6a87f9805"
+  },
+  {
+    "sig": {
+      "image": "b788c0beffabc9375282eacf260a0f6339275ba504e3ce1ce181e3314facdc09",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4991-300",
+    "pools": [
+      40,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      19,
+      28,
+      1,
+      700,
+      10
+    ],
+    "patches": "84831032945a9be63224679503de831a3e562282428a688de7cdf581cacef560"
+  },
+  {
+    "sig": {
+      "image": "beb83eb7f74e8de22b779ddecb2a03a3384ffa5b493db54266c7263f1faedd3e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3308-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      102,
+      77,
+      0,
+      700,
+      10
+    ],
+    "patches": "b913ec5fa731f2149c2893ce0337e3b953dbf8593fbeca14f5bcb01e4e1dbdc9"
+  },
+  {
+    "sig": {
+      "image": "cdbba4abe2ccdf5031d82bb8770185ff1d8675320e88bb64c78caabab936b874",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2243-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "a2614cca29b9b91a3b19b14d3776987a6a78e1891a54463b973ca3d533dd5b56"
+  },
+  {
+    "sig": {
+      "image": "dd798938c52c422e1fa6d5ac758fd27296ea9d315f5976e7578fb43c4e10e9df",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5285-300",
+    "pools": [
+      0,
+      12,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      1,
+      700,
+      10
+    ],
+    "patches": "5b1694b227d06d8b20c7162a9f4be102d81857184f90501231274d517acba2b2"
+  },
+  {
+    "sig": {
+      "image": "d8af9d29382936f509a894bc0c9809c5a424694fd54e03bde130368afeaa5a6f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5005-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      9,
+      11,
+      13,
+      700,
+      10
+    ],
+    "patches": "1dbcb8719118f205de0576582e21ab17c6afc7b0b7c873d913754cecffeba3b0"
+  },
+  {
+    "sig": {
+      "image": "fc0074db6798696e24e3ccb8a84170da5022abb983ba05c64ad58cfb8989fd48",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4170-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      16,
+      23,
+      0,
+      700,
+      10
+    ],
+    "patches": "628f3ada1dc8fd54faefd7a44effc8c994c8f53af1c60de1f0768388253f39db"
+  },
+  {
+    "sig": {
+      "image": "f1a393a9ca81c567d6a833e43930a8af8178329e3d87b06061538ea6cfc6de43",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2210-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "a7d5514f768fa884b9cec5f596bb66406a1edbd2499f7e2af1a704279cb47633"
+  },
+  {
+    "sig": {
+      "image": "e8dd0f37766e4a510089cfdd0f213c3cdb86dbe5aeadbef0c109967996c5b5cb",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6093-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      12,
+      8,
+      15,
+      700,
+      10
+    ],
+    "patches": "5f131634813a22c46824c250e1d6f16a41fb8db83e5fab33496c7f512da5a787"
+  },
+  {
+    "sig": {
+      "image": "a781d28d2a2a0b58bb8a5c1340844d192d83f0a42a7389f20d2c88de3fa3365c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2621-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "fd20948f550f373289128da6a173fb7fa27de46220609bfeb4efd3660c007c51"
+  },
+  {
+    "sig": {
+      "image": "2cd7d9d26fe11e85210606997c22a7ad589bb92696ad6ba5963eec7897cc4106",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3338-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      27,
+      64,
+      0,
+      700,
+      10
+    ],
+    "patches": "619ae5b279186f31fcb5e90863cd6000c358720a722735e3217dc9280af23499"
+  },
+  {
+    "sig": {
+      "image": "d8130d49d0fb83ec0679df1be18e755aa03d74394487ed1af9f70ff677d70a7e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3629-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      25,
+      44,
+      0,
+      700,
+      10
+    ],
+    "patches": "2b1149954b5fa7ef324bc2ef7536b1bf7037de03def74d2fa54556f2e78e0e8d"
+  },
+  {
+    "sig": {
+      "image": "8b17379a124fedf3a9e431125224e25899803667f5e215f32de67770f50cde5b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2288-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "18d8df7a5059d67130a80715754af12c5a83f0c4e9662d28c3f24c8e0f23e91e"
+  },
+  {
+    "sig": {
+      "image": "ee6726b383a79fbecf826d3b3bb324769c45a3363d229d743353db7aa40f1ba8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4847-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      35,
+      165,
+      11,
+      700,
+      10
+    ],
+    "patches": "3ccd06a6f0c95266e4b1eaced1a5cd0662110b19bf382d203b59bc7520e8df0c"
+  },
+  {
+    "sig": {
+      "image": "b16a9d35d8d8dea8fd50210a2267a377baf4e3fc2351e4c1d50c45b4786b4f92",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5617-300",
+    "pools": [
+      0,
+      24,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      4,
+      1,
+      700,
+      10
+    ],
+    "patches": "f8a0d31de198b01be6a2717781d65a3f2e3ea276e002eb34c273daa3be236997"
+  },
+  {
+    "sig": {
+      "image": "d96278453cfbc9eb304a71ad69a85d37cfc8b852d8dc46e5dcd8afe540888cfc",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5933-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      54,
+      68,
+      8,
+      700,
+      10
+    ],
+    "patches": "dbdfac35454379df3d3800bbae226b844c350ac594dd1f5e2740ad7a2576fac1"
+  },
+  {
+    "sig": {
+      "image": "ff74c881407c4d6b4fcd2e0f79331c92a7f7dc3cef2b9fd4a519370cf6a0574a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_20170517171512703",
+    "pools": [
+      18,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      15,
+      6,
+      700,
+      10
+    ],
+    "patches": "9e37edd5d0d8bd8402fb80a9ca17f78c1bc4a48cd59744468d3cddbe0dc114f3"
+  },
+  {
+    "sig": {
+      "image": "ca66b532f7af866d680480b59ab359bfd940eb768cf8c34ddced7a99e89d7a2d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6160-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      74,
+      101,
+      16,
+      700,
+      10
+    ],
+    "patches": "79ec6a382d6ec42e5e246d7143b07a5c475851e1e4caba3c2f7e0f93085e0627"
+  },
+  {
+    "sig": {
+      "image": "a94740cdc67ab9f788dd9fb542a9e8109fe70b39cd91899d5601dd7da00c0ced",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3928-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      8,
+      0,
+      700,
+      10
+    ],
+    "patches": "47b4710d90d37855c0977de9170f675a62f019925c86bb9284688c608cc69c54"
+  },
+  {
+    "sig": {
+      "image": "bb64e60a7da494e53805997dcdb9bf74f5457f1863f0e81be34bce73ef9d9aa0",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5885-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      38,
+      80,
+      7,
+      700,
+      10
+    ],
+    "patches": "91ea6b7d7a9322e2ecde0836752e47c734a8b072c40ad5114dec16ff1f8eea8e"
+  },
+  {
+    "sig": {
+      "image": "073ff0ea8a3584259363a044f0b9e011387446534ef214abace9d7d03b1fabbb",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3414-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      43,
+      43,
+      0,
+      700,
+      10
+    ],
+    "patches": "bf32fb4a5cff9f6d12553ed0b603002e66ac193c7a31d1ab60660f5999475d79"
+  },
+  {
+    "sig": {
+      "image": "684d49ed90af4a054718ce6c02d769cf41592aa17932cdc61832dfc66d3a3f34",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1977-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "44f333fba20590b1d108cf1535edbf41813c498b61e0d84a6ce0d771f50f8bb6"
+  },
+  {
+    "sig": {
+      "image": "535d6f3b64df1f1204fa1eb04fdc65571bde680d14640202441d7a9adf51b814",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3396-200",
+    "pools": [
+      6,
+      18,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      3,
+      1,
+      700,
+      10
+    ],
+    "patches": "0177751214afe32cc61de3cf3df7fe7524ba2db9cad7edce31ef44b04902032d"
+  },
+  {
+    "sig": {
+      "image": "24bacbd2c6cbedab75d93e93b1147a62cd6aa54879f51460ed0e6ae3dd03c3f0",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6615-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      90,
+      141,
+      0,
+      700,
+      10
+    ],
+    "patches": "89f60beb5ff1d1fc52e17b29984c153937046f6e38edaad193e8c0701383c1e3"
+  },
+  {
+    "sig": {
+      "image": "09e51285ec0cb0b4313a359422e8bbc26cd0005a1c556e6fe30fe3fd947986a1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5129-300",
+    "pools": [
+      0,
+      0,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      3,
+      700,
+      10
+    ],
+    "patches": "1e8d08f0e6f47e5362f8ab3d6ee71efea9f576ce724e1dddb7d69cfa4157e3de"
+  },
+  {
+    "sig": {
+      "image": "71022f8a58a7f67c67cd40e3c0d69a5beb8c131e291d0a997fae344d581f24b1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2112-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "43668bccc2ea238c8322617cae07fde1c157f6e2d114edda5aaa2bebd4fd7e08"
+  },
+  {
+    "sig": {
+      "image": "093238df336f27f4445789da56c98932ec36cf37f4c954e9a83b13219d267f14",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5458-300",
+    "pools": [
+      36,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      6,
+      11,
+      6,
+      700,
+      10
+    ],
+    "patches": "a21e2aed71be8c8faf80fc8c0eb85e91d2cd7e84fe279e1dc90cfeb3436aea77"
+  },
+  {
+    "sig": {
+      "image": "8b6d813389156099aec06f84d4302eeea0944a5b01ce7ee0077ef9971869212a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5492-300",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "d3c5efc9b049f2276208d040f0378e5fc540904bc1c5ad46df64e837a4cf95a6"
+  },
+  {
+    "sig": {
+      "image": "50dffb1ed3e86ec095f32cfe8d28ccaf5049d2f0021c3de0c66ddc71af3e1304",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1811-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "bfc046d77aa60fa8c69dc7e4868885fde1b082ea1d14eb9e130a203ca9c52ddf"
+  },
+  {
+    "sig": {
+      "image": "db2cd8c4d6302166cbec5d52d8bcdac1f310ef3b7f2e8c4eb7b735cc23ef3edd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5296-300",
+    "pools": [
+      40,
+      36,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      8,
+      7,
+      4,
+      700,
+      10
+    ],
+    "patches": "d5ad5ec28acb5d2b299d37742e4ffda90d55d1a6117165988452e099d4843495"
+  },
+  {
+    "sig": {
+      "image": "72a91be699d1c4374d271326c8df96342314b1af503b4198a374ec4dd546ee4b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4310-200",
+    "pools": [
+      0,
+      12,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      0,
+      700,
+      10
+    ],
+    "patches": "f57e23a1b53441d85e8985f97c58b31c3da589b76a5a369380312c33e87dcdc8"
+  },
+  {
+    "sig": {
+      "image": "9d2f4d0b2c5334462e54e93b04c163e62e2008e34cad28ce47fe69d2519e6d22",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3492-200",
+    "pools": [
+      36,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      6,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "7e220bb52c8dd1425e67ce8de4bd14254e22727e6f3d7274803e803276709574"
+  },
+  {
+    "sig": {
+      "image": "b49638acc58b7980a2e7f1ddb298ef01121f8a622247a2dd3d9d8daffd0b0694",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4169-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      11,
+      15,
+      0,
+      700,
+      10
+    ],
+    "patches": "1d0df8aaba80f7713af40642df353729e436aeb91d7e4fefdadfc2a583c78160"
+  },
+  {
+    "sig": {
+      "image": "c9c01987fbd759a67b9b5ba7805fee2784cc6b3e4b2a29653ed3efb9ffb4be46",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6717-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      16,
+      39,
+      0,
+      700,
+      10
+    ],
+    "patches": "b3e0b91f536c836c4280f7024d358d7bbf9d0ba0b9551280fa4af3c31c7b9f68"
+  },
+  {
+    "sig": {
+      "image": "2ba8bfd2ecba024f63457b17236097ef96a7e8580385a788204fd75441a9bce5",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5346-300",
+    "pools": [
+      0,
+      0,
+      30,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      5,
+      700,
+      10
+    ],
+    "patches": "660a8a641a71d1987f646f71465621169717f5033ffa2b138a3cb5e2d2c289bc"
+  },
+  {
+    "sig": {
+      "image": "7ca676f2b6ca2a565ddc4049b64a9692933b9fa6870036d82398098e7e4302a7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3457-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      9,
+      16,
+      0,
+      700,
+      10
+    ],
+    "patches": "723e9e374b722926bbae1ecfe2c47eb39fb812a5d9cb23f29a00d13cd3750369"
+  },
+  {
+    "sig": {
+      "image": "42cd148905b9ca7d2b9f4a0ee14b1ef49ed29fa56eda3fae49fd627b1637a3b7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4660-200",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "c68358a0a0b8a93fa30989a05743428524e5a28ea1cb1941fca0bacfc4e4151d"
+  },
+  {
+    "sig": {
+      "image": "4b478e1076531bd564166b588ce0a5ce689f040643af78704b7f4265df61ec3d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4268-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      82,
+      82,
+      0,
+      700,
+      10
+    ],
+    "patches": "459daa8a6ea3de99e0bb3ac2f431dea80faeb0788edb9aa35b6c248087a35072"
+  },
+  {
+    "sig": {
+      "image": "7e52097835ed6effee8564bfe63aa5ba59e1683e4a5f9286cd6e6eeaaf17b0f4",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5507-300",
+    "pools": [
+      0,
+      12,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      1,
+      700,
+      10
+    ],
+    "patches": "4feb91ad31b52dc8c98450699cc2b7611ef361b66c695e304692559d66c38aa2"
+  },
+  {
+    "sig": {
+      "image": "58fca716f966441b70269ef27fecf3f99702f7c5b6e6708e39b0798285c511ad",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5310-300",
+    "pools": [
+      0,
+      0,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      8,
+      700,
+      10
+    ],
+    "patches": "eea4e7fba4c1117ed3a57c9c50c97527f8e5c835b53e4fc7552d4c8ae216856b"
+  },
+  {
+    "sig": {
+      "image": "e8696991c16ac2ba71ae1104329a7bd89c436725b59eacaa54cdc2e6a11f7a3b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5435-300",
+    "pools": [
+      0,
+      36,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      6,
+      4,
+      700,
+      10
+    ],
+    "patches": "f174c580f0f6318f686b17b69a4c5ec72dd71cef55580ed50f5e0788cce95718"
+  },
+  {
+    "sig": {
+      "image": "6a264a1cf299e4408bba5a324225de6b31b74cdb0a8983bae3c3032c7f58bd4c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5510-300",
+    "pools": [
+      40,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      180,
+      131,
+      1,
+      700,
+      10
+    ],
+    "patches": "ca98506f84aa8e252c77388daa42c30a5f19ff8a364c55c59996a08ccee0fb89"
+  },
+  {
+    "sig": {
+      "image": "9fbac15f4573cdb90685305466333181ec6545303de6497b44cfe306f6c0dd1d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1974-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "c488ee66c8a709bfbb7988c791e3daedb3e1405f9b3b8e44d228c64f36b95b60"
+  },
+  {
+    "sig": {
+      "image": "b972ce17a16d428f1bdf6032b16a2ccf3494710d6a7aaa017477040b64a68d32",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2343-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "653b00b0cb37d010044169bc9fcf38b00895a7bbb4e535435b6861ef22dd0b9a"
+  },
+  {
+    "sig": {
+      "image": "8fbdda790c14b56fc9836a5642327a7c693a363839c16227f6c78e00b8c629a0",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6926-400",
+    "pools": [
+      40,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      86,
+      51,
+      2,
+      700,
+      10
+    ],
+    "patches": "c51f8357c3178fb83dfa9334726a523b69096196ad1b1c93db437ad7d28a43ce"
+  },
+  {
+    "sig": {
+      "image": "f6d9f207dd6ee11cea1a10255ebf5d95eee9cf0ee25a7ff3cd6684860ceecde0",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6545-400",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "aa83a377663ce49a73be6740f6d3ba5cacba6ceb140b360f07df971991a61d0b"
+  },
+  {
+    "sig": {
+      "image": "55e782a12d5ddb5aa895a84f59c24f039896a5d2dde0f668b2bb7101cfd58d0c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4661-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      6,
+      0,
+      700,
+      10
+    ],
+    "patches": "ed3034d42ac73490a662eef5413a9aaa7e60ae066e81d90f29ee1562a7cbbbe0"
+  },
+  {
+    "sig": {
+      "image": "c2144c76f242615d1eb263c78bd975594e5144cc8f4127bf9bc58316aa708c66",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5535-300",
+    "pools": [
+      0,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      6,
+      1,
+      700,
+      10
+    ],
+    "patches": "37d8d6a72a4a2e7d64020aee3c9a9defbb26ccb75035948c52d9702080bc910e"
+  },
+  {
+    "sig": {
+      "image": "c6252cc16b9bc12dc21f13c15c910c538f79bfa18e82e4d358b574ea5e268d85",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3986-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      10,
+      21,
+      0,
+      700,
+      10
+    ],
+    "patches": "f2ed0536b4a0759dad0e1b38229320a785babcdb44323e1c5d1280507a22ae71"
+  },
+  {
+    "sig": {
+      "image": "0cb7829b110ad5f0e177636db062ab26d1b77fe3c5b6cbd368c3fa7b9cd2843d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3491-200",
+    "pools": [
+      0,
+      18,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      3,
+      0,
+      700,
+      10
+    ],
+    "patches": "2bc153fb4c95c1a3f5b6881cc9e390d69854d2228aec3e2aa039ae330834116a"
+  },
+  {
+    "sig": {
+      "image": "e2297a4a93de317524fa21ea6db3782374a0d46e8d4ee8dff89a965c511ae2b2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2580-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "980471ae99ff35e5dc061bc08193448b5e7fa2b78c3917cea68a1b156901d61f"
+  },
+  {
+    "sig": {
+      "image": "2c4afed4edf0e7e88ddbfe4f7b6e069c69ee4a1a48cab910b44f4ffde51ac141",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5504-300",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "d747652670aa2d3c600b2c054bf1648309c23e1054b9e0892a19d6bc31a6d269"
+  },
+  {
+    "sig": {
+      "image": "a99702f8f29ba201a0db1e923a23f84be24b85c4ef835ad7b8f5a1b682f18cd7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2769-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "2903a33f950a18e3ab36e303d31a1bb74d9376a95db0824c4d5f5abb46deaee7"
+  },
+  {
+    "sig": {
+      "image": "479966c8a9733027da949419aa4f325160f929a3519ff8359cc7bd5909d359f6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2167-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "468925a0bd0cc823400d3385f9f0e259834323417b0ec71f0b9b286874fff904"
+  },
+  {
+    "sig": {
+      "image": "0f09b3b014a7781382d0050f1e3cb23495c31221fc1bcab5dca4e1884ac37702",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2297-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "6404598cfa99334962635b69a844815c00877933efc671df748e0b79aac5afa9"
+  },
+  {
+    "sig": {
+      "image": "dd50adf88d59dee7792afb7a9c8fc1e93a8810b0556fa5351d389e1d9801c28f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6551-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      27,
+      38,
+      0,
+      700,
+      10
+    ],
+    "patches": "8addd69e0b891bafdc7b62eeb27c41dff4e5578e00b2913fbfe15dbf23dc12ba"
+  },
+  {
+    "sig": {
+      "image": "89585dddae69df4f80903957af5dd49de1803d7897b6867b6446f3dbb0e60e54",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4980-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      15,
+      26,
+      6,
+      700,
+      10
+    ],
+    "patches": "f72b0a0d085e2db8767ae48179adf729982fb8fc6cf873e3479d644e82172af4"
+  },
+  {
+    "sig": {
+      "image": "ee68d8d0f5d1ffa0d5923bf25a22ecd5b0fd0443f8b04a94e29b2a6a34e3f7eb",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2607-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "ed5af0df97d0913e995048c0a4fe6d7980ef975c817e49aa88d3171a49e4a2bb"
+  },
+  {
+    "sig": {
+      "image": "d6592a66353037cb4607b19406734dd9e0ded1d64dfc421c12984ecfe98da282",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3411-200",
+    "pools": [
+      6,
+      6,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      1,
+      0,
+      700,
+      10
+    ],
+    "patches": "64a04297edcc68f5eb9806ce0e339d893a02bfa2cedb5703b17975ce278f9e55"
+  },
+  {
+    "sig": {
+      "image": "bcadfeae31c2ccd9575ac8a13cf8fcbd4dd9789baee4e9135374e4440567b1c6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2842-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "f4745c382130ced90afe5c29d5364c4d888198a799e940b11b0de75850d335bf"
+  },
+  {
+    "sig": {
+      "image": "508da3317b0f530a36ab4049cd2b28b016cebf5139273bd3be6f63ba7ef6c7b3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5474-300",
+    "pools": [
+      40,
+      36,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      15,
+      15,
+      3,
+      700,
+      10
+    ],
+    "patches": "9e3d8a012af6bd242e51e07033f70685a56f7ca726ef8ca6e674bf03b312d423"
+  },
+  {
+    "sig": {
+      "image": "7bc50d7907dce9395b051ff9d60e864e2f09120ac7762e0e8d8f5857d2f75fcd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3399-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "f701c934267240ce83670b257052a63f166cfa99b04f8a1f8956d240bdf14330"
+  },
+  {
+    "sig": {
+      "image": "6851c00a5e6b9d1f010907618833d440b65f201210fefe7370fd87e8f487742f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2200-100",
+    "pools": [
+      0,
+      30,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      5,
+      0,
+      700,
+      10
+    ],
+    "patches": "454d7f1b8668854cea168eff5897414103bd8e3f7925672e8477903ae3d49e7f"
+  },
+  {
+    "sig": {
+      "image": "9dd748bdb6fa8c54073d05641978485b3f7c0031a11f01c30fd04a458e4454e3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4761-200",
+    "pools": [
+      30,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      5,
+      11,
+      0,
+      700,
+      10
+    ],
+    "patches": "dbbf4dde6a9b9d909f85ab90d12bcfb0b0b60163651a7c75386aaf4577ec3acf"
+  },
+  {
+    "sig": {
+      "image": "d66e2dbfca261748e3de755df3b4687f8385cf2e426c86bedb4335e1b1d12039",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4270-200",
+    "pools": [
+      36,
+      30,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      6,
+      5,
+      0,
+      700,
+      10
+    ],
+    "patches": "17ccc699976170454f7e1d9bf3a9e8e85dd8433ab782fa8d5675ae01493eb9ff"
+  },
+  {
+    "sig": {
+      "image": "33d092fe8a6e0f3a7de3a9c30f90c80611fa59c20ebb96796d2fd546a01066e2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3430-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      19,
+      42,
+      0,
+      700,
+      10
+    ],
+    "patches": "e18d42edddcee6526c8ce49326cf46283ae5dc274287bea222a88fc8b0e12afa"
+  },
+  {
+    "sig": {
+      "image": "8ab1ffbbbcc417024bb22220371d9aab808b6030c97877cab2e38888ca45c8d9",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2279-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "b07c379c0a154e107e22cda944730bd89d523d988c49ebe5243c2e26bedc9fa6"
+  },
+  {
+    "sig": {
+      "image": "4b8e0239e77f3a62668ada3b53723b0c2a1f4ee0790acf3df153151deb0f5557",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6612-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      83,
+      155,
+      0,
+      700,
+      10
+    ],
+    "patches": "c8b23bb8e7796d0c9c2fe4c8b9ccfe7cba6debe02fe2aa435546bc14b465e1b2"
+  },
+  {
+    "sig": {
+      "image": "84f5107e84242f84f906d4fd8c3efe4ff9527428579b9af71e15474c8554e3b7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6722-400",
+    "pools": [
+      0,
+      0,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      13,
+      700,
+      10
+    ],
+    "patches": "ea574d9c0318a75e0d64bfce1220e72207489b51e4d446fa2580cc3cb60bed47"
+  },
+  {
+    "sig": {
+      "image": "ac19db20263ecd382e5c8fe278f0b1958842369276ff75564030436c8fd503a7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6608-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      167,
+      252,
+      0,
+      700,
+      10
+    ],
+    "patches": "8a02d2639237b0b96a5dec8b95f582970c8e7c12ae316a49b58426cc2a2db2cc"
+  },
+  {
+    "sig": {
+      "image": "02c5b9c5673130def6fd1bb12ab8241e04264ef105cf1606a71d1f0af7a30705",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5100-300",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "1eadde17ede0db3ebfc6b0303a4a4e7ff53920b053b2c8fe45c3e74016f612a5"
+  },
+  {
+    "sig": {
+      "image": "8fdff97d3f2ca2bd2ae995c216ec59aa5f0dab075325c97ebb5eb0bef94e1f16",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3427-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      53,
+      0,
+      700,
+      10
+    ],
+    "patches": "eec8d62b3f8986ffbbce19a3f5985b05f150b04a4a069084d348de3308123a38"
+  },
+  {
+    "sig": {
+      "image": "1d78d4587f789caac4f671dbe386f67fc9eb6a50eb964aa1bb905e1be48c347a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3992-200",
+    "pools": [
+      0,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      14,
+      1,
+      700,
+      10
+    ],
+    "patches": "7c70106195d3d67ecfd6ed91e07b7ee00805fa831a7ad4f5fafa5977471e29e6"
+  },
+  {
+    "sig": {
+      "image": "22730b9fa76662f231e93c86d34f5977d2989560cafd2f25559d57543174870a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2371-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "929ca8eaaaa07504043e5171519a6665933773489ffb11668b4cf794c8941b0f"
+  },
+  {
+    "sig": {
+      "image": "61a1997b9eab77a689e0412aea65fd85e6d493b9c9ee8d88f5b4ad809a382518",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4668-200",
+    "pools": [
+      0,
+      0,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      3,
+      700,
+      10
+    ],
+    "patches": "f2442df4d58014ca724fb6eee66b77bbd5a2f2ae54d85207577f78bea9331d57"
+  },
+  {
+    "sig": {
+      "image": "d068343d1622635f640fe099af128b1592508550ad27c70bce49408d16142dd7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3517-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      25,
+      48,
+      0,
+      700,
+      10
+    ],
+    "patches": "450b7c4b80a7cad8f9a696d88e396e2ea0ad190ae4b8768a0dfde0347738dcc0"
+  },
+  {
+    "sig": {
+      "image": "ebfdc3472f67dc25ca7ddcd15356f7949ea9028c1779d93ec52e1fc666102952",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2795-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "31379bec9cdf2fda64b2a5a1911d84656b8f7851927c54265285d3fe4bca1e27"
+  },
+  {
+    "sig": {
+      "image": "9b3143393127e32fd6da172945cc0cbd60f94a730af061d6c2970d6ae7d63a98",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4285-200",
+    "pools": [
+      6,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      12,
+      0,
+      700,
+      10
+    ],
+    "patches": "a24bb6d39782097b459cdddcc465dfbb33199ebc00ecb141c2539d06c769687e"
+  },
+  {
+    "sig": {
+      "image": "926c7eece859896811797c92d2fdf7a6af795f832150ba5abcde5e42bd95245c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1946-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "73eab7d2bfd7c47d524b3c20760ddfa9edf6984f9623fbf4ceaf62f0610e8d53"
+  },
+  {
+    "sig": {
+      "image": "6283268b66359410b4da614029370e81620fd13b674cab9c927ea5a90d998b39",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4070-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      121,
+      99,
+      0,
+      700,
+      10
+    ],
+    "patches": "b5d1f751779d3c1d2bf88dbcd2f3f6084dc2d779a626f35fae8977485156b313"
+  },
+  {
+    "sig": {
+      "image": "42cb9bed88e187237e6539fab15b223f635ad85c4d2ca9af131dee19b3542788",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3487-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      18,
+      0,
+      700,
+      10
+    ],
+    "patches": "386a3f7e5026c3f9e17adde125c87f870bb189f64cc1fb4da92b785fa2e0ac8a"
+  },
+  {
+    "sig": {
+      "image": "17a61431ee5de6e1d6750bdd64ddb1ca5ef733dd5a34c4eef1c13bcf1543eec8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3461-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      10,
+      17,
+      0,
+      700,
+      10
+    ],
+    "patches": "18e9147cdca1051b18f9fa7ac64cdb3ab1386abe00baa09ea757a8439237e5d7"
+  },
+  {
+    "sig": {
+      "image": "4a75173f5b6854a507bafb24d22ed085694ae7a914e962ca6b86498a1c743eb7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2151-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "e2858d3cd332d2b0d6023e4a6a141c12fa37df113d991923b6a2566cf8782f1c"
+  },
+  {
+    "sig": {
+      "image": "84bf9fb5d15ee53404b4e8b4ae0a9527b417b6060b4547dfaec0b8d6400a5181",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3785-200",
+    "pools": [
+      24,
+      18,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      3,
+      0,
+      700,
+      10
+    ],
+    "patches": "042bde5c92f9b35e3bd002b980d52b8d64bc1dcb649bacce43f96a27e95b4383"
+  },
+  {
+    "sig": {
+      "image": "78d4ea6e2a5b20592a1e6a112ae1b0e01e5ff4f9b34eff4d5937fbe3c4c73e45",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4282-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "adfeb8936dd982c3e4de2e86e99182560e0b83af30905fdab93404b0843a87cb"
+  },
+  {
+    "sig": {
+      "image": "56845a5f15e8cb2b730a794337f1d4d925aeb156f3d7d58cf87edfbbe9201a91",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2773-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "40e493a21c13ef255260445cf05cf7563b25e4c97111acce4f49937ca97ccfeb"
+  },
+  {
+    "sig": {
+      "image": "0884248d09cbda88129360707e7d5eb74efac42062ab9e08a5564f104923d143",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6148-300",
+    "pools": [
+      40,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      22,
+      42,
+      2,
+      700,
+      10
+    ],
+    "patches": "82eb738239d5eabdaf376737810353130147750bbafac0c029d46c27d3050dc2"
+  },
+  {
+    "sig": {
+      "image": "ff4f78b9fb1573e4601990b372c561f58431b1bc6e52de4f3bff9e900e7d42ee",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2705-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "f84ad4cfd5d8897cdc14efb7c613d787426042955a398153221f46b969b63ef4"
+  },
+  {
+    "sig": {
+      "image": "36637dc7fa952778d87ca6e09d7bb5399f25decf4e2332e627f43680e86e8484",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2390-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "ff9108ab33c26d3a7e4d561a122c199848dccabce1c67c32d515b23cf688ffc1"
+  },
+  {
+    "sig": {
+      "image": "ab72ba179e88079b40afd7cb6cb320aefa9cedd49810b06a95624f869467a3f6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3310-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      29,
+      42,
+      0,
+      700,
+      10
+    ],
+    "patches": "10b882e5d909e29f67f5983781898ae745b2b80438188cb7194a8a61f15c404f"
+  },
+  {
+    "sig": {
+      "image": "3018404bd81bc8cd654ed0ccf3c193e74b014469f78282a6c51606e0dd1dd534",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4567-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      21,
+      8,
+      0,
+      700,
+      10
+    ],
+    "patches": "84e411d6a685df581b58c83ebbc1fc59bf93593fe509cf006b987046c79bfbfd"
+  },
+  {
+    "sig": {
+      "image": "e2a11d044f785f9e395f791e046debacb8ad9e48a572a0a05b4fb980a838f195",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2378-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "e5b9c81dbe0722384896dee45727c1deb2b2d4a998c7e7b474e362c500453e58"
+  },
+  {
+    "sig": {
+      "image": "076a616831fbb511bef31071d4dfdde84b0cd9c454239c0862dcd4dd726671af",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4160-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      191,
+      143,
+      0,
+      700,
+      10
+    ],
+    "patches": "6ee558239b4932c9a0c5e1c7fc3556ed5e5ffe129bb09b07dfc254a50e1198e2"
+  },
+  {
+    "sig": {
+      "image": "0f09877eb06472c81c6b79a93cac36fd7ee96a857f34ce6c61b888809810d767",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3431-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      20,
+      57,
+      0,
+      700,
+      10
+    ],
+    "patches": "0eebd6303258659f1822f8e70b47f7bcd0c9d52a0f5af47fe75028bf576534cf"
+  },
+  {
+    "sig": {
+      "image": "beed1d924636faecd1dee91f67e9475e16d82b61deb5372f9398875731ba2db5",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3319-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      217,
+      208,
+      0,
+      700,
+      10
+    ],
+    "patches": "3bf1c81c70b9f5c73c5c659c63909f4c9eeec71980e46a9ae340f9ee836e71b0"
+  },
+  {
+    "sig": {
+      "image": "1f3429bf9430d2d650ade1dbc517dfbecd6b5da40db32c58061eae72932d74fd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2753-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "8ee69d33124e4f924c70b84a90a927168a9ad4ab2b03379f9a20d4ead88da467"
+  },
+  {
+    "sig": {
+      "image": "d5cb0ca91e83514837197d7a48c1f569cac894edcf303853bd89f8425daefc13",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5728-300",
+    "pools": [
+      24,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      7,
+      14,
+      700,
+      10
+    ],
+    "patches": "b8a881f962be40440482e44a3c2b3b3ed8adb5e206386b0dec6a66278e409a9b"
+  },
+  {
+    "sig": {
+      "image": "5e5d734dcbc99d47caa0723469499511ed79b116e9c9e06784090327c51aeca8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3417-200",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "d61b73643516bbc4eab8c177176b9e03ccc184cf4fe89123cbfade7343f9848d"
+  },
+  {
+    "sig": {
+      "image": "ac717cf2ae19e34ec4e2f78a1e30669cbe6aa1d38b3487260477cc2b429c75cc",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5505-300",
+    "pools": [
+      40,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      11,
+      36,
+      1,
+      700,
+      10
+    ],
+    "patches": "77c44aa7f243c85feac7008ba71abf6919ab03e978953143e1a7e221f778b2a7"
+  },
+  {
+    "sig": {
+      "image": "5af4e74e130477b824e5e67e0052b543b5206577252eade9626495d6b57f86ad",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4252-200",
+    "pools": [
+      0,
+      18,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      3,
+      0,
+      700,
+      10
+    ],
+    "patches": "fbb58c6abe66e3b015c164a0be8fecc95cda3f009fda185ac7ccc650c0b2a678"
+  },
+  {
+    "sig": {
+      "image": "7356b49a4891359a669ddaf024e867d01ccfc171e54ff877529b5924beca886e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2214-100",
+    "pools": [
+      0,
+      0,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      3,
+      700,
+      10
+    ],
+    "patches": "781ac97448bc4ebbbe79696b2a2b1ae5c90cb281707d53e715fd10242ad6dc1a"
+  },
+  {
+    "sig": {
+      "image": "e77dcf841316e3972a01b092e33610514426bfbe264b389bdd02ee9a2e5bb432",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6475-400",
+    "pools": [
+      40,
+      36,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      94,
+      139,
+      3,
+      700,
+      10
+    ],
+    "patches": "1cdfbb06dc30d0240d9c2af754cb042bef86e18ab44177e18b14ba6a51067012"
+  },
+  {
+    "sig": {
+      "image": "ff42a215bd9b91f8789d6db5a9fa048bf73b7fd6526cb48d89f43d82aef148cf",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5269-300",
+    "pools": [
+      40,
+      36,
+      30,
+      27,
+      8
+    ],
+    "candidates": [
+      16,
+      10,
+      5,
+      700,
+      10
+    ],
+    "patches": "10a077b99fb63cf0e06edbda8202631336f1e39f929f35d499805c3efaea71f4"
+  },
+  {
+    "sig": {
+      "image": "8e261f88f9ba1cc78faa726471e6e640a07ba6b06d6315936d78011c1f4dbba8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3420-200",
+    "pools": [
+      30,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      5,
+      14,
+      0,
+      700,
+      10
+    ],
+    "patches": "f96d7c44bd4a0ea63ffd80911b6a373730bac01640599c2dac71baeb1b052c10"
+  },
+  {
+    "sig": {
+      "image": "fd1b9ce5f72afbec208602e61fb74ac07744bbdd93698d8a16d77a517a8e76c8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2068-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "d691b00528540866d33bc20530479212eeaa9aaba255ae523016a60962e7a51d"
+  },
+  {
+    "sig": {
+      "image": "906f7c311f35df8dab6fd9955e58d6f592f26063f694a9dec609478dcbdc42e8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3361-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      28,
+      40,
+      0,
+      700,
+      10
+    ],
+    "patches": "5d73f3affc778a758fb4e3af76a86c406f27807801372de84fae248b3a92f23a"
+  },
+  {
+    "sig": {
+      "image": "58d072cc3bd75fc7e837a451a68fa9615ab9aaec6241526d2e4dd0c14e2ff820",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2366-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "795ea1a320c3d0d90ce39ad03263f398b2694bc7d88fcea86ad42fcb1a9cef61"
+  },
+  {
+    "sig": {
+      "image": "f2c5b9687f472a5d58e6e22ad2ac2913dc26904291a0ad37a6ded96f09a12435",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1829-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "a27fd471e80574b75be2384602c3b504edd42e43773b49d029dee82b87c01e13"
+  },
+  {
+    "sig": {
+      "image": "10c71084df24f94046a0b7b1de4243a99f9709900d38908b6738c9ed42485b18",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4059-200",
+    "pools": [
+      6,
+      6,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      1,
+      0,
+      700,
+      10
+    ],
+    "patches": "7d7070b15ea804e666fd21d442a5f9a46f5993885c82ea43a0642b23bfa56be7"
+  },
+  {
+    "sig": {
+      "image": "9903ca4bc3afb9a1f8a3d84ada1b1018826e44b57be394f217e1d0bd09b63f40",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4576-200",
+    "pools": [
+      12,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "c9d70d4d12413b19d4c176743a0033453ac42a6aa29eaede7c037f6f3338096b"
+  },
+  {
+    "sig": {
+      "image": "e7547dbac772b901f5fc0cbc1e2b870966fb079f2eab4083fcec380a319421c5",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6335-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      59,
+      72,
+      0,
+      700,
+      10
+    ],
+    "patches": "679763236b4eec4870f238d38f5eb0379b897ab88e73038469f09b8cb0587610"
+  },
+  {
+    "sig": {
+      "image": "45c70f050170d9a0f059c312678494ad49661d010115ee1de9a4dc3ccde7c0a9",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4585-200",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      7,
+      12,
+      13,
+      700,
+      10
+    ],
+    "patches": "5071a58b1c2f5dfbb453f707118920b252808cf87086f182cf715d31ac88e2f1"
+  },
+  {
+    "sig": {
+      "image": "6a3b890c08e219de84b1c25938d5a0c9a7fde9a2cb672200024205932739541b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4657-200",
+    "pools": [
+      6,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      13,
+      0,
+      700,
+      10
+    ],
+    "patches": "70fc6b8bea6d8b7ad9b2513ebc08799e91ced6b510e1d157386c964a33701386"
+  },
+  {
+    "sig": {
+      "image": "98291bf071e12c34222650be01e473e90bed6e3aa0610ac04761c5675ea25f85",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3551-200",
+    "pools": [
+      36,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      6,
+      11,
+      0,
+      700,
+      10
+    ],
+    "patches": "ba53ce56852ff76adfca0b5b41fcdb0581f230dc4d055ff1cb55fe3977b4bf8c"
+  },
+  {
+    "sig": {
+      "image": "1dcce049af0ca5040fbb798de5459b8e289d3126ee411e2862c519e4fa498702",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2631-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "9d530ab62ff6389a5cdb42ed5078b80e087651e2c8bbbeec33d28130cc65d342"
+  },
+  {
+    "sig": {
+      "image": "34252e57e28d9bfa3f9f6ba4baf5826d14d6221aeba9f797d91b9ef8ebebf32f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6392-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      25,
+      70,
+      0,
+      700,
+      10
+    ],
+    "patches": "4e2aa393eec669e3ff2de0fe37fed6489289c0d274dae51fe7ca70d39b455018"
+  },
+  {
+    "sig": {
+      "image": "1fd489751cfdff1bae75d78a849b990c7ba9b3d84a26d6efa84a7e77d3d118fd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4960-300",
+    "pools": [
+      40,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      27,
+      49,
+      1,
+      700,
+      10
+    ],
+    "patches": "d0e7e2e96caec590746c169d09552e3b696a6a11687565c2e019ad13d01a56b6"
+  },
+  {
+    "sig": {
+      "image": "c1c7bbb9a770811719f379d14669895c2b86e3f5f2d194a6954a166090af2b71",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5087-300",
+    "pools": [
+      0,
+      12,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      0,
+      700,
+      10
+    ],
+    "patches": "c9a58ecd72d946b6eeabc6730012b373cd99056a1f721128562723b2d6bc318d"
+  },
+  {
+    "sig": {
+      "image": "f813cc5ca9ec62da2186ba73c7e919e1c7f0ae040a9a7b0ae73dfa9bdcd6d31f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4741-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      12,
+      0,
+      700,
+      10
+    ],
+    "patches": "79b8f1494f5a122af8f1fc93a6dea8413a283af61cfb7493800f9277681e2aad"
+  },
+  {
+    "sig": {
+      "image": "02d7f6ae2d0b26207abf963c7bbe56e5102625d854d948c19850f7051bd386ae",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5416-300",
+    "pools": [
+      0,
+      0,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      9,
+      700,
+      10
+    ],
+    "patches": "01e0ae5edf42013a9de36ecc83bc32a21a7c5100b4b7b29060e815354b27b7ab"
+  },
+  {
+    "sig": {
+      "image": "9d65eaaf144bf0b66d4ddfd97ee2d799f51316907f57e82a64a41eb77902f03b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5512-300",
+    "pools": [
+      12,
+      18,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      3,
+      2,
+      700,
+      10
+    ],
+    "patches": "35d69d16a41273d1f5c40ca6ebf23dff3042b21f0cc2d25ba5bafb2396879b74"
+  },
+  {
+    "sig": {
+      "image": "06995561ed7066645bf1162d09d2afb2ad79412493439fd119a110e7960f6120",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5530-300",
+    "pools": [
+      0,
+      0,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      2,
+      700,
+      10
+    ],
+    "patches": "746a044a95d08e0b82d4feef4c3e211047d6ac750ac98cb4fc809ce6d044ce86"
+  },
+  {
+    "sig": {
+      "image": "4fb582df66557f2641d197e07772cfdeecbfa00ed0219ce338264895708fa41b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2365-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "2b1757821ede945298109c5265e4292bc24cc47861c5a65af279f1d8b159f062"
+  },
+  {
+    "sig": {
+      "image": "e38d8232b54e1bcb22e924cfc4bb5c020d0de80e2409c5b5951f25314f5e55f8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6686-400",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      36,
+      64,
+      42,
+      700,
+      10
+    ],
+    "patches": "13e450269782d4660d490fd216ba6a3db85adc28f6c182afb2d0c10c8588e56e"
+  },
+  {
+    "sig": {
+      "image": "498c6240da423e0685cd04f03baa20fa9bd1b95802259db753fbd12b7e431064",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3397-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      8,
+      34,
+      0,
+      700,
+      10
+    ],
+    "patches": "0744952fb8a53ec86e474a5b78ed31e7522c0e808045ca8052aa2b0f48f6838d"
+  },
+  {
+    "sig": {
+      "image": "851a93eb546eaa063181ea390bec0d4b0b60f85187c7d8fce0a3574c785c17d8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5672-300",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "83c03d08f4512a604bbcf88081872086cf233d0686bfe0f457e0af287455d80d"
+  },
+  {
+    "sig": {
+      "image": "e084114380dbb31b64fe729fd8bceb13b1486d21ec4eb73ae458734c1d33511a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5434-300",
+    "pools": [
+      0,
+      18,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      3,
+      4,
+      700,
+      10
+    ],
+    "patches": "1371dd71b743f825744328d36caa7442008ce53200278903044fb1053a67b132"
+  },
+  {
+    "sig": {
+      "image": "fb8510ba02e25f466fab34f34e26d019ee46eb0cba958754ce265225c676a4b2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3854-200",
+    "pools": [
+      0,
+      12,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      0,
+      700,
+      10
+    ],
+    "patches": "75974e718a15fd3ee563b302112ce0185f6a00d9db2caaf1978028292ce81e67"
+  },
+  {
+    "sig": {
+      "image": "101bb7af7185b34c578da2a1290e290f3761da9aa2eeede878ea5e06bd458ce2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2391-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "7b8ab86e72e54d22c109f180742876efedd5d19ff9eb90f5d3973d3fce7b86f6"
+  },
+  {
+    "sig": {
+      "image": "237ef70475fda8116869556a5269ecae9dd0c10d9dfe2b871005b785a59ad682",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1894-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "48c1c1ad77fbaf2ad266fc9816ace3a9c6e2ed53fdd2bd3f5d16f15db45c1342"
+  },
+  {
+    "sig": {
+      "image": "3deba2dff6d0ec9e6c27e38c3bb9e295fe75cda30dd421dc2c08be5a24ed39e9",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4841-300",
+    "pools": [
+      40,
+      36,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      14,
+      42,
+      3,
+      700,
+      10
+    ],
+    "patches": "feb271512499b3765970ab6d6882f5819728d11a9acffc909dadeb45547ac0bc"
+  },
+  {
+    "sig": {
+      "image": "2df9816f5f40a2f4b774621a141d50d14f5957b90855f1611bd44bf380dda53c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6520-400",
+    "pools": [
+      18,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      6,
+      6,
+      700,
+      10
+    ],
+    "patches": "ba9bec69da390f4da68f5902a8b8d42139dffc0c29b3f78234c57adf9e4e6168"
+  },
+  {
+    "sig": {
+      "image": "53b3963f4112b0078a08e54baff2fdf0e7ce5ee6026aa3621168723d0766bb8b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3444-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      57,
+      81,
+      0,
+      700,
+      10
+    ],
+    "patches": "aacf90c4f2cd83f2b543d862df2be4037d466f715be3e1e445ef328746038aa5"
+  },
+  {
+    "sig": {
+      "image": "a692d812dd505dc0e2677e5c688629c8f4665f40457fe97e387f7e846c69fed3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3413-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      17,
+      24,
+      0,
+      700,
+      10
+    ],
+    "patches": "025f60a784f5ceb147dcb1fb341c3761178b0d210c848f38510f66a98cb72d1d"
+  },
+  {
+    "sig": {
+      "image": "cbe70a03bbb4f481f9bd43b736e077945e7a0443fe9850ea7dbb91090189b190",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2397-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "c08cf7df4505ca09dcd79b6dd272fdb221f4e29d65fbe17a68be147199de0797"
+  },
+  {
+    "sig": {
+      "image": "c98f12f947dbf0007c9e71594b29e38420e3ad549491ff101f4ffecf27704743",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2763-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "a537369b785718c00c7830b8816aa06f1f086a7f6eec16309334953a392a9c91"
+  },
+  {
+    "sig": {
+      "image": "b415f49c557e292273accb666c8a9a485c6c9440749e53b090e1ae49ac272c04",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2600-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "222b77dad9b3c73e0976cea5d5b295f49dfeb7aa4f442db942149c1d0a0e1ced"
+  },
+  {
+    "sig": {
+      "image": "9b1440bcaae80d5e243abe692b94bd283ecd59640dc3192bf79e4b5da870ae46",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3559-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      43,
+      0,
+      700,
+      10
+    ],
+    "patches": "e06ad30a236773d55db181ae83054b7a6ebf1ad5d5af80fe3adc5e61881c5f15"
+  },
+  {
+    "sig": {
+      "image": "84a21e652318b34c7ee9e7c4b9b178422bed8c7050deafb1a8adbaa9b9d30b15",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2160-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "b27c2930fe05b5e472ae93fe792383440f47fbf9b4aa3deccf9ef776f35a35f9"
+  },
+  {
+    "sig": {
+      "image": "884e2fc789be0465311d9f26bc826341544855686ee1e9d0d695a4514b544bdd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4961-300",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "e5782bd282be64ae6ef2fbbdaea986acab94b8720a095b722e5422ac2781eabb"
+  },
+  {
+    "sig": {
+      "image": "3ae486f536f6e7d7c5b130c35161c1f28d7654b3929784bafb511304fcee27c4",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5518-300",
+    "pools": [
+      0,
+      24,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      4,
+      3,
+      700,
+      10
+    ],
+    "patches": "e3bf89764d0270b40be5b4334cf6d42df0dea9b9fbb3e876a7ee41fa552f0d55"
+  },
+  {
+    "sig": {
+      "image": "79116fc18ae6b513b40330493a400db2f4dc5e2d9274e99675f2dcf4edb8e7f6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4691-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      6,
+      0,
+      700,
+      10
+    ],
+    "patches": "2dd41f05e71b23f1a7cee0da3e93c34fa563bb672735a8a5de79e1a19d81a291"
+  },
+  {
+    "sig": {
+      "image": "9a9c9af618be8c0c0bb46e4ef6d30dc160b39fe4499ee9503a9bcd81e57b7146",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1900-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "7ab1905ba4f7cfb8aebfc18dab51e518f467886b926e1b4844b8582669df5bdc"
+  },
+  {
+    "sig": {
+      "image": "15d252c30f68f3f231452dd65640055fa260274cec855c217c35f3f1106b5e7e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1782-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "d3eae216a0de0cd0f54bf4c76d8639f2277bd8899377b5b9c8f94386eb7c1eb4"
+  },
+  {
+    "sig": {
+      "image": "6e8f003f22230f5dbd61a5d5de8b92721858abce4a862f1577cec747022fbd38",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3485-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      10,
+      0,
+      700,
+      10
+    ],
+    "patches": "5ca303b84c9816f713723b856032aa6224aad3f0fa2009f5550029a3bbcc3a02"
+  },
+  {
+    "sig": {
+      "image": "c43cfa02219de6802ce65a14a99dc5dd1acf60ba7718b7eb51a2673ad58607f0",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2401-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "fc7e442ea02cc4102a6475880cb0dbe2cbe68d122b83aa72a9d5000abbf53c56"
+  },
+  {
+    "sig": {
+      "image": "f57c94cce99f88e994800b179d4d273e57d299e90384f86f7f6907415904879b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4066-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      45,
+      41,
+      0,
+      700,
+      10
+    ],
+    "patches": "cfef36e2cafbf0210dee9a2879b7de23870388d86646e0b6b0c51529b3de2466"
+  },
+  {
+    "sig": {
+      "image": "ac1171b872c40cff31b0fd0c74b88902da62353a5a5f748698ba1948bee038e0",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2280-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "0ce54e7c7f53efe851521acf1ebb399b3f9006fee49d427ed131fbe6b38b5227"
+  },
+  {
+    "sig": {
+      "image": "a10faaa26139bd829ee55f9086658c35a9a84b408faef7cc0e30e1e0975057f1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4277-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      7,
+      9,
+      0,
+      700,
+      10
+    ],
+    "patches": "9b3952aa18fcee9763a62264781140083c99be1a6e4cd078b5157c28e5dfc3fb"
+  },
+  {
+    "sig": {
+      "image": "426f95df1e8f47e2ecc4f1acc8ca15b5245d1e0f982d6c289ee6516b50d5c39a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4667-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      13,
+      21,
+      0,
+      700,
+      10
+    ],
+    "patches": "404d6efc1e5423ac1ebccaa8e22218a5548de92b4c50ace82cc8615d39cd3629"
+  },
+  {
+    "sig": {
+      "image": "1dddf46fb8134d0e1ce45bba68ae743d678e7fad638f1769eb5d59724b2b009f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3424-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      6,
+      0,
+      700,
+      10
+    ],
+    "patches": "a7680da9b0697ed0d0098f411e84932bde95bdaa729c5676cfe643e15e433a29"
+  },
+  {
+    "sig": {
+      "image": "f93c8a1d260b9c3073cffe2f8ff26fbe3510caac2cd4a396d9f450b73b3bfa25",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2181-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "8964c4855b00f50bbb880caa56255f955c0b65b76c0896c876a0bffcb6db4ef5"
+  },
+  {
+    "sig": {
+      "image": "e53253d690d0467e31e129ff0b87e1fca2ed7587fcf2b064d7f268e6ba72bd4f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2127-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "380de1ca7f03103e9e2300c18ccf6518d5f743925ba835b6b3ef412f899b4adc"
+  },
+  {
+    "sig": {
+      "image": "d98fe0db0573e8fbca2a29896e727027bf6f6b764923198f73469e7ec869ffd6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2768-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "21b008649d076976cb319d678516d6d3dc59b4a064c290192d13cae3e7d11059"
+  },
+  {
+    "sig": {
+      "image": "97f58a82cf8dd3fde8425674433c142fc96c9d1ff05c576a407e5eb17a5658b6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2395-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "32d80b9fe6e958f9dc4570c8d8d85303d3ea27a3f416a696026cc8cb21fb2487"
+  },
+  {
+    "sig": {
+      "image": "bbfce50439f49e922f36696fad66eca29fac5363a89ad2b03eaca2e0abc80eb6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2330-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "3ffb4716939c8607ee57f1fc2b199c8df43d0e7f16c7deb540d76ab2c81691fe"
+  },
+  {
+    "sig": {
+      "image": "8102fafdf743ccb5d9c218c47ab6a2129bed53399a87c445d95fef6edaf665d2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2335-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "944a47b9652c161c442ef427cdc4a183c76d65acfa744c6393442f1f86966b5f"
+  },
+  {
+    "sig": {
+      "image": "aab72ea31e7ebb4cc0bdeffb1c13014da82286193ebfba55b3927568a53dbbde",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2836-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "696ea9950076d5655f0bb4a6488a0416e6c8cb69da6477763fed4030590a6df5"
+  },
+  {
+    "sig": {
+      "image": "42c665fe2f3d54a2312fcaf81ed0572ab843dbe5364edee1cf6f72a2f3df0da8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5169-300",
+    "pools": [
+      36,
+      30,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      6,
+      5,
+      60,
+      700,
+      10
+    ],
+    "patches": "17f02fdd5c589204505564551634311afeb66d776cc1dae354567d0b8a0f0c00"
+  },
+  {
+    "sig": {
+      "image": "3ae6de6dc1225da3e64eec43127192bf023f1a70861c5609932b5ddd88b47be4",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2756-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "4c14b03bfad361b5c097f8d3386afe452714ad3d43f740697ca79124d30bd521"
+  },
+  {
+    "sig": {
+      "image": "b833e4328bca525cfc7c6e6c45e338e693f2e05e4c16c2119ce617b58be1dcdd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4465-200",
+    "pools": [
+      6,
+      24,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      4,
+      0,
+      700,
+      10
+    ],
+    "patches": "73e4573155da5b1f638179211f20f6789de0acba656240dcc2671fb6611c50f0"
+  },
+  {
+    "sig": {
+      "image": "6ef96737c0278e666c7a91e509474409dcead54b8f300f453f46ab77567a54b5",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6383-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      82,
+      99,
+      0,
+      700,
+      10
+    ],
+    "patches": "a730239827ae024b7a4f7c11cc02e7c16a02e93a88b41fc54c9f78fc66f21de8"
+  },
+  {
+    "sig": {
+      "image": "9b84905a5520b284548acebf840f68c15dac498082cb267b735f96e8dd28cd69",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4899-300",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "1f434b42eed7fce7898a6849ac9b1e49cc8e3c68356809826a95f6c6a0ca504a"
+  },
+  {
+    "sig": {
+      "image": "84cad4cbd3f73b26f1d9d4e581ca3c2a4156c5a955fe94cd19c63ae3b1d01968",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2689-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "9f21a4871edc0eb466ca1b011a2bb52ef203510937a68d4e9c31110084f9405b"
+  },
+  {
+    "sig": {
+      "image": "29c746ab0ff21eab74e4d70fee3bd4cbf1d574a4330c112d521cd3700fd80d03",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5320-300",
+    "pools": [
+      40,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      20,
+      11,
+      25,
+      700,
+      10
+    ],
+    "patches": "a984f4c523867874c88cbd869982efd6e54dbcf08f7654845217657438e2075b"
+  },
+  {
+    "sig": {
+      "image": "6a72c0507dd4e3b0e8c49396aea0417b6b9feb104c6c6ef19df54050e79aa6fd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4347-200",
+    "pools": [
+      18,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      8,
+      0,
+      700,
+      10
+    ],
+    "patches": "029d7e94ba489b7f6ee92def612f8031825cd554178462281a2f5d0748780d91"
+  },
+  {
+    "sig": {
+      "image": "4ef18376eda3e130b6973387ed7a12736b277107fc71f7dc81e20bd3979f40ce",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5454-300",
+    "pools": [
+      40,
+      36,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      10,
+      8,
+      4,
+      700,
+      10
+    ],
+    "patches": "9a99456cb468f3491978859c89292058e4baa138df07d429b05f0d122765d590"
+  },
+  {
+    "sig": {
+      "image": "a856742415afb93292664d628bbc62c53468f1ca94836e8a75a62bf2a4ceed66",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5286-300",
+    "pools": [
+      0,
+      18,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      3,
+      0,
+      700,
+      10
+    ],
+    "patches": "86a3929b442ae2a8f62b5054fc3b0bdfce97d42a95b85209fb6f2668bd954996"
+  },
+  {
+    "sig": {
+      "image": "afff3ac24ef6f36c9bc604e1aad7142e9608de2c7e1dfd8116250a5decb6b4cd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5443-300",
+    "pools": [
+      40,
+      36,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      61,
+      27,
+      4,
+      700,
+      10
+    ],
+    "patches": "fc1e643b958a7929cf6baefcb2bfe067a7949e837be12b4dd990d53c4ea29b7a"
+  },
+  {
+    "sig": {
+      "image": "cf7f2b4afc80133399bf24f8ea82d3e2c17ffcf8014474527de705062eded4ac",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2228-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "d97fbee2c3334f88db11aa6e5ace0921aa905bf3b1a0fc6abe2fca6faf94b3ae"
+  },
+  {
+    "sig": {
+      "image": "8e6ca058b9d48a2136c8fb8773e4b67647dc7928ba4dbe55a1026ac6978613b7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5267-300",
+    "pools": [
+      0,
+      0,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      2,
+      700,
+      10
+    ],
+    "patches": "96a53c9beb9d310152af67d50810e0219e736859301155c92d436cce043dd5f6"
+  },
+  {
+    "sig": {
+      "image": "e476d0f4cb3486fc528f27727275bc25021758de6e1046adc016e6d645daf5be",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4680-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      14,
+      25,
+      0,
+      700,
+      10
+    ],
+    "patches": "fe8207ee96e443fab6110ee60aea95419fe0ed630dedbea21ae9c1dbc67c731c"
+  },
+  {
+    "sig": {
+      "image": "4e3a93b067ae9b7cb29bd9643636555965f467b39159562d5dde9eb900586a0e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5701-300",
+    "pools": [
+      12,
+      12,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      2,
+      1,
+      700,
+      10
+    ],
+    "patches": "95b196ef86243505bb0659ca833a8758286ac364eaaef46a72246ee68446ca83"
+  },
+  {
+    "sig": {
+      "image": "4f7f63d566dfecb1b1f757460bf1bd4f28ca595a78057dbbb65ded3d822651a7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4319-200",
+    "pools": [
+      0,
+      12,
+      30,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      5,
+      700,
+      10
+    ],
+    "patches": "2fdf9719f9df70af32061539b3facc6a0885d5f976f1199647815d068dd5ed53"
+  },
+  {
+    "sig": {
+      "image": "4f4b96399cb1829820220595e3a2689b54b6f293e733e9533284687474719b7f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1921-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "9dc1c3ac27b010b72d4e3ad7ce814132edc3c0781ab58e9c218b44860e7dc01a"
+  },
+  {
+    "sig": {
+      "image": "af948f18e0ff81f98f2058f5ec3f70d263c0a4419618ea15fc38e2ff56b7bb7c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2402-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "43a6fa2b4ac7c049638dec837a960db725b4cc54a76bd1c3462c490138aaa964"
+  },
+  {
+    "sig": {
+      "image": "1a4ef795f34933b0ed6243c432c34cfc5b25456ab83e665ee54892faeaeea357",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4951-300",
+    "pools": [
+      6,
+      24,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      4,
+      4,
+      700,
+      10
+    ],
+    "patches": "b1b18374de30618bff273fbcc0d8ff97b03af9a53c69b04a99ad35097e8e63d5"
+  },
+  {
+    "sig": {
+      "image": "9f62c1dab42e8f394c146d1bac718b1449af567d5c4eb8bfe24247973c7a14e1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6562-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      29,
+      30,
+      0,
+      700,
+      10
+    ],
+    "patches": "987a9faf5532272641264881fd003599db6f7132d24cc0cc1e1fbb208e6649a9"
+  },
+  {
+    "sig": {
+      "image": "92faf3c50cc7e707057aa60b7db25e4566e4c5f2aaf074dbcef97d5f88ca33a8",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3336-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      31,
+      57,
+      0,
+      700,
+      10
+    ],
+    "patches": "9a1fae2457f838b5f3502422165a10a5055e3e81ba807f815cf582ed22dac72e"
+  },
+  {
+    "sig": {
+      "image": "20217220778daf030cd42727e4593dbb00b8dcd289b62b42052b9b42055e94e2",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5506-300",
+    "pools": [
+      18,
+      18,
+      30,
+      27,
+      8
+    ],
+    "candidates": [
+      3,
+      3,
+      5,
+      700,
+      10
+    ],
+    "patches": "42104b8fd0fe7719cb361c99fb408aa7440c98c9a43bbd2084afada3f70f54a5"
+  },
+  {
+    "sig": {
+      "image": "90e15bdd818e5063946cc78be7e8bb90509778a0214e5c0fb536cf2940bf8a1d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3628-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      19,
+      12,
+      0,
+      700,
+      10
+    ],
+    "patches": "f801c9bae318065224ce437ab2a55e24d305e42a7122c7f724a73d77d02fe6ea"
+  },
+  {
+    "sig": {
+      "image": "dc9c4792c5af66f7957257a0b1fc05c999d5f9cf2f8d55243373959d699fc396",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5079-300",
+    "pools": [
+      36,
+      24,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      6,
+      4,
+      4,
+      700,
+      10
+    ],
+    "patches": "643391134d105ea04901bfee1c775bd4c69e00303ce6c5cb57a959f38f447e29"
+  },
+  {
+    "sig": {
+      "image": "572ffb246c7c073d5a6d7d20cc57ea20e61fd6a597b40435db5c9d5193e7728f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2375-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "38529c4f6b2c15da94954ba0dde5ce7521c3badeebfb2219647e2c8b1baf8d14"
+  },
+  {
+    "sig": {
+      "image": "3c18dc96f856e30c3a1c8e949503973aad695930fb6885577c1cea75d6a78013",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4920-300",
+    "pools": [
+      0,
+      12,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      3,
+      700,
+      10
+    ],
+    "patches": "27499884c09e045e04d91f317d15dec35250770c47ea837883c5f414c207b7d5"
+  },
+  {
+    "sig": {
+      "image": "97b218d3698ad171f93693e251727f0cc7ff6cf57fc153c140275d310a438258",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4613-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      10,
+      44,
+      0,
+      700,
+      10
+    ],
+    "patches": "83025bc11d8c2270094a8ff4a7144151fcaaa66aaf4ba951ebec721c0029f6c9"
+  },
+  {
+    "sig": {
+      "image": "4bd659d3267c02e5a03424337f7108b10affa6971c32146409acdc94e74331bd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2110-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "de6b073c5435c040779d5d97d203292f7f6aa03a28962730bea225c704ea9c87"
+  },
+  {
+    "sig": {
+      "image": "1e0df6f99fd8655f01cfb5f8427103227d63ad90e4aa444fe77c483706ba2a94",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2394-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "ddb978c3737174dcb258a3f4f94edaabfa59bb0701f45825cc621c443d113ae4"
+  },
+  {
+    "sig": {
+      "image": "44d84cdb206f2a65250ad30af47435d442932660abfc6a1d4bffea90e0106be7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3929-200",
+    "pools": [
+      6,
+      24,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      4,
+      0,
+      700,
+      10
+    ],
+    "patches": "83a74e026c8081b4f0bc8a44240f2a1f5a54b00d58c2397e803cb4fe4b0a4535"
+  },
+  {
+    "sig": {
+      "image": "b920cdee0c03e6a7e61bf6b201543a14beb2d2814d324dda28a6822fa4d1c18b",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6320-400",
+    "pools": [
+      6,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      8,
+      0,
+      700,
+      10
+    ],
+    "patches": "4fe3914d0003e1d4f6ed20a352a341b823d177e35651732723a9b478d1b773ae"
+  },
+  {
+    "sig": {
+      "image": "c69e43f1eba68789f81f0cb448451fe9dd6aff09a7143e7403c9817028d423e3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3597-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      47,
+      71,
+      0,
+      700,
+      10
+    ],
+    "patches": "43b740664a615b97622fc2af8de65ced9b0886f69eea0326eb5d3f8b48a53a44"
+  },
+  {
+    "sig": {
+      "image": "084c6312f5eb32de66c786e9a847bb1dbb51d28485dbe14064142aff7fca761c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4518-200",
+    "pools": [
+      6,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      1,
+      6,
+      0,
+      700,
+      10
+    ],
+    "patches": "1cd2a1dee152caa535e9172b693f305274416141f16eee8e555795a3363bf1d4"
+  },
+  {
+    "sig": {
+      "image": "dbcb6c86e71666262bc2ee947f3a574978f2c5abfd278f347503763a6765112a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2704-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "888c0bba8eca6de308e01dc653ebea3e7de1e44bcd46b0f7d310a6a2f066413b"
+  },
+  {
+    "sig": {
+      "image": "d659def586374db4a59e03c71d11bee11ba4ffde7bf1694916528676e5e59eb6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4145-200",
+    "pools": [
+      12,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "aacec8796ecbcfeb0b562d965ce34b36c8a760e62009a01566352f520b7e9bf5"
+  },
+  {
+    "sig": {
+      "image": "4d63b86078ed466241337dc4bcf0963f49cb0c7cfdcdc65daec139c24379393f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4171-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      54,
+      62,
+      0,
+      700,
+      10
+    ],
+    "patches": "380b1a45dffcb12e04fd13dd0cc55a07f4743cc0377df8a3e34e3d75af10fbfb"
+  },
+  {
+    "sig": {
+      "image": "109cb8ce78086db3f7b4400ada02c84c3a6779c8df4a130e34d95609298f00ba",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4224-200",
+    "pools": [
+      40,
+      24,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      8,
+      4,
+      0,
+      700,
+      10
+    ],
+    "patches": "f1751372b4272c750e50d2ccf4b4a8e987c65cc4d7c1e3362e5be309ae87951e"
+  },
+  {
+    "sig": {
+      "image": "b222128a16dad5ff0e42eeada64ed1927ebab8c5e70191c4f9fe161c81c7e207",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5623-300",
+    "pools": [
+      0,
+      0,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      4,
+      700,
+      10
+    ],
+    "patches": "f7043f6715dd81f9f3275dd87216fb5841bbe9395e8b96d40c3866ca1b654a59"
+  },
+  {
+    "sig": {
+      "image": "56d3e94f75ee485d7da6730cc5115be3ca533b4b3ba98925dbf0c72d557974f6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3398-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      40,
+      106,
+      0,
+      700,
+      10
+    ],
+    "patches": "c085870f5035c545d1eb29d8cb0a90ac4a1982a0c11ea516453bbf4b0a82f955"
+  },
+  {
+    "sig": {
+      "image": "ad4aecfab90007cedbe7fd5313e122084d0bc3e77edded6377e6381b9b56abd4",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5514-300",
+    "pools": [
+      40,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      9,
+      6,
+      2,
+      700,
+      10
+    ],
+    "patches": "690dd27c7a2ba5ffa82dcc0af78ce2bb58a59301396cc254b396937342a32c2b"
+  },
+  {
+    "sig": {
+      "image": "e4633606992a6f2d30fe8794da435f0db3a26f2f6fd9765ad12cee67239a45b7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3729-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "9829efb645f304ac0e18ff71f0b284e142ce29eed0255110c57bceaf4b7b0c97"
+  },
+  {
+    "sig": {
+      "image": "431aefa572db7a2fbdd8d4a6f8fa03dc7f3184474197696aa9bce3e37064d3f3",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3375-200",
+    "pools": [
+      0,
+      0,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      4,
+      700,
+      10
+    ],
+    "patches": "2d74b6410e683c86dd6795e51cabf04e6208110fee3466120e5d375692e99b2b"
+  },
+  {
+    "sig": {
+      "image": "8ae41a21dc9f358ceb45e16fec4d0223c4fa7f26da9971be84909d3b67522701",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5064-300",
+    "pools": [
+      40,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      8,
+      10,
+      2,
+      700,
+      10
+    ],
+    "patches": "16708049221fd569a0252c183dad0172d16fa1a33c1e685b1c62ccebd620a9d6"
+  },
+  {
+    "sig": {
+      "image": "86f115bd4f5ce56baab180df8a08d9b8b0038cbed42ccef01bf452d124a4cb25",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6573-400",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "dffb0c420cfba26bc66a5c7a076774621ae82d15d6834995af8a4a672a81120c"
+  },
+  {
+    "sig": {
+      "image": "47c2b0204af22c252da6560af2e22f5514a61342249a781ffec9ffec832c9771",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3415-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      21,
+      0,
+      700,
+      10
+    ],
+    "patches": "ef3c84b435d3724c3f59f36bfda746c3a1f60caeba16723e0e93aa2c2b910610"
+  },
+  {
+    "sig": {
+      "image": "c96451e7bdeeb00dfcc19ef59e5ca914deb828bcfcd8420e5658d69b57c4b7e6",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4263-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "2076bdd9dba74f968e644ae90ee853bb72800957a540ea2c16391ca884c9dc18"
+  },
+  {
+    "sig": {
+      "image": "a78bfd8a1ba6854641fcbf8f52c6e6818eb1fcf4a217c10f5f0f49aa0fc2c7da",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5639-300",
+    "pools": [
+      0,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      8,
+      7,
+      700,
+      10
+    ],
+    "patches": "f88515657964cdc8112789996a49152e9b9aa676fa1285334682dabeb3105b31"
+  },
+  {
+    "sig": {
+      "image": "d3b25d295f8cff244496412c096b418bcef1d37aca74f396385b0c9d5fd3e004",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5457-300",
+    "pools": [
+      30,
+      36,
+      32,
+      27,
+      8
+    ],
+    "candidates": [
+      5,
+      9,
+      7,
+      700,
+      10
+    ],
+    "patches": "82701ee46c4d3f9c7505512d12918827f51b480e7a71b474857267964fdb4797"
+  },
+  {
+    "sig": {
+      "image": "f1ef821eba1f64e628b5c8b68bbbd4bea43531a05e6b3fac230626d68b4a1b7a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3462-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      26,
+      72,
+      0,
+      700,
+      10
+    ],
+    "patches": "4851a25445649963c8526d24fdbd2613d40673170d43484f6f466bddad4f2653"
+  },
+  {
+    "sig": {
+      "image": "bb946a808e5c5d18cdae3c80eff407105a825fc6d7e224a1f3b931a41f8553df",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2339-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "26dda24d25306caa310f854c25f43be7a79689005a844faebcf57be3e94ff522"
+  },
+  {
+    "sig": {
+      "image": "f089dd7d9ca5ba916cc24190823799a2a90e1e657f3af04173d66c17b6d5b16e",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2079-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "bfe3c0c61ca877ac22c796dcd6214c28388e9e40f16db71ff84994d19a34cd18"
+  },
+  {
+    "sig": {
+      "image": "6f6520ba24bf9ab51add72c525f999866635b7a69782fdfacfb91edae025a6fe",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2594-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "9dab4243db3663c2469f47c98ddbcceb3f337266272b38ca6da2712b34c9e4bc"
+  },
+  {
+    "sig": {
+      "image": "1b336e4a61d9fa05adbbd3b07f7c775f7cb1b1ea0da807257d530206d1fa2792",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2067-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "59c4eec60c7b661ff4d44ddd5c1f1e9348b1545b169998f59425f0df4685375c"
+  },
+  {
+    "sig": {
+      "image": "5971a9aff5f45a081bd219b0c6325eef8c87501106cc9450c1026e73e85b7a48",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4996-300",
+    "pools": [
+      30,
+      36,
+      24,
+      27,
+      8
+    ],
+    "candidates": [
+      5,
+      11,
+      4,
+      700,
+      10
+    ],
+    "patches": "7e0cce679e733a00298e2dbf104f145b0733efced7ff030d67935b0730372b85"
+  },
+  {
+    "sig": {
+      "image": "08944145319cc1cf5bf5c94c0a5f0673b14d835256e647c169f5ad739f66dfa1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5470-300",
+    "pools": [
+      40,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      23,
+      41,
+      2,
+      700,
+      10
+    ],
+    "patches": "bc0524b12679ca6fd7d6252c7a39f04bd660fc520310ee2e6af0b79daa4e4743"
+  },
+  {
+    "sig": {
+      "image": "0b5764decb3eae6772ba22fc8de47c27f2a9e8f5e669ff06ad4b801f95642b2a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5344-300",
+    "pools": [
+      40,
+      36,
+      12,
+      27,
+      8
+    ],
+    "candidates": [
+      20,
+      12,
+      2,
+      700,
+      10
+    ],
+    "patches": "1fe42b4b2086992825b80d538716353f15c62bc5e830f7100654b2cc82009b9e"
+  },
+  {
+    "sig": {
+      "image": "5644480fe4855ea04eb3d93c26358c83b31f60c61ac0ab65bdadb188340a699a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6505-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      126,
+      113,
+      0,
+      700,
+      10
+    ],
+    "patches": "3f0505e74a64d1fbe53f44a32a504748058d2a280e803c69d0240e25c5ebac9d"
+  },
+  {
+    "sig": {
+      "image": "4250a1bf433243a789710fbca40a2ca21b0c2c6473396fa0f2e24dd60cee8cdc",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1909-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "e2c1323a7c637f24af2bb24f4c66f37248d5fda8502154bdcab711f635a40418"
+  },
+  {
+    "sig": {
+      "image": "8b441cd08638b6af93b20e2e386fb8a5445fdacb0aeb2c323ea5e67a526a2e0a",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2057-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "255ecdd1d5fd0ec20db21a8521729ac9117242f15e7a43aaccb4bd78ca5e6745"
+  },
+  {
+    "sig": {
+      "image": "51d377cd17e844a2fdfbe7bfb25d7d036fd8430a12f1125697dddd966137bef9",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5501-300",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      71,
+      78,
+      0,
+      700,
+      10
+    ],
+    "patches": "a4af808cefaa548d2c3b13acd9b73ba79df42b2d7385b9c746547dea0d76763a"
+  },
+  {
+    "sig": {
+      "image": "2a6bb43a179b22619a27e0547374733a58236039226022c9aee629e00d09bc81",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6815-400",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      21,
+      52,
+      0,
+      700,
+      10
+    ],
+    "patches": "704a3313d24296d2efe94e536f531b3347d7b59a1c4019e06bf62ea12a0b9d6c"
+  },
+  {
+    "sig": {
+      "image": "d93a3aa5c4fa660b7843d631d9fd5fdfa30723beac66c8d67cd96c429c2cd0ea",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5688-300",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "edc9dba333f6b1670baf8093b3ff4e939ac5a34925c6da3bb072e6e4e7d3b8ea"
+  },
+  {
+    "sig": {
+      "image": "eca0314c8ce1927c85c5d1b8d762299fa582d09d2bd2ece19bb83a73b83afe67",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3527-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      25,
+      46,
+      0,
+      700,
+      10
+    ],
+    "patches": "803e74642c68fe9e2069d99990eebd3db24406cc0a1171fce0a34d3426bed565"
+  },
+  {
+    "sig": {
+      "image": "e0cb42e736c2ca59c05d338eb831de9475bce0db50f438900025458d275a4146",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4769-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      9,
+      0,
+      700,
+      10
+    ],
+    "patches": "b80f14bc8ce807ff16ac9f2457ee5b292efe86bf6d14b94ea06e5f4011368f73"
+  },
+  {
+    "sig": {
+      "image": "0ec74a91895e0d12d870e761a36a50559c1e9e283d009bc92bf917fbc307edcd",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4258-200",
+    "pools": [
+      24,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      4,
+      9,
+      0,
+      700,
+      10
+    ],
+    "patches": "e1c15973d9e0b118cf723f0ce716a8f8e5715e9dfe83f9d352637717e172a66e"
+  },
+  {
+    "sig": {
+      "image": "c12a419fb6ca3340627083968098e909ae2aec12219581d870b1dc65556d73e1",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3425-200",
+    "pools": [
+      12,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      2,
+      7,
+      0,
+      700,
+      10
+    ],
+    "patches": "6f4ee48aa1f8b4d4876ef9e71ed148b78cafd536fbbd2bb891dbf0696e5a9039"
+  },
+  {
+    "sig": {
+      "image": "96f71d9fa527738919d14c5ce5fdfb522c9deba00963946e327a3ba54c15b4ce",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1975-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "c728304d17f05f87ff1319c612f211bd61dfc79d0d3e8b8ca4ea5df5062f9f83"
+  },
+  {
+    "sig": {
+      "image": "6ee9f125a3928706f3ed12bd83da74e8ce0c9d29ef4d45aff23bbc256628ae22",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4843-300",
+    "pools": [
+      0,
+      0,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      1,
+      700,
+      10
+    ],
+    "patches": "0c8a1b631dc010049929748683ef0d0159372fa2ab47014250c130c189f1dd8a"
+  },
+  {
+    "sig": {
+      "image": "9a01985ac2c81d14356ec0a22099de467832c4a379c5c88a2d4eb5bb822a8e3c",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2677-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "341f625a89f60d81bb197cd4c10165ac8dc76666bafa7919fd60fcf947536c89"
+  },
+  {
+    "sig": {
+      "image": "3a7d5f83b07b05a78a8addd153975935373073db7ca85038c4f88ed29269fe05",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-6721-400",
+    "pools": [
+      0,
+      18,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      3,
+      0,
+      700,
+      10
+    ],
+    "patches": "b1e0fc66e3bc1844a562262d662b8365ba4678e12178e245dfdfc4624d3e3ad8"
+  },
+  {
+    "sig": {
+      "image": "00fb7866aa3a3d68df198f2139ae140936f9281032071cbb418a43567c5e5da7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-4271-200",
+    "pools": [
+      0,
+      12,
+      18,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      2,
+      3,
+      700,
+      10
+    ],
+    "patches": "41820543d3001c77cdfa90a97b0678a22ac33568ab4192310ceb81421d4bf339"
+  },
+  {
+    "sig": {
+      "image": "92eceaef1760fba4c3808882f5cf2763d2010a58e0ac8c7c588a2ca161bfdc7d",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3380-200",
+    "pools": [
+      0,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      15,
+      0,
+      700,
+      10
+    ],
+    "patches": "474a325bc702f2f9e517de935033585fb348877b515d06e3043f41bfd3a48b55"
+  },
+  {
+    "sig": {
+      "image": "a046d04f682a4c34f6e3e38fc18bab11e3a6cf5de2745969a72820fc944ebaca",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-1831-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "4b825249f991fa8f6a8727b326b3b2d3b3af31265f263ddf9f84fcdbc4ec14dd"
+  },
+  {
+    "sig": {
+      "image": "be95981d0e6d124216c1a74da38889a223db9eca054cdad2fe4c3150991a0b34",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3476-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      18,
+      10,
+      0,
+      700,
+      10
+    ],
+    "patches": "40687065d8b13b995d0572145987bf1b30364b0b72fbc2efd47d03934e14edf3"
+  },
+  {
+    "sig": {
+      "image": "e07c30b79517d977e04e1f2e4f95f7b637876f48292369b7e097343641dc4032",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2369-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "2f5235cea3d0c6d4731c84b6dbf1ab9364cb4af3f49a7aff14097b9cac431ea7"
+  },
+  {
+    "sig": {
+      "image": "9c44049db2882f4ce3c7a5ca7a550d5f69f1c1b2efd973223784ef7750288c2f",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5347-300",
+    "pools": [
+      0,
+      24,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      4,
+      0,
+      700,
+      10
+    ],
+    "patches": "aa5bdc75ee006ca24507855f5b685a7d562da5f21be1e045be0a6ec5ed8afc08"
+  },
+  {
+    "sig": {
+      "image": "ea389cd0608079f6311b9e4bebabea07beb55a942b036e55b7b1443c673660cf",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-2252-100",
+    "pools": [
+      0,
+      0,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      0,
+      0,
+      0,
+      700,
+      10
+    ],
+    "patches": "2007d32df99b65b49364e1a72d16e26eb6b3c946969e04c4cc1ccf2dd5b133dc"
+  },
+  {
+    "sig": {
+      "image": "ac3d1f3e1e965a566c949fbef877bf771cb41f199551156bf662231142b4bd71",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-5335-300",
+    "pools": [
+      40,
+      36,
+      6,
+      27,
+      8
+    ],
+    "candidates": [
+      10,
+      18,
+      1,
+      700,
+      10
+    ],
+    "patches": "c84bfbef0cbb61955585b78914439d83754650f3036df37b5bf9b35d04626848"
+  },
+  {
+    "sig": {
+      "image": "4c8e83f88657492debbdb5621c1efb778bc7e49db1a51d7f48dda99a16290f86",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3673-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      35,
+      70,
+      0,
+      700,
+      10
+    ],
+    "patches": "61c4116c43f828223dd94733cff4a55f5826ee2cdb7aae56b0d9d0cff882fde8"
+  },
+  {
+    "sig": {
+      "image": "8250f1550d728e75a2bc3e2ef5fb8327a5ccd0eac941cc709b0de1c0aca282f7",
+      "code": "da1abe6d2191e2d7576af43d51abaeec98cd6f37271d85b250296d4eff26f592",
+      "source": "856577cfed5a6f5756d39c5b8287df72762099d7cc246e56097a859da8c3cfc4"
+    },
+    "id": "DDR_007-3412-200",
+    "pools": [
+      40,
+      36,
+      0,
+      27,
+      8
+    ],
+    "candidates": [
+      32,
+      124,
+      0,
+      700,
+      10
+    ],
+    "patches": "e682306917a72119972f93252608fc387b48dc546c3a0738b7a95bf683a75d21"
+  }
+]

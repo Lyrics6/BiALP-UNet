@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.4 · 候选复核与轮廓优化</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1b25;color:#eaf1f4;font:16px/1.62 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1140px;margin:auto;padding:26px 3% 60px}h1{font-size:clamp(22px,3vw,32px);margin:8px 0}h2{font-size:21px;margin:22px 0 10px}header,nav,footer{display:flex;gap:9px 14px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}small,p{color:#b7ccd7}p{margin:7px 0 12px}a,b,strong{color:#81ebd5}button,select{font:inherit;background:#183544;color:#ecf4fa;border:1px solid #486879;border-radius:6px;cursor:pointer;padding:5px 9px;max-width:100%}button:hover,select:hover{border-color:#80e5cd}label{cursor:pointer}input{accent-color:#76dec7;width:17px;height:17px;vertical-align:middle}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px}th,td{text-align:right;padding:7px 9px;border-bottom:1px solid #2a4655}th{background:#1b3442;color:#c6dae3;font-size:14px;font-weight:500}td:first-child,th:first-child{text-align:left}tr.active{background:#163d41;color:#a6f4dd}tr:hover{background:#204252}.pair{display:grid;gap:16px;grid-template-columns:1fr 1fr}figure{margin:0;min-width:0}figcaption{padding:6px 0}.crop{aspect-ratio:1;position:relative;overflow:hidden;border-radius:8px;background:#050c10}.crop img,.crop canvas{position:absolute;display:block}.crop canvas{width:100%;height:100%;inset:0;cursor:pointer}.tip{background:#152e3a;padding:10px 12px;margin:12px 0;border-left:3px solid #7bdecc}section{border-top:1px solid #35505b;margin:16px 0}footer{margin-top:23px;font-size:14px}summary{cursor:pointer;color:#86ecd6;margin:15px 0}#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}#tiles div{background:#172f3d;border-radius:7px;padding:9px 12px}#tiles b{display:block;font-size:22px}.keys{font-size:14px;margin:7px 0}.keys span{margin-right:13px}@media(max-width:750px){main{padding:14px 10px}#tiles{grid-template-columns:1fr 1fr}nav{gap:6px}button,select{font-size:14px}.pair{gap:6px}figcaption{font-size:13px}}
+</style><main><header><strong>6.4　/　候选复核、类型提示与区域生长</strong><small>TJDR 60 张　·　五折留出预测　·　6.3 限制误报版为基线</small></header>
+<h1>找回了几块病灶，原来的轮廓补全了多少？</h1>
+<nav><select id="arm" aria-label="方案"><option value="balanced_ABC">ABC 折中版</option><option value="balanced_AB">AB 不生长</option><option value="moderate_ABC">ABC 保守生长</option><option value="full_ABC">ABC 充分生长</option></select><small>切换方案可查看同一病灶在不同生长策略下的变化</small></nav>
+<p id="hint"></p><div id="tiles"></div>
+<section><h2>逐块对照</h2>
+<nav><select id="kind" aria-label="筛选"><option value="gain">覆盖提升 ≥25 个百分点</option><option value="weak">低对比度出血</option><option value="miss">原来完全漏检</option><option value="found">本次找回</option><option value="still">仍然漏检</option><option value="all">全部大病灶</option></select><button id="prev">上一个</button><select id="pick" aria-label="病灶"></select><button id="next">下一个</button><label><input type="checkbox" id="fp" checked>附近新增误报</label></nav>
+<div id="detail" class="tip"></div>
+<div class="keys"><span style="color:#55c6ff">■ 原有命中</span><span style="color:#32fcb9">■ 新增命中</span><span style="color:#ffa84b">■ 仍漏检</span><span style="color:#ff67b1">■ 新增标注外预测</span><small>点击任一图片切换原图</small></div>
+<div class="pair"><figure><figcaption id="cap0"></figcaption><div class="crop"><img id="im0" alt="6.2 局部"><canvas id="layer0"></canvas></div></figure><figure><figcaption id="cap1"></figcaption><div class="crop"><img id="im1" alt="6.3 局部"><canvas id="layer1"></canvas></div></figure></div>
+<header><small>仅给选中块及附近新增误报着色。低对比度指病灶和周围环带的绿色通道中位数之差绝对值 ≤6。</small><div id="links"></div></header></section>
+<section><h2>八组对照 · 折中生长策略</h2>
+<p>A 二次分类，B 类型辅助与补检，C 自适应区域生长。A 在原预测范围较大的图片上保留原有候选，主要筛选新增区域。病灶检测按四类标注的并集评分。</p>
+<div id="matrix" class="scroll"></div>
+<p>命中指至少一个像素重合，覆盖 ≥25% 对应标注面积至少四分之一被覆盖。大病灶指长边折算为 960 后等效直径超过 50 像素的出血或软性渗出。召回率、精确率和 Dice 按图平均。</p>
+<div id="folds" class="scroll"></div></section>
+<section><h2>误报与召回 · 历史数据回查</h2><div id="checks" class="scroll"></div><p>正常图误报面积按原有效视野逐图平均。规则比较参考过开发结果，TJDR 样本经过定向选择，外部回查也曾用于选方案。未动用 TJDR 官方测试集。</p></section>
+<section><h2>类型提示的局限</h2><p>只统计已经命中的标注块，以重叠部分占比最高的类型为提示。未确定也计入命中分母。未命中及标注外预测不参与该项，不能当作四类独立检测准确率。</p>
+<div id="types" class="scroll"></div><p>折中版类型图中，红色为出血，浅蓝为软性渗出，黄色为硬性渗出，紫色为微动脉瘤，灰色为不确定。类型校准只改变提示，不改检测掩膜。此处为课程实验，不能用于诊断。</p></section>
+<footer><a href="README.md">实验说明</a><a href="final/summary.csv">所有组合</a><a href="final/blocks.csv">逐块覆盖</a><a href="final/calibrated.csv">类型复核</a><a href="final/folds.csv">分折结果</a><a href="../experiments63/index.html">6.3 对照</a></footer></main>
+<script>
+const {rows,items,folds,types,original}=@@DATA@@;
+const el=id=>document.getElementById(id),arm=()=>el('arm').value,p=(v,n=2)=>v>0&&v<.00005?'&lt;0.01%':(100*v).toFixed(n)+'%',names={base:'6.3 基线',balanced_base:'6.3 基线',balanced_AB:'AB 不生长',balanced_ABC:'ABC 折中版',moderate_ABC:'ABC 保守生长',full_ABC:'ABC 充分生长',HE:'出血',SE:'软性渗出',EX:'硬性渗出',MA:'微动脉瘤'},name=a=>names[a]||a;
+function table(id,cols,data){el(id).innerHTML='<table><thead><tr>'+cols.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+data.map(r=>'<tr class="'+(r[0]===name(arm())?'active':'')+'">'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+
+function update(){
+const a=arm(),r=rows[a],all=['base','A','B','C','AB','AC','BC','ABC'].map(x=>'balanced_'+x);
+el('hint').textContent='全部尺寸命中从 1,808 增至 '+r.touched.toLocaleString()+' / 2,165。原来命中的 '+r.lost+' 块被漏掉，新增命中 '+r.found+' 块。';
+el('tiles').innerHTML=[['大病灶命中',r.large_hits+' / 100'],['覆盖 ≥25%',r.large_25+' / 100'],['像素召回',p(r.TJ_recall)],['像素精确率',p(r.TJ_precision)]].map(([x,y])=>'<div><small>'+x+'</small><b>'+y+'</b></div>').join('');
+table('matrix',['方案','命中块','大病灶命中','覆盖 ≥25%','出血覆盖','软渗覆盖','召回','精确率','Dice'],[...all,'moderate_ABC','full_ABC'].map(k=>{const v=rows[k];return [names[k]||k.slice(9),v.touched,v.large_hits,v.large_25,p(v.HE_cov),p(v.SE_cov),p(v.TJ_recall),p(v.TJ_precision),v.TJ_dice.toFixed(4)]}));
+table('checks',['方案','DDR84 召回','DDR84 精确率','DDR20 召回','DDR20 精确率','正常32 误报面积','正常16 误报面积'],[...all,'moderate_ABC','full_ABC'].map(k=>{const v=rows[k];return [names[k]||k.slice(9),p(v.DDR84_recall),p(v.DDR84_precision),p(v.ddr_recall),p(v.ddr_precision),p(v.normal32_fp_area,4),p(v.normal_fp_area,4)]}));
+table('folds',['折号','6.3 召回','ABC 折中版召回','ABC 折中版精确率','ABC 折中版 Dice'],folds.filter(r=>r.arm==='ABC').map(r=>[r.fold,p(folds.find(x=>x.fold===r.fold&&x.arm==='base').recall),p(r.recall),p(r.precision),(+r.dice).toFixed(4)]));
+table('types',['类别','命中 / 标注','直接判断正确','校准后正确','校准后不确定'],types.map((r,i)=>[(r.group==='large'?'仅大病灶 · ':'全部 · ')+name(r.reference),r.hit+' / '+r.n,original[i].correct+' / '+r.hit,r.correct+' / '+r.hit,r.uncertain]))
+}
+let active=[],i=0;
+function choose(old){
+const k=el('kind').value;
+active=items.filter(b=>({gain:(b.new[arm()].hit-b.old)/b.area>=.25,weak:b.low,all:true,miss:!b.old,found:!b.old&&b.new[arm()].hit,still:!b.new[arm()].hit})[k]);
+i=Math.max(0,active.indexOf(old));el('pick').innerHTML=active.map((b,j)=>'<option value="'+j+'">'+b.id.slice(-3)+' · '+(b.kind==='HE'?'出血':'软性渗出')+' #'+b.index+'　'+(j+1)+'/'+active.length+'</option>').join('');draw()
+}
+function draw(){
+const a=arm(),b=active[i],q=b.new[a],src='../../TJDR/train/image/'+b.id+'.png';el('pick').value=i;
+el('detail').innerHTML=b.id+'　绿色通道差 '+b.contrast+'　覆盖净增 <b>'+(q.hit-b.old).toLocaleString()+' / '+b.area.toLocaleString()+'</b> 像素　'+(q.hit===0?'完全漏检':q.hit*4<b.area?'已命中，覆盖不足 25%':'覆盖达到 25%');
+el('links').innerHTML='<a href="'+src+'">整张原图</a>　<a href="final/cases/'+b.id+'/stage64_'+a+'.png">掩膜</a>　<a href="final/cases/'+b.id+'/types_calibrated.png">折中版类型图</a>';
+for(let j=0;j<=1;j++){
+const im=el('im'+j);im.src=src;im.style.width=b.size/b.side*100+'%';im.style.top=-b.y/b.side*100+'%';im.style.left=-b.x/b.side*100+'%';
+el('cap'+j).innerHTML=(j?name(a):'6.3 限制误报版')+'　'+p((j?q.hit:b.old)/b.area);
+const c=el('layer'+j);c.style.opacity=1;c.width=c.height=b.side;
+const ctx=c.getContext('2d'),d=ctx.createImageData(b.side,b.side),pixels=new Uint32Array(d.data.buffer);
+function paint(v,rgb){let co=new Uint32Array(new Uint8Array(rgb).buffer)[0];for(let k=0;k<v.length;k+=2)pixels.fill(co,v[k],v[k+1])}
+paint(b.mask,[255,168,75,150]);paint(j?q.kept:b.tp,[82,190,249,185]);if(j){paint(q.tp,[32,255,184,170]);if(el('fp').checked)paint(q.fp,[250,87,172,185])}ctx.putImageData(d,0,0)
+}}
+el('arm').onchange=()=>{const old=active[i];update();choose(old)};el('kind').onchange=()=>choose(null);
+el('prev').onclick=()=>{i=(i-1+active.length)%active.length;draw()};el('next').onclick=()=>{i=(i+1)%active.length;draw()};el('pick').onchange=e=>{i=+e.target.value;draw()};el('fp').onchange=draw;
+for(let j=0;j<=1;j++)el('layer'+j).onclick=()=>{const a=el('layer0').style.opacity==='0'?1:0;el('layer0').style.opacity=el('layer1').style.opacity=a};
+update();choose(items.find(b=>b.id.endsWith('072')&&b.kind==='HE'&&b.index==='1'));
+</script></html>
+
+

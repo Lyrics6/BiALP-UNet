@@ -1,0 +1,346 @@
+{
+  "version": "basic_v6_frozen_20261212",
+  "selected_by": "Explicit user instruction on 2026-12-12",
+  "scope": "Tasks 1-5 only; fixed centers, alignment, color, V6 HE-protected vessels and inpainting",
+  "he_mode": "canonical_plus_native1280",
+  "pca_inference_in_basic": false,
+  "he_supervision_disclosure": "The fixed V6 protection model was trained with HE pixel labels; training provenance is retained",
+  "files": [
+    {
+      "path": "centers/retina_centers/arcades.py",
+      "sha256": "7cdfd1cff1a9c7cff8d1f9092c82b95776a77e0dbc8eaa48f6c1cdb1dc02371b",
+      "bytes": 4741,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\arcades.py"
+    },
+    {
+      "path": "centers/retina_centers/detector.py",
+      "sha256": "e1b67ba521519390213aba250c15351e1fbd4d88de60fcdd641b6cf99c0bebb5",
+      "bytes": 10335,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\detector.py"
+    },
+    {
+      "path": "centers/retina_centers/external_centers.py",
+      "sha256": "faf221027bc490e924059d690449e40f300ca1c6d032f7bad8630e2ab6ee12c9",
+      "bytes": 3299,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\external_centers.py"
+    },
+    {
+      "path": "centers/retina_centers/external_training.py",
+      "sha256": "15d945fa9a04ab921307c6986d52d1c0f3a740a4fdfc2f0bf25f3d39d4a20e6f",
+      "bytes": 1369,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\external_training.py"
+    },
+    {
+      "path": "centers/retina_centers/fine_localization.py",
+      "sha256": "984756700ad1dd070d0b9643ea153dd7e9d7a659e064dee8b4a8931a20166c8a",
+      "bytes": 4266,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\fine_localization.py"
+    },
+    {
+      "path": "centers/retina_centers/fovea.py",
+      "sha256": "f7e8130c30d6f9d2e9592163e323e4f46ebda1e5f0c0ae7ad195e83bdb26fead",
+      "bytes": 4582,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\fovea.py"
+    },
+    {
+      "path": "centers/retina_centers/fused_fovea.py",
+      "sha256": "d77dffd263dddced12c4fa144cba4aa054ab409280ff7a743ed611dfafaca9ba",
+      "bytes": 5040,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\fused_fovea.py"
+    },
+    {
+      "path": "centers/retina_centers/heatmap_anatomy.py",
+      "sha256": "3d91f43703e8f1064987639b3f798efa44a1204b9cf01b916ae97170f0bb9c0b",
+      "bytes": 1179,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\heatmap_anatomy.py"
+    },
+    {
+      "path": "centers/retina_centers/heatmap_fusion.py",
+      "sha256": "0fc7c60b9d9dd9bb41a26008e112a21b44e6821e7e0aa28b7287164b7e22caaa",
+      "bytes": 2707,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\heatmap_fusion.py"
+    },
+    {
+      "path": "centers/retina_centers/heatmap_geometry.py",
+      "sha256": "cc53c81b18e8025188b549c232652b2a0f46ec35568d8cd4326fc6f3b134f3b1",
+      "bytes": 1812,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\heatmap_geometry.py"
+    },
+    {
+      "path": "centers/retina_centers/heatmap_model.py",
+      "sha256": "7948ae92a16c949949516c9f3c9ac7fb68d51feb57cf41806966a097a1581dfa",
+      "bytes": 3504,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\heatmap_model.py"
+    },
+    {
+      "path": "centers/retina_centers/learned_fovea.py",
+      "sha256": "fca52d7219816d08ce834d28f457e20efef8b0fb6f138e33a5a628ae3dc42532",
+      "bytes": 5062,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\learned_fovea.py"
+    },
+    {
+      "path": "centers/retina_centers/neural_centers.py",
+      "sha256": "8e8a8f8f51a0f7f43570e6fb1a1ea3b65709f9ab23f1d64524b68339debee30a",
+      "bytes": 6654,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\neural_centers.py"
+    },
+    {
+      "path": "centers/retina_centers/neural_cli.py",
+      "sha256": "4f0b0fa1d1da085b0092645d54c3fbc4c2021eed1a5d331ef44c4232e5a7e449",
+      "bytes": 9192,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\neural_cli.py"
+    },
+    {
+      "path": "centers/retina_centers/position_prior.py",
+      "sha256": "78d3e5ebb268c2d7e00ec5a9c2220dd3dfaa5f7c105b841862bb3a28bffa6cf9",
+      "bytes": 3702,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\position_prior.py"
+    },
+    {
+      "path": "centers/retina_centers/postprocess.py",
+      "sha256": "13ee5bbf7e44dfba088f84b24155e443bb6b60b942a4b6144f4efe312d3a53c3",
+      "bytes": 1933,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\postprocess.py"
+    },
+    {
+      "path": "centers/retina_centers/reporting.py",
+      "sha256": "1aa1568bf09036890ac2801f72745c5d8db57c8f766c51443e81cc43ad820893",
+      "bytes": 23559,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\reporting.py"
+    },
+    {
+      "path": "centers/retina_centers/stepwise_centers.py",
+      "sha256": "79b094d746b3cfc794c021e998a6af23ad72bf3ad13d730a7f7f1642bfe55aa7",
+      "bytes": 4985,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\stepwise_centers.py"
+    },
+    {
+      "path": "centers/retina_centers/stepwise_data.py",
+      "sha256": "fccaccd79baf5d59bb8ba5573b9f7a5d2ad1b322a59ef33f2c485704f866455f",
+      "bytes": 4387,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\stepwise_data.py"
+    },
+    {
+      "path": "centers/retina_centers/stepwise_models.py",
+      "sha256": "d5f0194c3fbbceec84cb3f93e1a1a60cc9af77e5f7ae61271039f89140c45c43",
+      "bytes": 2017,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\stepwise_models.py"
+    },
+    {
+      "path": "centers/retina_centers/structure.py",
+      "sha256": "fb48d93b33657d8bcd86780c634a66b3f8f4021bdb0b0b8eceb6fbc3cf256bc1",
+      "bytes": 7929,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\structure.py"
+    },
+    {
+      "path": "centers/retina_centers/submission_centers.py",
+      "sha256": "c963b19788e2f141fbd21cd4dbb7e95ac3669102716ad5c00adc681d3fa5b3b0",
+      "bytes": 3749,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\submission_centers.py"
+    },
+    {
+      "path": "centers/retina_centers/thick_vessels.py",
+      "sha256": "aba85c4d4e2987818e3a47d38571bb2303ec6766804f774b63566a77f8a2fde4",
+      "bytes": 4777,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\thick_vessels.py"
+    },
+    {
+      "path": "centers/retina_centers/triple.py",
+      "sha256": "80cbf0fbcae98208a51a056e3ea767a291ea0b656ab78c9b8f766bef2c7c06c8",
+      "bytes": 1454,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\triple.py"
+    },
+    {
+      "path": "centers/retina_centers/__init__.py",
+      "sha256": "b8d7ccb1b0bc1079f53602985be943503852a72193b1abc2fc96995e2bebe7dc",
+      "bytes": 489,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\__init__.py"
+    },
+    {
+      "path": "centers/retina_centers/__main__.py",
+      "sha256": "169f9bb4873878ab9ec71aa480e5af53c2852d249d59c5a22b5618d424ca5a72",
+      "bytes": 86,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\__main__.py"
+    },
+    {
+      "path": "centers/retina_centers/models/submission_centers_v1/config.json",
+      "sha256": "42ef91e5299bb9afb99938e1b651fee8c5b9956270b4c0ec48d44d721fe466df",
+      "bytes": 10428,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\models\\submission_centers_v1\\config.json"
+    },
+    {
+      "path": "centers/retina_centers/models/submission_centers_v1/fovea.pt",
+      "sha256": "103ba537d5f586acc94c5805181de598fbe3f0d463557f12c425e7f5010696fe",
+      "bytes": 50847511,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\models\\submission_centers_v1\\fovea.pt"
+    },
+    {
+      "path": "centers/retina_centers/models/submission_centers_v1/od_a.pt",
+      "sha256": "5ac6bdfbd36e3a0cda33df60e6fcbe7c066a164ebf63b1fbf0d5ed824ad7ae4b",
+      "bytes": 50850519,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\models\\submission_centers_v1\\od_a.pt"
+    },
+    {
+      "path": "centers/retina_centers/models/submission_centers_v1/od_b.pt",
+      "sha256": "c054042c5c2b0d43b844dcf9b1e83047187da78ec96b3f3e0b6f53238d502066",
+      "bytes": 50850519,
+      "source": "extension_restart_20261211\\upstream\\centers\\retina_centers\\models\\submission_centers_v1\\od_b.pt"
+    },
+    {
+      "path": "preprocess.py",
+      "sha256": "887f661468eb607a9f30ca5bb91bc9f000880e5c492d272a8a94fac9b3dee222",
+      "bytes": 3802,
+      "source": "extension_restart_20261211\\upstream\\preprocess.py"
+    },
+    {
+      "path": "reference/config.json",
+      "sha256": "de98f743033d6fc1b6e0d40b2f0ec8876919f487f516a5551b45cea8cd05d2fc",
+      "bytes": 801,
+      "source": "extension_restart_20261211\\upstream\\reference\\config.json"
+    },
+    {
+      "path": "reference/reference.png",
+      "sha256": "e87cbcada9d27e341e70a9be143b4aeacd89bca6a3927aa3378243862b600cdb",
+      "bytes": 384509,
+      "source": "extension_restart_20261211\\upstream\\reference\\reference.png"
+    },
+    {
+      "path": "reference/reference_mask.png",
+      "sha256": "17ccbe72500683b459379652f4601f1328391473406365fd8d7a656552301974",
+      "bytes": 3602,
+      "source": "extension_restart_20261211\\upstream\\reference\\reference_mask.png"
+    },
+    {
+      "path": "runtime/team_api_v6.py",
+      "sha256": "27f33848bdd0f9face8da843aa3d3c1716b20727c8763b1fee49716d3ad53651",
+      "bytes": 3704,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\team_api_v6.py"
+    },
+    {
+      "path": "runtime/retina_v5.py",
+      "sha256": "790cd37d08f2bc81fccfd5abb4e027db384cb565c313eace2fa9b0fd8c500a65",
+      "bytes": 9344,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retina_v5.py"
+    },
+    {
+      "path": "runtime/pca_extension.py",
+      "sha256": "0e9e0815c5678040b69c313441b1664c97502870375b9d737f30b24f2ebf7802",
+      "bytes": 12288,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\pca_extension.py"
+    },
+    {
+      "path": "runtime/hemorrhage_v6.py",
+      "sha256": "040564c3bf8e75375a6c390784996d7644677e79f1cc604a2c5183a37aad4ff2",
+      "bytes": 5115,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\hemorrhage_v6.py"
+    },
+    {
+      "path": "runtime/lesion_guard.py",
+      "sha256": "2ed5510443ae4eee0491e5fbda912aac9006c42964faa8242a530ccea32d2f52",
+      "bytes": 1974,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\lesion_guard.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/__init__.py",
+      "sha256": "99c33f5fb8cef4dea2312fd902c61dc98a941a5cde3676553cd5fd90ba5ca4fa",
+      "bytes": 103,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\__init__.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/data.py",
+      "sha256": "d6a9e3342fece439bab71919b2258502c6f6cb390885c2ad4c471039c809f002",
+      "bytes": 5716,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\data.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/experiments.py",
+      "sha256": "ac220691033ab781e70f0b8fb1c3b8b0a57a16246cdf96a49ad7048924b1da09",
+      "bytes": 8521,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\experiments.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/features.py",
+      "sha256": "51177510a37e4a251cfa6d0db0a3f55e059bb8398e0138315116fd6a7d320376",
+      "bytes": 4937,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\features.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/io_utils.py",
+      "sha256": "3ef477db15a748f7568bc0c1826a214d5ade806253e1264088dbf50a34a50447",
+      "bytes": 966,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\io_utils.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/metrics.py",
+      "sha256": "19d291e79ef1a0968961c73b8943773440c2c736849cb0587f5c876fb8a297bc",
+      "bytes": 2290,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\metrics.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/repair.py",
+      "sha256": "f7f0f2323293e3189a343b7ebb559c112dd57fa8eede01773c492be1879c20c0",
+      "bytes": 2172,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\repair.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/segmentation.py",
+      "sha256": "3547d03036c84ff4d70b18c559ff28f0103973b82f9e2cdc3b99270aa37b1641",
+      "bytes": 3646,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\segmentation.py"
+    },
+    {
+      "path": "runtime/retinal_vessels/visuals.py",
+      "sha256": "cd3a34507313b325bbc4e02472bce518ba3a39815ffa001a1137abeb82b830a7",
+      "bytes": 3750,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\retinal_vessels\\visuals.py"
+    },
+    {
+      "path": "runtime/models/vessel_ensemble.joblib",
+      "sha256": "a534f011aaf32ec51ab552cc4c0f1e7d48b893fcd5acc095cd04c1695177b5d6",
+      "bytes": 95647386,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\models\\vessel_ensemble.joblib"
+    },
+    {
+      "path": "runtime/he_v6/hemorrhage_discriminator.joblib",
+      "sha256": "c2a90a36ae912bf68c68287710943989cf21195f68bbc66853ecb5286566860b",
+      "bytes": 52011333,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\he_v6\\hemorrhage_discriminator.joblib"
+    },
+    {
+      "path": "runtime/he_v6/config.json",
+      "sha256": "756bf4545515932eb330b2532ad9a5d9c2e2be265dd5285a8d6e30e43fcdd29f",
+      "bytes": 1956,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\he_v6\\config.json"
+    },
+    {
+      "path": "runtime/he_v6/split.json",
+      "sha256": "e799683f9d79acc4b4c110ce21da468967e3da7e67bc30212b34dea8436e23d4",
+      "bytes": 19433,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\he_v6\\split.json"
+    },
+    {
+      "path": "runtime/he_v6/training.json",
+      "sha256": "63682b1c782d0bc80ca49c5d38c54258f6aa9e1eb62b44344b2793eda670214c",
+      "bytes": 4574,
+      "source": "D:\\Temp\\pkg_analysis_20261212\\v6\\retina_v6_hemorrhage\\he_v6\\training.json"
+    },
+    {
+      "path": "upstream_adapter.py",
+      "sha256": "f231ea78e0d25299f19c30b296510ff3725be485026ba7d440fa176095e072b8",
+      "bytes": 6433,
+      "source": "Current project integration; original V6 algorithms retained"
+    },
+    {
+      "path": "verify_v6.py",
+      "sha256": "42280530708d28a7929c2a4758784dfcce82018d5322bff72b0345878a728cae",
+      "bytes": 4981,
+      "source": "Current project integration; original V6 algorithms retained"
+    },
+    {
+      "path": "freeze_assets.py",
+      "sha256": "467b68a780b81e3ad75faa0705a57053c1f850d722cf47a42fe2cf1e37abe58c",
+      "bytes": 3492,
+      "source": "Current project integration; original V6 algorithms retained"
+    }
+  ]
+}

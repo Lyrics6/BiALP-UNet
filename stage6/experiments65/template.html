@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.5 · 病灶补检方案对比</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1b25;color:#eaf1f4;font:16px/1.62 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1140px;margin:auto;padding:26px 3% 60px}h1{font-size:clamp(22px,3vw,32px);margin:8px 0}h2{font-size:21px;margin:22px 0 10px}header,nav,footer{display:flex;gap:9px 14px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}small,p{color:#b7ccd7}p{margin:7px 0 12px}a,b,strong{color:#81ebd5}button,select{font:inherit;background:#183544;color:#ecf4fa;border:1px solid #486879;border-radius:6px;cursor:pointer;padding:5px 9px;max-width:100%}button:hover,select:hover{border-color:#80e5cd}label{cursor:pointer}input{accent-color:#76dec7;width:17px;height:17px;vertical-align:middle}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px}th,td{text-align:right;padding:7px 9px;border-bottom:1px solid #2a4655}th{background:#1b3442;color:#c6dae3;font-size:14px;font-weight:500}td:first-child,th:first-child{text-align:left}tr.active{background:#163d41;color:#a6f4dd}tr:hover{background:#204252}.pair{display:grid;gap:16px;grid-template-columns:1fr 1fr}figure{margin:0;min-width:0}figcaption{padding:6px 0}.crop{aspect-ratio:1;position:relative;overflow:hidden;border-radius:8px;background:#050c10}.crop img,.crop canvas{position:absolute;display:block}.crop canvas{width:100%;height:100%;inset:0;cursor:pointer}.tip{background:#152e3a;padding:10px 12px;margin:12px 0;border-left:3px solid #7bdecc}section{border-top:1px solid #35505b;margin:16px 0}footer{margin-top:23px;font-size:14px}summary{cursor:pointer;color:#86ecd6;margin:15px 0}#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}#tiles div{background:#172f3d;border-radius:7px;padding:9px 12px}#tiles b{display:block;font-size:22px}.keys{font-size:14px;margin:7px 0}.keys span{margin-right:13px}@media(max-width:750px){main{padding:14px 10px}#tiles{grid-template-columns:1fr 1fr}nav{gap:6px}button,select{font-size:14px}.pair{gap:6px}figcaption{font-size:13px}}
+</style><main><a href="../../项目总览.html">← 全项目总结</a><header><strong>6.5　/　病灶补检与覆盖</strong><small>TJDR 训练集精选 60 张　·　五折留出　·　以 6.4 折中版为基线</small></header>
+<h1>漏掉的 350 块病灶，能找回多少？</h1>
+<p>正式版本为 6.5 均衡融合版（joint）。它找回 72 块，其中 23 块覆盖至少四分之一，平均 Dice 在同时补小点和大片的五个方案中最高。强补检版会多标出一些可疑区域，适合人工复核。</p>
+<nav><label>当前版本　<select id="arm"><option value="joint">均衡融合 joint</option><option value="guard">保守 guard</option><option value="balanced">限面积 balanced</option><option value="recall">偏召回 recall</option><option value="boost">强补检 boost</option><option value="area">仅补大片 area</option><option value="dots">仅补小点 dots</option></select></label><a href="#gallery">逐块看图 ↓</a><a href="#review">外部回查 ↓</a><a href="#study">模块贡献 ↓</a></nav>
+<div id="tiles" style="margin-top:15px"></div>
+<div id="overall" class="scroll"></div><p>命中只要求预测与标注重叠至少 1 个原图像素。另列原来完全漏检、现在覆盖 ≥25% 的数量。像素召回率、精确率和 Dice 均逐图取平均。</p>
+<section id="gallery"><h2>逐块看结果</h2><nav><select id="kind" aria-label="范围">
+<option value="weak">低对比度大病灶</option><option value="large">全部大病灶</option><option value="found">新命中</option><option value="solid">新命中且覆盖 ≥25%</option><option value="light">新命中但覆盖不足 25%</option><option value="miss">仍然完全漏检</option><option value="old">6.4 完全漏检</option></select>
+<button id="prev">上一块</button><select aria-label="标注块" id="which"></select><button id="next">下一块</button></nav>
+<div class="keys"><span style="color:#ffb76a">■ 标注未覆盖</span><span style="color:#7fcffa">■ 原来已覆盖</span><span style="color:#58ffbf">■ 新增覆盖</span><label style="color:#ff8dc8"><input id="fp" type="checkbox" checked> 新增标注外预测</label>　<label><input type="checkbox" checked id="show"> 叠加</label></div>
+<div id="detail"></div>
+<div class="pair"><figure><figcaption id="old"></figcaption><div class="crop"><img id="pic0" alt="基线原图局部"><canvas id="map0"></canvas></div></figure>
+<figure><figcaption id="now"></figcaption><div class="crop"><img id="pic1" alt="同一部位"><canvas id="map1"></canvas></div></figure></div>
+<p>点击任一图可开关叠加。只画所选标注块及其命中部分，粉色表示局部新增预测中落在全部标注之外的部分。<a id="imglink" target="_blank">原图</a>　<a id="outlink" target="_blank">完整预测掩膜</a></p></section>
+<section><h2>覆盖范围与五折稳定性</h2><div class="scroll" id="coverage"></div><p>大出血和大软性渗出的覆盖率按该类标注总面积计算。大病灶按长边 960 下的等效直径 &gt;50 像素筛选。低对比度组只有 6 块，均为出血。</p><details><summary>展开当前版本和基线的逐折对照</summary><div id="folds" class="scroll"></div></details></section>
+<section id="review"><h2>换一批图片，代价有多大？</h2><div class="scroll" id="external"></div><p>DDR 上补检的召回收益较小，精确率下降。正常图看误报像素占有效视野的平均比例。两批 DDR 和两批 RFMiD 都用于过版本回查，不能当作首次盲测。未使用 TJDR 官方测试集。</p></section>
+<section id="study"><h2>模块贡献与融合</h2><p>S 为分割对照，H 增加中心热图，I 加强小病灶和难例训练，D 增加多尺度背景差，E 加入正常背景修复残差，F 扩充 53 张弱对比度训练图。基础输入已含 PCA 信息。0 代表原图滑窗，其他数字为缩放长边。</p>
+<div class="scroll" id="ablation"></div><p>单独补小点可找回 63 块，单独补大片找回 16 块，二者重合 7 块。仅补大片的 Dice 达 0.4803，适合希望轮廓更准的场景。上表是限制新增面积的消融实验，不能直接与放宽面积后的结果归因比较。最终版组合 HI 1024、HIDEF 1024 和 HIDEF 原图滑窗，分开控制小点与大片候选，保留 6.4 的全部预测。</p></section>
+<footer><a href="README.md">方法和运行说明</a><a href="release/方案对比.csv">中文对比表</a><a href="release/objects.csv">逐块记录</a><a href="release/photos.csv">逐图记录</a><a href="release/training.csv">训练核查</a><a href="release/folds.csv">五折</a><a href="ablation/summary.csv">消融</a><a href="../experiments64/index.html">返回 6.4</a></footer>
+</main><script>
+const {items,metrics,folds,ablation}=@@DATA@@;
+const el=id=>document.getElementById(id),arm=()=>el('arm').value,labels={base:'6.4 折中',guard:'保守',balanced:'限面积',joint:'均衡融合',recall:'偏召回',boost:'强补检',area:'仅补大片',dots:'仅补小点'},types={HE:'出血',SE:'软性渗出',EX:'硬性渗出',MA:'微动脉瘤'},p=(x,d=2)=>(100*x).toFixed(d)+'%',d=x=>(+x).toFixed(4);
+function table(id,head,rows){el(id).innerHTML='<table><thead><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr class="'+(row[0]===labels[arm()]?'active':'')+'">'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function stats(){
+ const a=arm(),m=metrics[a],all=Object.values(metrics);
+ el('tiles').innerHTML=[['找回病灶',(m.all_hit-1815)+' / 350'],['其中覆盖 ≥25%',m.all_new25+' 块'],['大病灶命中',m.large_hit+' / 100'],['低对比度命中',m.weak_hit+' / 6']].map(t=>'<div><small>'+t[0]+'</small><b>'+t[1]+'</b></div>').join('');
+ table('overall',['版本','命中 / 2165','命中率','找回且 ≥25%','像素召回率','精确率','Dice'],all.map(r=>[labels[r.arm],r.all_hit,p(r.all_hit/2165),r.all_new25,p(r.TJ_recall),p(r.TJ_precision),d(r.TJ_dice)]));
+ table('coverage',['版本','全部 ≥25%','大病灶 ≥25%','低对比度 ≥25%','大出血覆盖','大软性渗出覆盖'],all.map(r=>[labels[r.arm],r.all_25,r.large_25+' / 100',r.weak_25+' / 6',p(r.largeHE_cov),p(r.largeSE_cov)]));
+ table('external',['版本','DDR 84 召回','精确率','DDR 20 召回','精确率','正常 32 误报面积','正常 16 误报面积'],all.map(r=>[labels[r.arm],p(r.DDR84_recall),p(r.DDR84_precision),p(r.ddr_recall),p(r.ddr_precision),p(r.normal32_fp_area,4),p(r.normal_fp_area,4)]));
+ table('folds',['折','基线命中','当前命中','基线召回','当前召回','基线 Dice','当前 Dice'],folds.filter(r=>r.arm===a).map(r=>{let b=folds.find(t=>t.fold===r.fold&&t.arm==='base');return [r.fold,b.hits,r.hits,p(b.recall),p(r.recall),d(b.dice),d(r.dice)]}));
+}
+table('ablation',['模型与尺度','命中','找回且 ≥25%','像素召回率','精确率','Dice'],ablation.map(r=>[r.arm,r.all_hit,r.all_new25,p(r.TJ_recall),p(r.TJ_precision),d(r.TJ_dice)]));
+let list=[],active=items.find(b=>b.low&&b.id.endsWith('002'));
+function rebuild(){
+ let a=arm(),kind=el('kind').value;
+ list=items.filter(b=>{let hit=b.new[a].hit;return ({weak:b.low,large:b.large,old:!b.old,found:!b.old&&hit>0,solid:!b.old&&4*hit>=b.area,light:!b.old&&hit>0&&4*hit<b.area,miss:hit===0})[kind]});
+ el('which').innerHTML=list.map((b,i)=>'<option value="'+i+'">'+(i+1)+' / '+list.length+'　'+b.id.slice(-3)+' '+types[b.kind]+' #'+b.idx+'</option>').join('');
+ draw(Math.max(0,list.indexOf(active)));
+}
+function draw(i){
+ const b=active=list[(i+list.length)%list.length],q=b.new[arm()];el('which').value=list.indexOf(b);
+ const url='../../TJDR/train/image/'+b.id+'.png';
+ el('imglink').href=url;el('outlink').href='release/'+arm()+'/'+b.id+'.png';
+ el('detail').innerHTML='<b>'+b.id+'　'+types[b.kind]+' #'+b.idx+'</b>　<small>第 '+b.fold+' 折　等效直径 '+b.diam+' px　原图标注 '+b.area+' 像素</small>';
+ el('old').textContent='6.4 折中　'+p(b.old/b.area)+' 覆盖';el('now').textContent=labels[arm()]+'　'+p(q.hit/b.area)+' 覆盖';
+ for(let j=0;j<2;j++){
+ const img=el('pic'+j);img.src=url;img.style.width=b.size/b.side*100+'%';img.style.top=-b.y/b.side*100+'%';img.style.left=-b.x/b.side*100+'%';
+ const c=el('map'+j);c.width=c.height=b.side;c.style.opacity=el('show').checked?1:0;
+ const ctx=c.getContext('2d'),data=ctx.createImageData(b.side,b.side),pixels=new Uint32Array(data.data.buffer);
+ function paint(v,rgb){let co=new Uint32Array(new Uint8Array(rgb).buffer)[0];for(let k=0;k<v.length;k+=2)pixels.fill(co,v[k],v[k+1])}
+ paint(b.mask,[255,168,75,150]);paint(b.tp,[82,190,249,185]);if(j){paint(q.tp,[32,255,184,170]);if(el('fp').checked)paint(q.fp,[250,87,172,185])}ctx.putImageData(data,0,0);
+ }
+}
+el('arm').onchange=()=>{stats();rebuild()};el('kind').onchange=rebuild;
+el('which').onchange=()=>draw(+el('which').value);el('prev').onclick=()=>draw(list.indexOf(active)-1);el('next').onclick=()=>draw(list.indexOf(active)+1);
+el('fp').onchange=el('show').onchange=()=>draw(list.indexOf(active));el('map0').onclick=el('map1').onclick=()=>{el('show').checked=!el('show').checked;el('show').onchange()};
+stats();rebuild();
+</script></html>

@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "960F",
+    "960W",
+    "1536F",
+    "1536W",
+    "1920F",
+    "1920W"
+  ],
+  "tile": 384,
+  "stride": 288,
+  "seed": 241213,
+  "training": "891427189ce358495e62b6de314223ddde3919150517700031c7cdbc873279a9",
+  "previous": "7e5d7b1edd8075ec7792a7a7188216f2d1ab2ce2d2fa5661b3c3b407824232f8",
+  "code": {
+    "prepare.py": "ceb3cc7d1e432e6a2a369ce423e659e809e78073731c8d709dd94501f2a0a3b5",
+    "fit.py": "c2e7458f226526f3929d1eaccbc414b24f6e7f6e644603ec3a194d50f16f6286",
+    "windows.py": "c40e27290a5b15333cbbb6216869f342fe9f26ceadf70128bb2ca6d6d6c91b05"
+  },
+  "inputs": "Identical frozen PCA guidance. Native RGB and label masks regenerated at each target size. No extra post-fusion or rescue.",
+  "training_protocol": "299, AdamW schedule and patch sizes unchanged from raw12, one 1600-update run per grid. Same weights for F and W.",
+  "selection": "Per-arm max macro Dice on prior development 80, threshold 0.050..0.950 step .025. Fixed .700 sensitivity analysis. Report prior 44 and prior 40 separately and 32 normal.",
+  "metrics": "Same prior canvas. Separately check native masks in corresponding original field. Contrast W vs F, F vs 960F, W vs 960F and interaction."
+}

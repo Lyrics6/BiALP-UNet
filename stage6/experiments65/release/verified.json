@@ -1,0 +1,9 @@
+{
+ "trained": 45,
+ "rows": 1696,
+ "object_rows": 17320,
+ "native": 1696,
+ "masks": 420,
+ "baseline": "ef35f5088a06821b617b5a55994729d3715c564d008cc2a034cd3670b46c6be8",
+ "split": "cd52ef3e81aaa00e37f0239227449391ce0fe2b6a81e2d02c481f9f19456724f"
+}

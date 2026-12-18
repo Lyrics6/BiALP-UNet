@@ -1,0 +1,33 @@
+{
+ "split62": "cd52ef3e81aaa00e37f0239227449391ce0fe2b6a81e2d02c481f9f19456724f",
+ "frozen56": "21d15380598da590177deca47b8d69a62ca1b7302de20adc91521f75e594fa33",
+ "single406": [
+  "guard",
+  "recall",
+  "ABCD",
+  "controlled"
+ ],
+ "lesions": 100,
+ "fits": 40,
+ "hashes": {
+  "audit.csv": "340856e5566caf58e96dd9b2ed75d25b7fa365b961184bd1c06d2cb3fbf1462a",
+  "effects.csv": "7403426791b8800a0c937c53af1a056c17bebcf42b8428c6be51495bfc22d21d",
+  "summary.csv": "4b627f188f4aadb8789a785ae3062820f55c3d89848392d449ee87c544816782",
+  "review_summary.csv": "262160346959bd968f37005c332b57d298ae8f20101497ec79b1df0c5a2d7575",
+  "policy/summary.csv": "b768ecfb4d20d7866d0934167827b5098c156cd5cc7389547f512f39250d5cc3",
+  "policy/blocks.csv": "b6341adf1013ae685e3aea0af52edd4fadd2ff1ae9f11e5cdd47b21fd4a0cc75",
+  "folds.csv": "5df3015011f7ae9d8981fe5e196ba0b91cf648dbb90e750af3f7e1dd9f25772d",
+  "features.json": "959ed716aa433e180ffb521f121bb9e528898650df98fe7996bb8fe676c704c4",
+  "fit63.py": "b279ca055218438a28e66cd6d60cbfe7d89d10dd75d0d9caa7d12957f035cb18",
+  "inputs63.py": "dd585a9847c770abba9d162262540076a60c9e5bc610723c30f48e66fe20ed14",
+  "infer63.py": "3b0b175288ca4b83485a3f2e6b817c504a1edf6d08205f63040908cb7cea4b85",
+  "evaluate63.py": "616c344120fc42a90e60ab5779628d71c293cbda32ac92a92eee0261b6f3c1af",
+  "fusion63.py": "95234fd05f6df3ebc016ea01636af5bdd33332915c019d42edf61d9b5deeecd5",
+  "policy63.py": "96865369288cf5eb8a3bdc0795b5005bab562ec3002a7bb76d51ebebe265ff33",
+  "check63.py": "92b9581762cb037cbc43c74c4aaded812965bce2dc99479bb77d4721f2a4ce2b",
+  "run_image.py": "922eca5bb82fbdc5773e2b0e5c9fdfe02e325735aaf2903a2cbab676414ddc76",
+  "report63.py": "06bc04205efa7bbe8ee6dcf218e92ed55cc2c14dd599579e92fd205b97656fd5",
+  "template.html": "f95b91bb65a9aff21e57d77dcbb017175da912419be37afe7226ab3a5f6a20bb",
+  "index.html": "967d01490eb6f27fbcfa0856e7620f89d1f0b88bb7457034f251a0b2fe662f2e"
+ }
+}

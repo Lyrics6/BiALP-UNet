@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.2 · 大病灶五折补检对比</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1b25;color:#eaf1f4;font:16px/1.6 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1190px;margin:auto;padding:28px 3.5% 55px}h1{font-size:clamp(24px,3.2vw,36px);margin:6px 0 8px}h2{font-size:22px;margin:24px 0 12px}h3{font-size:17px;margin:10px 0}p{margin:7px 0 15px;color:#bed1db}header,nav,.keys,footer{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}small{font-size:14px;color:#acc2cc}a,b,strong{color:#86ecd6}button,select{font:inherit;background:#183544;color:#ecf4fa;border:1px solid #486879;border-radius:6px;cursor:pointer;padding:6px 9px}button:hover,select:hover{border-color:#80e5cd}label{cursor:pointer}input{accent-color:#76dec7;width:17px;height:17px;vertical-align:middle}.keys{font-size:14px;margin:8px 0}.keys i{display:inline-block;width:12px;height:12px;margin-right:5px;border-radius:3px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px}th,td{text-align:right;padding:8px 10px;border-bottom:1px solid #2a4655}th{background:#1b3442;color:#c6dae3;font-size:14px;font-weight:500}td:first-child,th:first-child{text-align:left}tr.active{background:#163d41;color:#a6f4dd}td:nth-child(2){font-weight:600}tr:hover{background:#204252}.pair{display:grid;gap:15px;grid-template-columns:1fr 1fr}figure{margin:0;min-width:0}figcaption{padding:6px 0}.crop{aspect-ratio:1;position:relative;overflow:hidden;border-radius:8px;background:#050c10}.crop img,.crop canvas{position:absolute;display:block}.crop canvas{width:100%;height:100%;inset:0;image-rendering:pixelated;cursor:pointer}.tip{background:#152e3a;padding:10px 12px;margin:10px 0;border-left:3px solid #7bdecc}section{border-top:1px solid #35505b;margin:19px 0}footer{margin-top:23px;font-size:14px}.note{color:#a5beca;font-size:14px}#pick{max-width:95%}summary{cursor:pointer;color:#86ecd6;margin:15px 0}#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}#tiles div{background:#172f3d;border-radius:7px;padding:10px 14px}#tiles b{display:block;font-size:24px}@media(max-width:750px){main{padding:14px 10px}#tiles{grid-template-columns:1fr 1fr}nav{gap:6px}button,select{font-size:14px}.pair{gap:6px}figcaption{font-size:13px}}
+</style>
+<main>
+<header><strong>6.2　/　大病灶补检</strong><small>60 张 TJDR 训练图　·　五折留出　·　5.6 冻结</small></header>
+<h1>多找回了多少病灶？</h1>
+<nav><select id="arm" aria-label="方案"><option value="recall">偏召回融合</option><option value="size65">限制误报融合</option><option value="ABCD">ABCD 高召回档</option></select><small>切换方案可同步查看分数和每块病灶的变化</small></nav>
+<p id="hint"></p><div id="tiles"></div>
+<div class="scroll" id="overview"></div>
+<p id="counts" class="note"></p>
+<section><h2>同一块病灶，补检前后</h2>
+<nav><select id="kind" aria-label="筛选"><option value="all">全部大病灶</option><option value="hit">从漏检到命中</option><option value="miss">仍完全漏检</option><option value="HE">大出血</option><option value="SE">大软性渗出</option><option value="weak">低对比度大出血</option></select><button id="prev" aria-label="上一块">‹</button><select id="pick" aria-label="当前病灶"></select><button id="next" aria-label="下一块">›</button><label><input type="checkbox" id="fp" checked>附近新增误报</label></nav>
+<div id="detail" class="tip"></div>
+<div class="keys"><span><i style="background:#52bef9"></i>原有命中</span><span><i style="background:#20ffb8"></i>新增命中</span><span><i style="background:#ffa84b"></i>漏检</span><span><i style="background:#fa57ac"></i>新增标注外预测</span><small>点击图像查看原图</small></div>
+<div class="pair"><figure><figcaption id="cap0"></figcaption><div class="crop"><img id="im0" alt="原图局部"><canvas id="layer0"></canvas></div></figure><figure><figcaption id="cap1"></figcaption><div class="crop"><img id="im1" alt="原图局部"><canvas id="layer1"></canvas></div></figure></div>
+<header><small>只给选中的标注块和附近新增误报着色。原图尺寸计算，阈值为长边折算到 960 px 后等效直径大于 50 px。</small><div id="links"></div></header></section>
+<section><h2>召回与误报的取舍</h2><div class="scroll" id="checks"></div>
+<p class="note">正常图按误报像素数除以原 5.6 有效视野面积，再逐图平均。原有 84 张 DDR 和 32 张正常图用于历史回查。20 张 DDR 和 16 张正常图参与过本轮融合规则比较。以上均不作为盲测成绩。</p></section>
+<section><h2>A、B、C、D 各自的贡献</h2>
+<p>A 加入 48 张当折 TJDR 训练图。B 使用两种尺度。C 将出血和软性渗出拆为两个输出。D 增加大病灶采样，并对漏检加重惩罚。四项均关闭时仍有一个 DDR 训练的基础补检网络。</p>
+<nav><select id="budget" aria-label="误报预算"><option value=".0008">保守档 0.08%</option><option value=".002">主对照档 0.20%</option><option value=".004" selected>高召回档 0.40%</option></select><small>在另外 80 张 DDR 开发图上标定补检分数。实际误报可能超过该值。</small></nav>
+<h3>固定其他开关，比较打开一项前后的 8 对结果</h3><div class="scroll" id="effects"></div>
+<h3>完整组合对照</h3><div class="scroll" id="matrix"></div>
+<details open><summary>查看当前候选每一折的结果</summary><div class="scroll" id="folds"></div></details></section>
+<footer><a href="README.md">实验说明</a><a href="object_summary.csv">各组合命中数</a><a href="summary.csv">全组合结果</a><a href="combine/blocks.csv">融合逐块数据</a><a href="all_sizes_summary.csv">全部尺寸</a><a href="by_fold.csv">分折结果</a><a href="../baseline61/index.html">6.1 基线</a></footer>
+</main>
+<script>
+const {raw,extra,review,effects,folds,allhits,items}=@@VALUES@@;
+const el=id=>document.getElementById(id), pct=(x,n=2)=> (100*x).toFixed(n)+'%',fmt=n=>n.toLocaleString('zh-CN'), frac=(v,n)=>v>0&&v/n<.00005?'&lt;0.01%':pct(v/n);
+const names={'5.6':'6.1 基线',plain:'基础补检',recall:'偏召回融合',size65:'限制误报融合',vote:'直接投票',support:'仅保留有支持区域',ABCD:'ABCD'};
+const name=a=>names[a]||a,arm=()=>el('arm').value,score=(a,g,b=.004)=>[...raw,...extra].find(r=>r.group===g&&r.arm===a&&(r.arm==='5.6'||r.budget===b)),base=score('5.6','TJ');
+function table(id,headers,rows){el(id).innerHTML='<table><thead><tr>'+headers.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr class="'+(row[0]===name(arm())?'active':'')+'">'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function update(){
+ let a=arm(),m=score(a,'TJ'),hits=allhits.find(r=>r.arm===a&&r.kind==='all');
+ el('hint').textContent=({recall:'合并六种网络的投票。原模型预测面积很小时，只补有原预测支持的区域。',size65:'在偏召回融合上增加尺寸和紧凑度要求，减少小块孤立误报。',ABCD:'四个开关全部打开，仅使用这一组网络的留出预测。'})[a];
+ el('tiles').innerHTML=[['平均像素召回',pct(m.recall)],['大病灶命中',(100-m.all_missed)+' / 100'],['覆盖至少四分之一',m.all_ge25+' / 100'],['平均 Dice',m.dice.toFixed(4)]].map(([k,x])=>'<div><small>'+k+'</small><b>'+x+'</b></div>').join('');
+ table('overview',['方案','大出血命中','出血覆盖','大软渗命中','软渗覆盖','召回率','精确率','Dice'],['5.6','ABCD','recall','size65'].map(k=>{let r=score(k,'TJ');return [name(k),(71-r.HE_missed)+'/71',pct(r.HE_coverage),(29-r.SE_missed)+'/29',pct(r.SE_coverage),pct(r.recall),pct(r.precision),r.dice.toFixed(4)]}));
+ el('counts').textContent='统计所有尺寸的四类标注，共 '+fmt(hits.n)+' 块，原来触及 1,778 块，当前触及 '+fmt(hits.touched)+' 块。相交一个像素就算命中。召回率、精确率和 Dice 按图平均，覆盖率按原图标注总面积计算。';
+ table('checks',['方案','DDR 20 召回','DDR 20 精确率','正常 16 误报面积','DDR 84 召回','DDR 84 精确率','正常 32 误报面积'],['5.6','ABCD','vote','recall','size65','support'].map(k=>{const d=score(k,'ddr'),n=score(k,'normal'),e=review.find(r=>r.group==='DDR84'&&r.arm===k),p=review.find(r=>r.group==='normal32'&&r.arm===k);return [name(k),d?pct(d.recall):'—',d?pct(d.precision):'—',n?pct(n.fp_area,4):'—',e?pct(e.recall):'—',e?pct(e.precision):'—',p?pct(p.fp_area,4):'—']}));
+ table('folds',['折号','图数','6.1 召回','当前召回','当前精确率','触及 / 总块数','覆盖 ≥25%'],folds.filter(r=>r.arm===a).map(r=>[r.fold,r.n,pct(folds.find(o=>o.arm==='5.6'&&o.fold===r.fold).recall),pct(r.recall),pct(r.precision),r.touched+'/'+r.blocks,r.ge25]));
+}
+function matrix(){
+ const b=+el('budget').value,signed=n=>(n>0?'+':'')+n.toFixed(2);
+ table('effects',['方向','召回变化 / 百分点','精确率变化','大出血覆盖变化','大软渗覆盖变化','全部命中变化','大病灶命中变化','大病灶 ≥25% 变化'],effects.filter(z=>z.budget===b).map(r=>[r.factor,...['recall','precision','HE_coverage','SE_coverage'].map(k=>signed(r[k]*100)),signed(r.objects_touched),signed(-r.all_missed),signed(r.all_ge25)]));
+ const arms=raw.filter(r=>r.group==='TJ'&&r.budget===b).sort((u,v)=>v.recall-u.recall);
+ table('matrix',['方案','召回','精确率','Dice','命中 / 2165','命中 / 100','大病灶 ≥25%','出血覆盖','软渗覆盖','DDR 20 精确率','正常 16 误报面积'],[base,...arms].map(r=>[name(r.arm),pct(r.recall),pct(r.precision),r.dice.toFixed(4),r.objects_touched,100-r.all_missed,r.all_ge25,pct(r.HE_coverage),pct(r.SE_coverage),pct(score(r.arm,'ddr',b).precision),pct(score(r.arm,'normal',b).fp_area,4)]))
+}
+let active=[],i=0;
+function choose(old){
+ const k=el('kind').value;
+ active=items.filter(b=>({all:true,HE:b.kind==='HE',SE:b.kind==='SE',hit:!b.old&&b.new[arm()].hit,miss:!b.new[arm()].hit,weak:b.kind==='HE'&&b.low})[k]);
+ i=active.indexOf(old);if(i<0)i=0;
+ el('pick').innerHTML=active.map((b,j)=>'<option value="'+j+'">'+b.id.slice(-3)+' · '+(b.kind==='HE'?'出血':'软性渗出')+' #'+b.idx+'　'+(j+1)+'/'+active.length+'</option>').join('');draw()
+}
+function draw(){
+ const a=arm(),b=active[i],q=b.new[a],src='../../TJDR/train/image/'+b.id+'.png';el('pick').value=i;
+ el('detail').innerHTML=b.id+'　折 '+b.fold+'　等效直径 '+b.d+' px　新增命中 <b>'+fmt(q.hit-b.old)+' / '+fmt(b.area)+'</b> 像素';
+ if(!b.old&&q.hit&&q.hit/b.area<.01)el('detail').innerHTML+='　⚠ 只触及边缘，覆盖不足 1%，仍接近完全漏检。';
+ el('links').innerHTML='<a href="'+src+'">整张原图</a>　<a href="masks/'+a+'/'+b.id+'.png">预测掩膜</a>';
+ for(let j=0;j<=1;j++){
+  const im=el('im'+j);im.src=src;im.style.width=b.size/b.side*100+'%';im.style.top=-b.y/b.side*100+'%';im.style.left=-b.x/b.side*100+'%';
+  el('cap'+j).innerHTML=(j?name(a):'6.1 基线')+'　'+frac(j?q.hit:b.old,b.area);
+  const c=el('layer'+j);c.style.opacity=1;c.width=c.height=b.side;
+  const ctx=c.getContext('2d'),d=ctx.createImageData(b.side,b.side),pixels=new Uint32Array(d.data.buffer);
+  function paint(v,rgb){let co=new Uint32Array(new Uint8Array(rgb).buffer)[0];for(let k=0;k<v.length;k+=2)pixels.fill(co,v[k],v[k+1])}
+  paint(b.core,[255,168,75,150]);paint(b.before,[82,190,249,185]);if(j){paint(q.tp,[32,255,184,170]);if(el('fp').checked)paint(q.fp,[250,87,172,185])}
+  ctx.putImageData(d,0,0)
+ }
+}
+el('arm').onchange=()=>{const old=active[i];update();matrix();choose(old)};el('kind').onchange=()=>choose(null);el('budget').onchange=matrix;
+el('prev').onclick=()=>{i=(i-1+active.length)%active.length;draw()};el('next').onclick=()=>{i=(i+1)%active.length;draw()};el('pick').onchange=e=>{i=+e.target.value;draw()};el('fp').onchange=draw;
+for(let j=0;j<=1;j++)el('layer'+j).onclick=()=>{const a=el('layer0').style.opacity==='0'?1:0;el('layer0').style.opacity=el('layer1').style.opacity=a};
+update();matrix();choose(items.find(b=>b.id.endsWith('386')&&b.kind==='HE'&&b.idx===1));
+</script></html>

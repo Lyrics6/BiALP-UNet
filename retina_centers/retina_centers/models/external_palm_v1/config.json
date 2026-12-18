@@ -1,0 +1,37 @@
+{
+  "method_version": "external_palm_v1",
+  "recipe": "mixed408",
+  "weight_sha256": "3be1fed7f833626a467a1a62ba97e0450a15fef7e145b6393b082820dcfa7a6f",
+  "prior": {
+    "mean": [
+      0.9154501448477268,
+      0.10148024209225198
+    ],
+    "covariance": [
+      [
+        0.022500000000000003,
+        3.2212617938748265e-19
+      ],
+      [
+        3.6692364054471596e-19,
+        0.0225
+      ]
+    ],
+    "minimum_sigma_radius": 0.15,
+    "training_count": 408
+  },
+  "prior_strength": 0.0,
+  "training_protocol_sha256": "9d562a32b390ea4f36ddd9d7b61af8025d5bae09d8c7aa72278346a7d86df897",
+  "selection_sha256": "f1aa6faed2d188275548a6d621583c1c65cc6dc97c6a7bcd68f76b604225df7e",
+  "training_pool_counts": {
+    "IDRiD": 408,
+    "PALM": 399
+  },
+  "fine_tune_unique_sampled_counts": {
+    "IDRiD": 362,
+    "PALM": 350
+  },
+  "target": "External generalization candidate selected using deduplicated PALM Validation, not an improvement claim on IDRiD",
+  "source": "https://doi.org/10.6084/m9.figshare.21299148.v1",
+  "config_sha256_without_self": "27debb2557583686835af0c19b21e81949446120ffa7b53e1828c2d8b659f358"
+}

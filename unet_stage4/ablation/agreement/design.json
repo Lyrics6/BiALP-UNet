@@ -1,0 +1,20 @@
+{
+  "code": "479b1ed8bc05539bf91a3bce95540fb57b0c093cf57605e57d9b04f448d73c83",
+  "B": 0.7866590783596041,
+  "levels": [
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "caps": [
+    0.0001,
+    0.00025,
+    0.0005,
+    0.001
+  ],
+  "origin": "Exploratory after inspecting A/B. Require dark signal and specialist simultaneously. No independent A additions.",
+  "selection": "Develop 80 only. Maximize mean MA/HE recall with Dice >= baseline minus 0.002. If infeasible choose highest Dice. Transfer fixed choices to C unchanged."
+}

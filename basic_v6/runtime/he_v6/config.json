@@ -1,0 +1,45 @@
+{
+  "seed": 20261211,
+  "model_sha256": "c2a90a36ae912bf68c68287710943989cf21195f68bbc66853ecb5286566860b",
+  "detect_threshold": 0.775,
+  "canonical_detect_threshold": 0.75,
+  "protect_threshold": 0.675,
+  "thresholds_selected_on": "13 image-disjoint validation images from official segmentation TRAIN only; no original 27 test labels used",
+  "validation_detect": {
+    "threshold": 0.775,
+    "mean_dice": 0.2553887020886182,
+    "mean_recall": 0.38501547333811315,
+    "mean_precision": 0.2881396513945101,
+    "canonical_mean_dice": 0.23421193981223704,
+    "canonical_mean_recall": 0.243191859779063,
+    "v2_non_he_mask_retention": 0.9471784235754755,
+    "he_protection_coverage": 0.5399368365293499
+  },
+  "validation_canonical": {
+    "threshold": 0.75,
+    "mean_dice": 0.2530780010722703,
+    "mean_recall": 0.42053814837712894,
+    "mean_precision": 0.26489091135244647,
+    "canonical_mean_dice": 0.23449747934122023,
+    "canonical_mean_recall": 0.2701974418967739,
+    "v2_non_he_mask_retention": 0.9365481002237008,
+    "he_protection_coverage": 0.5777063038169284
+  },
+  "validation_protect": {
+    "threshold": 0.675,
+    "mean_dice": 0.23746997816407955,
+    "mean_recall": 0.5194576982260967,
+    "mean_precision": 0.21324725674666534,
+    "canonical_mean_dice": 0.23331915546707901,
+    "canonical_mean_recall": 0.3609575131225962,
+    "v2_non_he_mask_retention": 0.9009458282368941,
+    "he_protection_coverage": 0.6679319392686185
+  },
+  "protection_constraint": "Retain >=90% of V2 mask OUTSIDE dilated HE truth on validation if feasible; proxy, not true vessel recall",
+  "trained_supervision": "HE pixel masks, not normal-only PCA",
+  "native_max_side": 1280,
+  "feature_code_sha256": "040564c3bf8e75375a6c390784996d7644677e79f1cc604a2c5183a37aad4ff2",
+  "validation_HE_pixels": 56922,
+  "validation_HE_positive_images": 13,
+  "selector": "Same masks/metrics as original selector; cropped FOV and equivalent linear-time maxima"
+}

@@ -1,0 +1,61 @@
+{
+  "source": "26925c1c54e0fcaea57e19763861d8c2d0707d2c7f4badec67a7372b6a3b3440",
+  "code": "3d278b81ec44d5be0dfd8fb2975645a23bb8ecc6ddfa4fd8347851946de8d565",
+  "selection": {
+    "percentile": 90,
+    "cap": 0.0008179482869715835,
+    "aligned": 0.445445354710147,
+    "native": 0.44635360633255666,
+    "dice": 0.44589948052135175,
+    "tightened": 6,
+    "skipped": 2
+  },
+  "design": "Post-review sensitivity study. Pick the maximum two-grid development Dice over percentiles of predicted relative growth area.",
+  "scan": [
+    {
+      "percentile": 50,
+      "cap": 0.00014183317466029736,
+      "aligned": 0.4444379852953273,
+      "native": 0.44513927892973976,
+      "dice": 0.44478863211253356,
+      "tightened": 22,
+      "skipped": 18
+    },
+    {
+      "percentile": 75,
+      "cap": 0.0003528347412267396,
+      "aligned": 0.44484300094418894,
+      "native": 0.4456892526105962,
+      "dice": 0.44526612677739247,
+      "tightened": 12,
+      "skipped": 8
+    },
+    {
+      "percentile": 90,
+      "cap": 0.0008179482869715835,
+      "aligned": 0.445445354710147,
+      "native": 0.44635360633255666,
+      "dice": 0.44589948052135175,
+      "tightened": 6,
+      "skipped": 2
+    },
+    {
+      "percentile": 95,
+      "cap": 0.0013790829451348202,
+      "aligned": 0.44528967440854006,
+      "native": 0.44619511611003004,
+      "dice": 0.44574239525928505,
+      "tightened": 3,
+      "skipped": 1
+    },
+    {
+      "percentile": 100,
+      "cap": 0.004305382166558761,
+      "aligned": 0.44489823127426675,
+      "native": 0.44579832403905045,
+      "dice": 0.44534827765665863,
+      "tightened": 0,
+      "skipped": 0
+    }
+  ]
+}

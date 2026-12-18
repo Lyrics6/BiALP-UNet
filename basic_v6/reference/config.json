@@ -1,0 +1,35 @@
+{
+  "reference": "24_training.tif",
+  "reference_center_source": "manual approximate visual selection, not benchmark ground truth",
+  "reference_centers_xy": [
+    [
+      463.0,
+      286.0
+    ],
+    [
+      276.0,
+      293.0
+    ]
+  ],
+  "canvas_wh": [
+    1024,
+    762
+  ],
+  "canvas_policy": "union of transformed image corners; dataset-specific, freezes before group integration",
+  "count": 413,
+  "mean_error_before": 94.219431784065,
+  "mean_error_after": 4.2447937005731715,
+  "max_clipping": 0.11134259413334753,
+  "max_mapping_error": 1.797546735911271e-13,
+  "all_image_corners_inside_canvas": true,
+  "canvas_centers_xy": [
+    [
+      642.5871029836381,
+      372.5428296438884
+    ],
+    [
+      458.28681424446586,
+      379.44177093359
+    ]
+  ]
+}

@@ -1,0 +1,5486 @@
+{
+  "tight": {
+    "lesion_dev": {
+      "n": 80,
+      "positive": 80,
+      "counts": {
+        "tp": 80,
+        "fp": 80,
+        "fn": 80,
+        "field_fpr": 80,
+        "dice": 80,
+        "precision": 80,
+        "recall": 80,
+        "zero_hit": 80,
+        "MA_recall": 64,
+        "HE_recall": 63,
+        "EX_recall": 55,
+        "disc_fpr": 80,
+        "repair_fpr": 80,
+        "vessel_fpr": 80,
+        "rim_fpr": 80,
+        "vessel_recall": 63,
+        "SE_recall": 22,
+        "repair_recall": 45
+      },
+      "stats": {
+        "base": {
+          "tp": 652.425,
+          "fp": 817.8875,
+          "fn": 900.9,
+          "field_fpr": 0.004704594172488323,
+          "dice": 0.3252190308293915,
+          "precision": 0.36599981855320207,
+          "recall": 0.38780583868890856,
+          "zero_hit": 0.0875,
+          "MA_recall": 0.06751396847227914,
+          "HE_recall": 0.21932839863407771,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0018690387661814876,
+          "repair_fpr": 0.00036935152925825123,
+          "vessel_fpr": 0.00169453700243504,
+          "rim_fpr": 0.001455522430988254,
+          "vessel_recall": 0.14288616530422582,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0020217996152761468,
+          "misses": 7,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 658.0875,
+          "fp": 834.4125,
+          "fn": 895.2375,
+          "field_fpr": 0.004803487062888112,
+          "dice": 0.3377159409921324,
+          "precision": 0.3661712042550463,
+          "recall": 0.4209264109560764,
+          "zero_hit": 0.025,
+          "MA_recall": 0.16300464942628898,
+          "HE_recall": 0.2273340947845605,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0025612985993910555,
+          "repair_fpr": 0.0004164571318408363,
+          "vessel_fpr": 0.001798541539601698,
+          "rim_fpr": 0.0014828309859747136,
+          "vessel_recall": 0.14289729254984307,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0020217996152761468,
+          "misses": 2,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 453,
+          "extra_fp": 1322,
+          "extra_precision": 0.2552112676056338
+        },
+        "net": {
+          "tp": 678.775,
+          "fp": 834.4875,
+          "fn": 874.55,
+          "field_fpr": 0.004802314982931714,
+          "dice": 0.3783136990427605,
+          "precision": 0.3979865312034368,
+          "recall": 0.4819198100805176,
+          "zero_hit": 0.0,
+          "MA_recall": 0.22861339821922644,
+          "HE_recall": 0.31794873897038767,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0026947580122066443,
+          "repair_fpr": 0.0003780470712356746,
+          "vessel_fpr": 0.0017503521410866558,
+          "rim_fpr": 0.0014758820116756572,
+          "vessel_recall": 0.14935572153165186,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.002731019473432175,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 2108,
+          "extra_fp": 1328,
+          "extra_precision": 0.6135040745052387
+        },
+        "screen": {
+          "tp": 675.525,
+          "fp": 834.575,
+          "fn": 877.8,
+          "field_fpr": 0.004803034898977313,
+          "dice": 0.36585689031502877,
+          "precision": 0.3851801187252007,
+          "recall": 0.47478213913004597,
+          "zero_hit": 0.0125,
+          "MA_recall": 0.296937555175544,
+          "HE_recall": 0.2804623564366849,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.002201192711059223,
+          "repair_fpr": 0.00037619988503704665,
+          "vessel_fpr": 0.0017271209141716537,
+          "rim_fpr": 0.0014723624284695477,
+          "vessel_recall": 0.15086526319469679,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0026390835658934306,
+          "misses": 1,
+          "recovered": 6,
+          "lost": 0,
+          "extra_tp": 1848,
+          "extra_fp": 1335,
+          "extra_precision": 0.5805843543826579
+        },
+        "soft": {
+          "tp": 677.1625,
+          "fp": 834.7375,
+          "fn": 876.1625,
+          "field_fpr": 0.004804243628018123,
+          "dice": 0.37468856406453543,
+          "precision": 0.3922079793213476,
+          "recall": 0.49035358376534166,
+          "zero_hit": 0.0,
+          "MA_recall": 0.32559337495771257,
+          "HE_recall": 0.29160134975037894,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0022071423222455953,
+          "repair_fpr": 0.0003728025632104339,
+          "vessel_fpr": 0.0017296549571510222,
+          "rim_fpr": 0.0014710669832397661,
+          "vessel_recall": 0.14953586771263164,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0029750521127976898,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 1979,
+          "extra_fp": 1348,
+          "extra_precision": 0.5948301773369402
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 80,
+            "difference": 0.012496910162740784,
+            "lower": 0.0016659114358369333,
+            "upper": 0.025388198428281595,
+            "higher": 40,
+            "lower_count": 28,
+            "ties": 12
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.03312057226716783,
+            "lower": 0.016149344832344075,
+            "upper": 0.054353344836472056,
+            "higher": 51,
+            "lower_count": 0,
+            "ties": 29
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.0001713857018442247,
+            "lower": -0.012224401570642258,
+            "upper": 0.013593131836436446,
+            "higher": 29,
+            "lower_count": 39,
+            "ties": 12
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 9.889289039978742e-05,
+            "lower": 6.427721968090687e-05,
+            "upper": 0.00014151279554584868,
+            "higher": 66,
+            "lower_count": 0,
+            "ties": 14
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.09549068095400984,
+            "lower": 0.06793681861085521,
+            "upper": 0.12487620437517098,
+            "higher": 43,
+            "lower_count": 0,
+            "ties": 21
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.008005696150482806,
+            "lower": 0.002233310527580735,
+            "upper": 0.017675703719666012,
+            "higher": 18,
+            "lower_count": 0,
+            "ties": 45
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 1.1127245617256137e-05,
+            "lower": 0.0,
+            "upper": 3.338173685176841e-05,
+            "higher": 1,
+            "lower_count": 0,
+            "ties": 62
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 80,
+            "difference": 0.05309466821336893,
+            "lower": 0.029998638132911717,
+            "upper": 0.08181223419299076,
+            "higher": 65,
+            "lower_count": 10,
+            "ties": 5
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.09411397139160912,
+            "lower": 0.06263091793661214,
+            "upper": 0.13047742412312777,
+            "higher": 69,
+            "lower_count": 0,
+            "ties": 11
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.03198671265023472,
+            "lower": 0.007545427194935378,
+            "upper": 0.0610936513743636,
+            "higher": 52,
+            "lower_count": 23,
+            "ties": 5
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 9.77208104433901e-05,
+            "lower": 7.461085168374262e-05,
+            "upper": 0.0001219532684557789,
+            "higher": 70,
+            "lower_count": 0,
+            "ties": 10
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.16109942974694733,
+            "lower": 0.1278109164956923,
+            "upper": 0.1955183518196944,
+            "higher": 53,
+            "lower_count": 0,
+            "ties": 11
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.09862034033630991,
+            "lower": 0.06114907184635354,
+            "upper": 0.14217522878589997,
+            "higher": 50,
+            "lower_count": 0,
+            "ties": 13
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.006469556227426035,
+            "lower": 0.0027612926965169464,
+            "upper": 0.01088218792976181,
+            "higher": 11,
+            "lower_count": 0,
+            "ties": 52
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 80,
+            "difference": 0.040637859485637196,
+            "lower": 0.025042514306408463,
+            "upper": 0.05952382357469861,
+            "higher": 65,
+            "lower_count": 9,
+            "ties": 6
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.08697630044113742,
+            "lower": 0.05923265763083366,
+            "upper": 0.11863769418796924,
+            "higher": 68,
+            "lower_count": 0,
+            "ties": 12
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.019180300171998583,
+            "lower": 0.005976525166430748,
+            "upper": 0.03521270074615782,
+            "higher": 46,
+            "lower_count": 28,
+            "ties": 6
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 9.844072648898922e-05,
+            "lower": 7.89433755119099e-05,
+            "upper": 0.00011967138834437711,
+            "higher": 75,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.22942358670326488,
+            "lower": 0.1907826783727911,
+            "upper": 0.2695242256181565,
+            "higher": 57,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.06113395780260716,
+            "lower": 0.037974432470035645,
+            "upper": 0.08925164212581843,
+            "higher": 48,
+            "lower_count": 0,
+            "ties": 15
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.007979097890470969,
+            "lower": 0.0029367042024926685,
+            "upper": 0.01413563462136661,
+            "higher": 11,
+            "lower_count": 0,
+            "ties": 52
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 80,
+            "difference": 0.049469533235143845,
+            "lower": 0.029996081457869018,
+            "upper": 0.07308055933208807,
+            "higher": 66,
+            "lower_count": 8,
+            "ties": 6
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.10254774507643312,
+            "lower": 0.06953095121183125,
+            "upper": 0.1401011289669064,
+            "higher": 70,
+            "lower_count": 0,
+            "ties": 10
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.026208160768145538,
+            "lower": 0.008932823086001341,
+            "upper": 0.04705768964042562,
+            "higher": 52,
+            "lower_count": 22,
+            "ties": 6
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 9.96494555297997e-05,
+            "lower": 7.684219767713134e-05,
+            "upper": 0.0001252908352427584,
+            "higher": 74,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.2580794064854335,
+            "lower": 0.2113799637586439,
+            "upper": 0.30512827712551616,
+            "higher": 57,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.07227295111630119,
+            "lower": 0.045249771703107546,
+            "upper": 0.10400668836187284,
+            "higher": 48,
+            "lower_count": 0,
+            "ties": 15
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.0066497024084058495,
+            "lower": 0.0026217357455120627,
+            "upper": 0.011610712551034233,
+            "higher": 11,
+            "lower_count": 0,
+            "ties": 52
+          }
+        }
+      }
+    },
+    "lesion_confirm": {
+      "n": 40,
+      "positive": 40,
+      "counts": {
+        "tp": 40,
+        "fp": 40,
+        "fn": 40,
+        "field_fpr": 40,
+        "dice": 40,
+        "precision": 40,
+        "recall": 40,
+        "zero_hit": 40,
+        "MA_recall": 37,
+        "HE_recall": 31,
+        "EX_recall": 21,
+        "SE_recall": 29,
+        "disc_fpr": 40,
+        "repair_fpr": 40,
+        "vessel_fpr": 40,
+        "rim_fpr": 40,
+        "vessel_recall": 33,
+        "repair_recall": 28
+      },
+      "stats": {
+        "base": {
+          "tp": 510.9,
+          "fp": 916.175,
+          "fn": 735.275,
+          "field_fpr": 0.0038991633799086442,
+          "dice": 0.3827729340935167,
+          "precision": 0.4888886620497198,
+          "recall": 0.3818659371937192,
+          "zero_hit": 0.075,
+          "MA_recall": 0.06353643522015771,
+          "HE_recall": 0.1999531519545781,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340232631763885,
+          "disc_fpr": 0.0007496656077077034,
+          "repair_fpr": 0.0005619529415478541,
+          "vessel_fpr": 0.001671705152497986,
+          "rim_fpr": 0.010301325664267327,
+          "vessel_recall": 0.06941642898268957,
+          "repair_recall": 0.0010351966873706005,
+          "misses": 3,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 518.375,
+          "fp": 940.325,
+          "fn": 727.8,
+          "field_fpr": 0.004043528904951928,
+          "dice": 0.3922241515941215,
+          "precision": 0.4740229370725052,
+          "recall": 0.4043631558298733,
+          "zero_hit": 0.025,
+          "MA_recall": 0.16209077289854204,
+          "HE_recall": 0.20209486904328278,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340232631763885,
+          "disc_fpr": 0.0019526208608682788,
+          "repair_fpr": 0.0006668244998083493,
+          "vessel_fpr": 0.001963889794484768,
+          "rim_fpr": 0.010313742488625053,
+          "vessel_recall": 0.07133109806153776,
+          "repair_recall": 0.0015527950310559005,
+          "misses": 1,
+          "recovered": 2,
+          "lost": 0,
+          "extra_tp": 299,
+          "extra_fp": 966,
+          "extra_precision": 0.23636363636363636
+        },
+        "net": {
+          "tp": 536.575,
+          "fp": 931.975,
+          "fn": 709.6,
+          "field_fpr": 0.003990777048231567,
+          "dice": 0.41713573129031056,
+          "precision": 0.503512708057749,
+          "recall": 0.4297412711448329,
+          "zero_hit": 0.0,
+          "MA_recall": 0.21260817465777437,
+          "HE_recall": 0.2421794636733976,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340681431225326,
+          "disc_fpr": 0.0015793404795930173,
+          "repair_fpr": 0.0005746156816928556,
+          "vessel_fpr": 0.0017518443054057545,
+          "rim_fpr": 0.010302576852896525,
+          "vessel_recall": 0.08098590587970658,
+          "repair_recall": 0.0052092576160899145,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 1027,
+          "extra_fp": 632,
+          "extra_precision": 0.6190476190476191
+        },
+        "screen": {
+          "tp": 537.875,
+          "fp": 936.25,
+          "fn": 708.3,
+          "field_fpr": 0.004017144483660421,
+          "dice": 0.4238687630814155,
+          "precision": 0.4984083796234374,
+          "recall": 0.44554577958783553,
+          "zero_hit": 0.0,
+          "MA_recall": 0.2935017497294367,
+          "HE_recall": 0.2396100920172134,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340681431225326,
+          "disc_fpr": 0.0012850973706232949,
+          "repair_fpr": 0.0005796320699990355,
+          "vessel_fpr": 0.001737160847084972,
+          "rim_fpr": 0.010305683397122501,
+          "vessel_recall": 0.08127176206775001,
+          "repair_recall": 0.0051174455289362125,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 1079,
+          "extra_fp": 803,
+          "extra_precision": 0.573326248671626
+        },
+        "soft": {
+          "tp": 539.45,
+          "fp": 938.0,
+          "fn": 706.725,
+          "field_fpr": 0.004029001550684244,
+          "dice": 0.4284225702259187,
+          "precision": 0.49970630462414534,
+          "recall": 0.45309640224471937,
+          "zero_hit": 0.0,
+          "MA_recall": 0.3173318976373504,
+          "HE_recall": 0.2385063312155942,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340681431225326,
+          "disc_fpr": 0.0012967692292173902,
+          "repair_fpr": 0.0005771648835784296,
+          "vessel_fpr": 0.001737000654952188,
+          "rim_fpr": 0.010306934585751697,
+          "vessel_recall": 0.08461561279966046,
+          "repair_recall": 0.0033459035788228333,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 1142,
+          "extra_fp": 873,
+          "extra_precision": 0.5667493796526054
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 40,
+            "difference": 0.009451217500604816,
+            "lower": -0.0037095401085346373,
+            "upper": 0.024698193158765012,
+            "higher": 26,
+            "lower_count": 10,
+            "ties": 4
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.022497218636154125,
+            "lower": 0.009725245569578463,
+            "upper": 0.03977222647100397,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 9
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.014865724977214546,
+            "lower": -0.035799089855663824,
+            "upper": 0.0037663470250938825,
+            "higher": 11,
+            "lower_count": 25,
+            "ties": 4
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.00014436552504328324,
+            "lower": 8.480989636273284e-05,
+            "upper": 0.00022733789436838164,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.09855433767838431,
+            "lower": 0.06934631957700883,
+            "upper": 0.13035046442264817,
+            "higher": 30,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.0021417170887046673,
+            "lower": 0.0006006238057772283,
+            "upper": 0.00405638663090161,
+            "higher": 7,
+            "lower_count": 0,
+            "ties": 24
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.0019146690788481831,
+            "lower": 0.0,
+            "upper": 0.004839439167797376,
+            "higher": 2,
+            "lower_count": 0,
+            "ties": 31
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 40,
+            "difference": 0.0343627971967939,
+            "lower": 0.01601271152548603,
+            "upper": 0.05664447647372777,
+            "higher": 34,
+            "lower_count": 6,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.047875333951113784,
+            "lower": 0.027963443971140565,
+            "upper": 0.07304329921510286,
+            "higher": 34,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "precision": {
+            "n": 40,
+            "difference": 0.014624046008029173,
+            "lower": -0.007448062621517898,
+            "upper": 0.03767957640307873,
+            "higher": 23,
+            "lower_count": 17,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 9.161366832292316e-05,
+            "lower": 5.2086399631622014e-05,
+            "upper": 0.00014281822601463663,
+            "higher": 38,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.14907173943761665,
+            "lower": 0.11383481138741297,
+            "upper": 0.18576318625834673,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.042226311718819486,
+            "lower": 0.02400401107933486,
+            "upper": 0.06239649676603361,
+            "higher": 20,
+            "lower_count": 0,
+            "ties": 11
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.011569476897017,
+            "lower": 0.002662513548910651,
+            "upper": 0.026336820620235003,
+            "higher": 9,
+            "lower_count": 0,
+            "ties": 24
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 40,
+            "difference": 0.041095828987898854,
+            "lower": 0.018304650140529653,
+            "upper": 0.06996614985961254,
+            "higher": 34,
+            "lower_count": 6,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.06367984239411636,
+            "lower": 0.03308000170655262,
+            "upper": 0.10312454252623736,
+            "higher": 34,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "precision": {
+            "n": 40,
+            "difference": 0.009519717573717666,
+            "lower": -0.012719503226274591,
+            "upper": 0.03417744956831163,
+            "higher": 19,
+            "lower_count": 21,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.00011798110375177682,
+            "lower": 8.458486182786418e-05,
+            "upper": 0.0001590282801658796,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.22996531450927898,
+            "lower": 0.18071860499221462,
+            "upper": 0.280551032303544,
+            "higher": 33,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.039656940062635274,
+            "lower": 0.020051793604885605,
+            "upper": 0.06633348100761183,
+            "higher": 21,
+            "lower_count": 0,
+            "ties": 10
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.011855333085060432,
+            "lower": 0.0022733900686656592,
+            "upper": 0.02728478032815719,
+            "higher": 7,
+            "lower_count": 0,
+            "ties": 26
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 40,
+            "difference": 0.04564963613240204,
+            "lower": 0.02099368728270826,
+            "upper": 0.07727558253794024,
+            "higher": 35,
+            "lower_count": 4,
+            "ties": 1
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.07123046505100021,
+            "lower": 0.0384546848836234,
+            "upper": 0.11381153617080646,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "precision": {
+            "n": 40,
+            "difference": 0.010817642574425482,
+            "lower": -0.013194766132433502,
+            "upper": 0.0371928739508133,
+            "higher": 20,
+            "lower_count": 19,
+            "ties": 1
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.00012983817077560043,
+            "lower": 8.873111956923083e-05,
+            "upper": 0.00018334941685748041,
+            "higher": 39,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.2537954624171927,
+            "lower": 0.20017816328050028,
+            "upper": 0.31031509160710485,
+            "higher": 34,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.03855317926101607,
+            "lower": 0.020409851352364172,
+            "upper": 0.062005326598804957,
+            "higher": 20,
+            "lower_count": 0,
+            "ties": 11
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.015199183816970866,
+            "lower": 0.004272050955893064,
+            "upper": 0.03095468553731496,
+            "higher": 8,
+            "lower_count": 0,
+            "ties": 25
+          }
+        }
+      }
+    },
+    "fresh": {
+      "n": 44,
+      "positive": 44,
+      "counts": {
+        "tp": 44,
+        "fp": 44,
+        "fn": 44,
+        "field_fpr": 44,
+        "dice": 44,
+        "precision": 44,
+        "recall": 44,
+        "zero_hit": 44,
+        "MA_recall": 38,
+        "HE_recall": 33,
+        "SE_recall": 21,
+        "disc_fpr": 44,
+        "repair_fpr": 44,
+        "vessel_fpr": 44,
+        "rim_fpr": 44,
+        "vessel_recall": 33,
+        "repair_recall": 26,
+        "EX_recall": 20
+      },
+      "stats": {
+        "base": {
+          "tp": 325.70454545454544,
+          "fp": 338.3181818181818,
+          "fn": 472.90909090909093,
+          "field_fpr": 0.0019424986143955247,
+          "dice": 0.3174704779041584,
+          "precision": 0.41093807087633094,
+          "recall": 0.33516605754186635,
+          "zero_hit": 0.11363636363636363,
+          "MA_recall": 0.09725032341144713,
+          "HE_recall": 0.21384242346509943,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.0025432397380185084,
+          "repair_fpr": 0.0001252471145951471,
+          "vessel_fpr": 0.0007774098581090321,
+          "rim_fpr": 0.0005944888522834668,
+          "vessel_recall": 0.032919314528556454,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 5,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 335.04545454545456,
+          "fp": 362.4318181818182,
+          "fn": 463.5681818181818,
+          "field_fpr": 0.002090848591971388,
+          "dice": 0.33286189822738926,
+          "precision": 0.39763216977219695,
+          "recall": 0.378247118399036,
+          "zero_hit": 0.0,
+          "MA_recall": 0.21450738745750164,
+          "HE_recall": 0.2237867742304826,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.004356108689076306,
+          "repair_fpr": 0.00018336231437954975,
+          "vessel_fpr": 0.001023805938335958,
+          "rim_fpr": 0.0006182719650955432,
+          "vessel_recall": 0.03333442453270755,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 411,
+          "extra_fp": 1061,
+          "extra_precision": 0.27921195652173914
+        },
+        "net": {
+          "tp": 347.8636363636364,
+          "fp": 354.20454545454544,
+          "fn": 450.75,
+          "field_fpr": 0.0020394856888562856,
+          "dice": 0.3660048351206402,
+          "precision": 0.4423398124409861,
+          "recall": 0.40327696610406893,
+          "zero_hit": 0.0,
+          "MA_recall": 0.259394331593852,
+          "HE_recall": 0.2785809009325936,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.003308351630307797,
+          "repair_fpr": 0.00012796633841989858,
+          "vessel_fpr": 0.0008022708797673779,
+          "rim_fpr": 0.0005975411317257544,
+          "vessel_recall": 0.043610925393237486,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 975,
+          "extra_fp": 699,
+          "extra_precision": 0.5824372759856631
+        },
+        "screen": {
+          "tp": 352.09090909090907,
+          "fp": 356.29545454545456,
+          "fn": 446.52272727272725,
+          "field_fpr": 0.002051817746531631,
+          "dice": 0.3784944838674587,
+          "precision": 0.44205533164513916,
+          "recall": 0.43553353108438536,
+          "zero_hit": 0.0,
+          "MA_recall": 0.3462884390596924,
+          "HE_recall": 0.26745235073962564,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.0028614099726348955,
+          "repair_fpr": 0.0001252471145951471,
+          "vessel_fpr": 0.00079771353842422,
+          "rim_fpr": 0.0005959208523292908,
+          "vessel_recall": 0.0491831705505799,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 1161,
+          "extra_fp": 791,
+          "extra_precision": 0.5947745901639344
+        },
+        "soft": {
+          "tp": 354.15909090909093,
+          "fp": 359.27272727272725,
+          "fn": 444.45454545454544,
+          "field_fpr": 0.002070807766755962,
+          "dice": 0.38119529934902835,
+          "precision": 0.43658984732810013,
+          "recall": 0.44127194554854227,
+          "zero_hit": 0.0,
+          "MA_recall": 0.37057617757036776,
+          "HE_recall": 0.2770187509157585,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.0028113749713987515,
+          "repair_fpr": 0.0001252471145951471,
+          "vessel_fpr": 0.0008012536736633956,
+          "rim_fpr": 0.0005959208523292908,
+          "vessel_recall": 0.04892516235380609,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 1252,
+          "extra_fp": 922,
+          "extra_precision": 0.5758969641214351
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 44,
+            "difference": 0.015391420323230827,
+            "lower": -0.00014997637899870602,
+            "upper": 0.030964349468625932,
+            "higher": 23,
+            "lower_count": 20,
+            "ties": 1
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.043081060857169624,
+            "lower": 0.019884096561090234,
+            "upper": 0.07842587349088113,
+            "higher": 34,
+            "lower_count": 0,
+            "ties": 10
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.013305901104134066,
+            "lower": -0.038513914637603223,
+            "upper": 0.007805770556468684,
+            "higher": 15,
+            "lower_count": 28,
+            "ties": 1
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.00014834997757586296,
+            "lower": 0.00010091536366234792,
+            "upper": 0.00020442962788716937,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.11725706404605456,
+            "lower": 0.07414782710026332,
+            "upper": 0.16957292963565707,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.009944350765383202,
+            "lower": 0.001656629722871918,
+            "upper": 0.02301041070783465,
+            "higher": 11,
+            "lower_count": 0,
+            "ties": 22
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.00041511000415110004,
+            "lower": 0.0,
+            "upper": 0.0012453300124533001,
+            "higher": 1,
+            "lower_count": 0,
+            "ties": 32
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 44,
+            "difference": 0.048534357216481853,
+            "lower": 0.02790822171641923,
+            "upper": 0.07240802136468226,
+            "higher": 38,
+            "lower_count": 6,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.06811090856220263,
+            "lower": 0.04569135157269224,
+            "upper": 0.09351791154816576,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "precision": {
+            "n": 44,
+            "difference": 0.0314017415646551,
+            "lower": 0.005450553686047869,
+            "upper": 0.06254694652408371,
+            "higher": 28,
+            "lower_count": 16,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 9.69870744607609e-05,
+            "lower": 6.001314726660948e-05,
+            "upper": 0.00014220000907022129,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.16214400818240488,
+            "lower": 0.1266257698569782,
+            "upper": 0.19990841087757638,
+            "higher": 34,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.06473847746749416,
+            "lower": 0.03366533978803585,
+            "upper": 0.10655131236617085,
+            "higher": 25,
+            "lower_count": 0,
+            "ties": 8
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.01069161086468104,
+            "lower": 0.0011296527203374933,
+            "upper": 0.023331045456049363,
+            "higher": 6,
+            "lower_count": 0,
+            "ties": 27
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 44,
+            "difference": 0.06102400596330031,
+            "lower": 0.037932331221656575,
+            "upper": 0.08659903132980093,
+            "higher": 40,
+            "lower_count": 4,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.10036747354251895,
+            "lower": 0.0625251201351293,
+            "upper": 0.14859055378779404,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 44,
+            "difference": 0.03111726076880821,
+            "lower": 0.008922988717213943,
+            "upper": 0.057968390464855586,
+            "higher": 26,
+            "lower_count": 18,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.00010931913213610601,
+            "lower": 8.378973332637909e-05,
+            "upper": 0.00013636027874447328,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.2490381156482453,
+            "lower": 0.1976489838158883,
+            "upper": 0.3050215681372507,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.05360992727452622,
+            "lower": 0.03065724167979584,
+            "upper": 0.08080660941351085,
+            "higher": 26,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.016263856022023442,
+            "lower": 0.004587488188958439,
+            "upper": 0.030694171273848495,
+            "higher": 9,
+            "lower_count": 0,
+            "ties": 24
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 44,
+            "difference": 0.06372482144486998,
+            "lower": 0.038920913894010756,
+            "upper": 0.09171447527543798,
+            "higher": 39,
+            "lower_count": 5,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.10610588800667592,
+            "lower": 0.06654347463927704,
+            "upper": 0.1555786531546374,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 44,
+            "difference": 0.02565177645176915,
+            "lower": 0.003060362303486665,
+            "upper": 0.052225023914050955,
+            "higher": 24,
+            "lower_count": 20,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.00012830915236043724,
+            "lower": 9.390186944333172e-05,
+            "upper": 0.00016545801293231158,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.2733258541589207,
+            "lower": 0.21580975427283122,
+            "upper": 0.3351201600758017,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.06317632745065906,
+            "lower": 0.03266780101006053,
+            "upper": 0.09960107412948488,
+            "higher": 24,
+            "lower_count": 0,
+            "ties": 9
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.016005847825249636,
+            "lower": 0.0045994627370980245,
+            "upper": 0.02967814513321569,
+            "higher": 7,
+            "lower_count": 0,
+            "ties": 26
+          }
+        }
+      }
+    },
+    "round_holdout": {
+      "n": 32,
+      "positive": 0,
+      "counts": {
+        "tp": 32,
+        "fp": 32,
+        "fn": 32,
+        "field_fpr": 32,
+        "disc_fpr": 32,
+        "repair_fpr": 32,
+        "vessel_fpr": 32,
+        "rim_fpr": 32
+      },
+      "stats": {
+        "base": {
+          "tp": 0.0,
+          "fp": 1137.375,
+          "fn": 0.0,
+          "field_fpr": 0.006290567809714114,
+          "disc_fpr": 0.0005156765676567656,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.0011494266371459667,
+          "rim_fpr": 0.0006436875508926366
+        },
+        "ring": {
+          "tp": 0.0,
+          "fp": 1165.34375,
+          "fn": 0.0,
+          "field_fpr": 0.006445499744273811,
+          "disc_fpr": 0.0014951406020183018,
+          "repair_fpr": 0.001205549152401852,
+          "vessel_fpr": 0.0012158686624019154,
+          "rim_fpr": 0.0006613325687829807,
+          "extra_tp": 0,
+          "extra_fp": 895,
+          "extra_precision": 0.0
+        },
+        "net": {
+          "tp": 0.0,
+          "fp": 1145.40625,
+          "fn": 0.0,
+          "field_fpr": 0.00633913201225194,
+          "disc_fpr": 0.0009180827752402703,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.0011517405949393765,
+          "rim_fpr": 0.0006757985282885378,
+          "extra_tp": 0,
+          "extra_fp": 257,
+          "extra_precision": 0.0
+        },
+        "screen": {
+          "tp": 0.0,
+          "fp": 1150.8125,
+          "fn": 0.0,
+          "field_fpr": 0.006368655703424387,
+          "disc_fpr": 0.0008314562372142589,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.001158207998119636,
+          "rim_fpr": 0.000662205661824858,
+          "extra_tp": 0,
+          "extra_fp": 430,
+          "extra_precision": 0.0
+        },
+        "soft": {
+          "tp": 0.0,
+          "fp": 1150.84375,
+          "fn": 0.0,
+          "field_fpr": 0.006368304456468663,
+          "disc_fpr": 0.000863008567098605,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.0011620833118268122,
+          "rim_fpr": 0.0006619391505681509,
+          "extra_tp": 0,
+          "extra_fp": 431,
+          "extra_precision": 0.0
+        }
+      },
+      "paired": {
+        "ring": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.00015493193455969745,
+            "lower": 0.00010734746415136722,
+            "upper": 0.00020617152807648627,
+            "higher": 30,
+            "lower_count": 0,
+            "ties": 2
+          }
+        },
+        "net": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 4.856420253782679e-05,
+            "lower": 2.227725107119728e-05,
+            "upper": 8.582072051789612e-05,
+            "higher": 22,
+            "lower_count": 0,
+            "ties": 10
+          }
+        },
+        "screen": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 7.808789371027347e-05,
+            "lower": 4.6820852404531294e-05,
+            "upper": 0.00012017102899639049,
+            "higher": 27,
+            "lower_count": 0,
+            "ties": 5
+          }
+        },
+        "soft": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 7.773664675454954e-05,
+            "lower": 5.0706710367185775e-05,
+            "upper": 0.00011313788427274205,
+            "higher": 28,
+            "lower_count": 0,
+            "ties": 4
+          }
+        }
+      }
+    }
+  },
+  "matched": {
+    "lesion_dev": {
+      "n": 80,
+      "positive": 80,
+      "counts": {
+        "tp": 80,
+        "fp": 80,
+        "fn": 80,
+        "field_fpr": 80,
+        "dice": 80,
+        "precision": 80,
+        "recall": 80,
+        "zero_hit": 80,
+        "MA_recall": 64,
+        "HE_recall": 63,
+        "EX_recall": 55,
+        "disc_fpr": 80,
+        "repair_fpr": 80,
+        "vessel_fpr": 80,
+        "rim_fpr": 80,
+        "vessel_recall": 63,
+        "SE_recall": 22,
+        "repair_recall": 45
+      },
+      "stats": {
+        "base": {
+          "tp": 652.425,
+          "fp": 817.8875,
+          "fn": 900.9,
+          "field_fpr": 0.004704594172488323,
+          "dice": 0.3252190308293915,
+          "precision": 0.36599981855320207,
+          "recall": 0.38780583868890856,
+          "zero_hit": 0.0875,
+          "MA_recall": 0.06751396847227914,
+          "HE_recall": 0.21932839863407771,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0018690387661814876,
+          "repair_fpr": 0.00036935152925825123,
+          "vessel_fpr": 0.00169453700243504,
+          "rim_fpr": 0.001455522430988254,
+          "vessel_recall": 0.14288616530422582,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0020217996152761468,
+          "misses": 7,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 664.4625,
+          "fp": 899.95,
+          "fn": 888.8625,
+          "field_fpr": 0.005197558966822445,
+          "dice": 0.32887130935091446,
+          "precision": 0.33937240418244913,
+          "recall": 0.4431461833911605,
+          "zero_hit": 0.0125,
+          "MA_recall": 0.2642450664381252,
+          "HE_recall": 0.23560892605468514,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0040288388829309105,
+          "repair_fpr": 0.0008312042855548955,
+          "vessel_fpr": 0.0024024858982804056,
+          "rim_fpr": 0.0015716182780935617,
+          "vessel_recall": 0.14795983082226094,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.008281913317576113,
+          "misses": 1,
+          "recovered": 6,
+          "lost": 0,
+          "extra_tp": 963,
+          "extra_fp": 6565,
+          "extra_precision": 0.12792242295430392
+        },
+        "net": {
+          "tp": 705.85,
+          "fp": 902.275,
+          "fn": 847.475,
+          "field_fpr": 0.005195595165951665,
+          "dice": 0.38126065489452726,
+          "precision": 0.37676806404608454,
+          "recall": 0.5319674369673031,
+          "zero_hit": 0.0,
+          "MA_recall": 0.3297151191621468,
+          "HE_recall": 0.3853948565906572,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.005174323470870307,
+          "repair_fpr": 0.0005350438926371042,
+          "vessel_fpr": 0.0023897379123279127,
+          "rim_fpr": 0.0015377065674472036,
+          "vessel_recall": 0.17643804642049754,
+          "SE_recall": 0.5683288301668571,
+          "repair_recall": 0.01641710150864579,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 4274,
+          "extra_fp": 6751,
+          "extra_precision": 0.3876643990929705
+        },
+        "screen": {
+          "tp": 694.4625,
+          "fp": 901.975,
+          "fn": 858.8625,
+          "field_fpr": 0.005200183989669371,
+          "dice": 0.36350064316549685,
+          "precision": 0.3580476078608827,
+          "recall": 0.5166714298911911,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4823942018335789,
+          "HE_recall": 0.31253901605056766,
+          "EX_recall": 0.6996597743070787,
+          "disc_fpr": 0.00327464496065897,
+          "repair_fpr": 0.00047860640300987874,
+          "vessel_fpr": 0.001950634394216634,
+          "rim_fpr": 0.00154399722094323,
+          "vessel_recall": 0.16864204303731453,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.012044584968097988,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 3363,
+          "extra_fp": 6727,
+          "extra_precision": 0.33330029732408323
+        },
+        "soft": {
+          "tp": 707.65,
+          "fp": 900.3625,
+          "fn": 845.675,
+          "field_fpr": 0.005189833878433611,
+          "dice": 0.38143854634794094,
+          "precision": 0.371093786317382,
+          "recall": 0.5489299893381906,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4633946505015232,
+          "HE_recall": 0.37987510669306623,
+          "EX_recall": 0.6996597743070787,
+          "disc_fpr": 0.004114653173407527,
+          "repair_fpr": 0.00048391712074557553,
+          "vessel_fpr": 0.001993679072152256,
+          "rim_fpr": 0.0015425022549807013,
+          "vessel_recall": 0.17160078949371874,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.009388219456321125,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 4418,
+          "extra_fp": 6598,
+          "extra_precision": 0.4010530137981118
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 80,
+            "difference": 0.0036522785215228983,
+            "lower": -0.008835280810465758,
+            "upper": 0.014409350298005288,
+            "higher": 45,
+            "lower_count": 32,
+            "ties": 3
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.05534034470225202,
+            "lower": 0.033981935983872974,
+            "upper": 0.08109572690203182,
+            "higher": 68,
+            "lower_count": 0,
+            "ties": 12
+          },
+          "precision": {
+            "n": 80,
+            "difference": -0.026627414370752965,
+            "lower": -0.04531252806430377,
+            "upper": -0.010743941586968153,
+            "higher": 26,
+            "lower_count": 51,
+            "ties": 3
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.000492964794334122,
+            "lower": 0.00033055823836781453,
+            "upper": 0.0006970812564829218,
+            "higher": 77,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.19673109796584604,
+            "lower": 0.155859760367589,
+            "upper": 0.2437354765988617,
+            "higher": 58,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.016280527420607458,
+            "lower": 0.008096458675673197,
+            "upper": 0.027235107048241444,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 28
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.005073665518035153,
+            "lower": 0.0007556624655477881,
+            "upper": 0.012453329701257105,
+            "higher": 8,
+            "lower_count": 0,
+            "ties": 55
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 80,
+            "difference": 0.0560416240651357,
+            "lower": 0.03355510224747249,
+            "upper": 0.08238103593412634,
+            "higher": 58,
+            "lower_count": 19,
+            "ties": 3
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.14416159827839453,
+            "lower": 0.10343590265315428,
+            "upper": 0.19070691231527945,
+            "higher": 71,
+            "lower_count": 0,
+            "ties": 9
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.010768245492882524,
+            "lower": -0.015025893334291506,
+            "upper": 0.03533057988647573,
+            "higher": 43,
+            "lower_count": 34,
+            "ties": 3
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.0004910009934633412,
+            "lower": 0.0003720310068092436,
+            "upper": 0.0006277100691093613,
+            "higher": 77,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.26220115068986766,
+            "lower": 0.2192997752975745,
+            "upper": 0.30538615097511107,
+            "higher": 57,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.16606645795657948,
+            "lower": 0.11463290715251753,
+            "upper": 0.22261604505006843,
+            "higher": 55,
+            "lower_count": 0,
+            "ties": 8
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.03355188111627176,
+            "lower": 0.01889053433407378,
+            "upper": 0.05073280443157215,
+            "higher": 24,
+            "lower_count": 0,
+            "ties": 39
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 80,
+            "difference": 0.03828161233610524,
+            "lower": 0.022217518738228983,
+            "upper": 0.0555544849055768,
+            "higher": 62,
+            "lower_count": 18,
+            "ties": 0
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.12886559120228241,
+            "lower": 0.0922867359038793,
+            "upper": 0.1699327604961154,
+            "higher": 77,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 80,
+            "difference": -0.007952210692319375,
+            "lower": -0.026789826334754612,
+            "upper": 0.009031700110623462,
+            "higher": 36,
+            "lower_count": 44,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.0004955898171810479,
+            "lower": 0.0004093318982740495,
+            "upper": 0.0005924672443170302,
+            "higher": 80,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.41488023336129976,
+            "lower": 0.36028940291591866,
+            "upper": 0.4719863366803492,
+            "higher": 62,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.09321061741648994,
+            "lower": 0.06354239636347472,
+            "upper": 0.1274002980107836,
+            "higher": 58,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.025755877733088732,
+            "lower": 0.013523059934929263,
+            "upper": 0.04003230567283576,
+            "higher": 23,
+            "lower_count": 0,
+            "ties": 40
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 80,
+            "difference": 0.056219515518549354,
+            "lower": 0.03551275845300589,
+            "upper": 0.0789339093582158,
+            "higher": 63,
+            "lower_count": 16,
+            "ties": 1
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.16112415064928207,
+            "lower": 0.11728252203770108,
+            "upper": 0.20917866891364595,
+            "higher": 76,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.005093967764179963,
+            "lower": -0.01763176518602538,
+            "upper": 0.026303972534996677,
+            "higher": 42,
+            "lower_count": 37,
+            "ties": 1
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.00048523970594528746,
+            "lower": 0.0003993494536747362,
+            "upper": 0.0005786656269242854,
+            "higher": 79,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.3958806820292441,
+            "lower": 0.34029035189386764,
+            "upper": 0.4535911127429409,
+            "higher": 62,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.16054670805898852,
+            "lower": 0.11249254436583121,
+            "upper": 0.212747610120029,
+            "higher": 58,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.028714624189492943,
+            "lower": 0.01569867943057091,
+            "upper": 0.043812768488241574,
+            "higher": 25,
+            "lower_count": 0,
+            "ties": 38
+          }
+        }
+      }
+    },
+    "lesion_confirm": {
+      "n": 40,
+      "positive": 40,
+      "counts": {
+        "tp": 40,
+        "fp": 40,
+        "fn": 40,
+        "field_fpr": 40,
+        "dice": 40,
+        "precision": 40,
+        "recall": 40,
+        "zero_hit": 40,
+        "MA_recall": 37,
+        "HE_recall": 31,
+        "EX_recall": 21,
+        "SE_recall": 29,
+        "disc_fpr": 40,
+        "repair_fpr": 40,
+        "vessel_fpr": 40,
+        "rim_fpr": 40,
+        "vessel_recall": 33,
+        "repair_recall": 28
+      },
+      "stats": {
+        "base": {
+          "tp": 510.9,
+          "fp": 916.175,
+          "fn": 735.275,
+          "field_fpr": 0.0038991633799086442,
+          "dice": 0.3827729340935167,
+          "precision": 0.4888886620497198,
+          "recall": 0.3818659371937192,
+          "zero_hit": 0.075,
+          "MA_recall": 0.06353643522015771,
+          "HE_recall": 0.1999531519545781,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340232631763885,
+          "disc_fpr": 0.0007496656077077034,
+          "repair_fpr": 0.0005619529415478541,
+          "vessel_fpr": 0.001671705152497986,
+          "rim_fpr": 0.010301325664267327,
+          "vessel_recall": 0.06941642898268957,
+          "repair_recall": 0.0010351966873706005,
+          "misses": 3,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 526.9,
+          "fp": 1025.475,
+          "fn": 719.275,
+          "field_fpr": 0.004557608706095392,
+          "dice": 0.37929074382516664,
+          "precision": 0.41739725497283847,
+          "recall": 0.4266971488230342,
+          "zero_hit": 0.0,
+          "MA_recall": 0.2533190639180831,
+          "HE_recall": 0.2117620003381744,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340531831404846,
+          "disc_fpr": 0.0044175705551692075,
+          "repair_fpr": 0.0020545168483501065,
+          "vessel_fpr": 0.003598816467892048,
+          "rim_fpr": 0.010358319391787359,
+          "vessel_recall": 0.08727376746084131,
+          "repair_recall": 0.014492753623188404,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 640,
+          "extra_fp": 4372,
+          "extra_precision": 0.12769353551476456
+        },
+        "net": {
+          "tp": 562.85,
+          "fp": 977.775,
+          "fn": 683.325,
+          "field_fpr": 0.00425652114809285,
+          "dice": 0.4325500588797224,
+          "precision": 0.48256895963539026,
+          "recall": 0.47121346048843965,
+          "zero_hit": 0.0,
+          "MA_recall": 0.33075498910967216,
+          "HE_recall": 0.3174824297657872,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340831031045806,
+          "disc_fpr": 0.004014393468875306,
+          "repair_fpr": 0.0006041590075301201,
+          "vessel_fpr": 0.0021290372826137855,
+          "rim_fpr": 0.01030843934077758,
+          "vessel_recall": 0.11288590944331596,
+          "repair_recall": 0.01957322784186138,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 2078,
+          "extra_fp": 2464,
+          "extra_precision": 0.4575077058564509
+        },
+        "screen": {
+          "tp": 558.25,
+          "fp": 999.85,
+          "fn": 687.925,
+          "field_fpr": 0.004393750123031374,
+          "dice": 0.4224731280923601,
+          "precision": 0.4494485687215032,
+          "recall": 0.4866872002978676,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4930494183172836,
+          "HE_recall": 0.27044970171496313,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340980630866287,
+          "disc_fpr": 0.0024350445552993047,
+          "repair_fpr": 0.0006890099970679358,
+          "vessel_fpr": 0.0019749570970634964,
+          "rim_fpr": 0.010335702781417266,
+          "vessel_recall": 0.14198648953195203,
+          "repair_recall": 0.04194425958789313,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 1894,
+          "extra_fp": 3347,
+          "extra_precision": 0.3613814157603511
+        },
+        "soft": {
+          "tp": 569.55,
+          "fp": 997.825,
+          "fn": 676.625,
+          "field_fpr": 0.004380636902668575,
+          "dice": 0.4321461556405285,
+          "precision": 0.4614394095578923,
+          "recall": 0.49216090029689213,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4653781518830604,
+          "HE_recall": 0.30874105904081023,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5341130230686767,
+          "disc_fpr": 0.0033862462858710515,
+          "repair_fpr": 0.0006345336729899475,
+          "vessel_fpr": 0.0020373006430996856,
+          "rim_fpr": 0.010322014054475035,
+          "vessel_recall": 0.14445028959945128,
+          "repair_recall": 0.040810472739820566,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 2346,
+          "extra_fp": 3266,
+          "extra_precision": 0.4180327868852459
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 40,
+            "difference": -0.0034821902683500375,
+            "lower": -0.02338275095083322,
+            "upper": 0.017231840724712007,
+            "higher": 18,
+            "lower_count": 22,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.04483121162931505,
+            "lower": 0.023334578372829484,
+            "upper": 0.0729590218492114,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.07149140707688137,
+            "lower": -0.11166314045961995,
+            "upper": -0.03542371875588187,
+            "higher": 9,
+            "lower_count": 31,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.000658445326186748,
+            "lower": 0.00041214330116533623,
+            "upper": 0.0009946751615659043,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.18978262869792542,
+            "lower": 0.14971775988071467,
+            "upper": 0.23002720101903928,
+            "higher": 34,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.011808848383596283,
+            "lower": 0.004945758068920905,
+            "upper": 0.0208980563813986,
+            "higher": 17,
+            "lower_count": 0,
+            "ties": 14
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.017857338478151734,
+            "lower": 0.003649966248391445,
+            "upper": 0.0370678824832515,
+            "higher": 7,
+            "lower_count": 0,
+            "ties": 26
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 40,
+            "difference": 0.0497771247862057,
+            "lower": 0.02287525216843961,
+            "upper": 0.08144977910664021,
+            "higher": 31,
+            "lower_count": 9,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.08934752329472054,
+            "lower": 0.05607256571583708,
+            "upper": 0.13054240888236196,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.006319702414329545,
+            "lower": -0.03606083331156034,
+            "upper": 0.024361661584725552,
+            "higher": 18,
+            "lower_count": 22,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.000357357768184206,
+            "lower": 0.0002547175960015858,
+            "upper": 0.0004877472839898908,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.26721855388951443,
+            "lower": 0.21420226868108386,
+            "upper": 0.32111198382951606,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.1175292778112091,
+            "lower": 0.07422079091393544,
+            "upper": 0.1651044349785133,
+            "higher": 25,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.04346948046062639,
+            "lower": 0.019798593773840717,
+            "upper": 0.07157785338638441,
+            "higher": 14,
+            "lower_count": 0,
+            "ties": 19
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 40,
+            "difference": 0.039700193998843496,
+            "lower": 0.01611592088439727,
+            "upper": 0.06803502855939288,
+            "higher": 33,
+            "lower_count": 7,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.1048212631041485,
+            "lower": 0.06289750775484454,
+            "upper": 0.15725180817496948,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.03944009332821662,
+            "lower": -0.07216737522967531,
+            "upper": -0.0077117763470938685,
+            "higher": 12,
+            "lower_count": 28,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.0004945867431227312,
+            "lower": 0.00038468189084380714,
+            "upper": 0.0006203636761220682,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.4295129830971258,
+            "lower": 0.36708001945527585,
+            "upper": 0.49109779577795054,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.070496549760385,
+            "lower": 0.041508787649953145,
+            "upper": 0.107248421581787,
+            "higher": 24,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.07257006054926246,
+            "lower": 0.03791740227622131,
+            "upper": 0.11464685964645627,
+            "higher": 19,
+            "lower_count": 0,
+            "ties": 14
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 40,
+            "difference": 0.049373221547011806,
+            "lower": 0.02294550847551761,
+            "upper": 0.08084560060806073,
+            "higher": 32,
+            "lower_count": 8,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.11029496310317292,
+            "lower": 0.06994149498268992,
+            "upper": 0.16206008042918776,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.02744925249182754,
+            "lower": -0.05855935475038497,
+            "upper": 0.00343265441162277,
+            "higher": 16,
+            "lower_count": 24,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.0004814735227599313,
+            "lower": 0.0003620658506066695,
+            "upper": 0.0006263329984135784,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.40184171666290264,
+            "lower": 0.33899226819950656,
+            "upper": 0.46442614186223746,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.10878790708623207,
+            "lower": 0.06942575061353705,
+            "upper": 0.15230544477956032,
+            "higher": 25,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.07503386061676166,
+            "lower": 0.03893848706291505,
+            "upper": 0.11888177932633621,
+            "higher": 18,
+            "lower_count": 0,
+            "ties": 15
+          }
+        }
+      }
+    },
+    "fresh": {
+      "n": 44,
+      "positive": 44,
+      "counts": {
+        "tp": 44,
+        "fp": 44,
+        "fn": 44,
+        "field_fpr": 44,
+        "dice": 44,
+        "precision": 44,
+        "recall": 44,
+        "zero_hit": 44,
+        "MA_recall": 38,
+        "HE_recall": 33,
+        "SE_recall": 21,
+        "disc_fpr": 44,
+        "repair_fpr": 44,
+        "vessel_fpr": 44,
+        "rim_fpr": 44,
+        "vessel_recall": 33,
+        "repair_recall": 26,
+        "EX_recall": 20
+      },
+      "stats": {
+        "base": {
+          "tp": 325.70454545454544,
+          "fp": 338.3181818181818,
+          "fn": 472.90909090909093,
+          "field_fpr": 0.0019424986143955247,
+          "dice": 0.3174704779041584,
+          "precision": 0.41093807087633094,
+          "recall": 0.33516605754186635,
+          "zero_hit": 0.11363636363636363,
+          "MA_recall": 0.09725032341144713,
+          "HE_recall": 0.21384242346509943,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.0025432397380185084,
+          "repair_fpr": 0.0001252471145951471,
+          "vessel_fpr": 0.0007774098581090321,
+          "rim_fpr": 0.0005944888522834668,
+          "vessel_recall": 0.032919314528556454,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 5,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 343.75,
+          "fp": 434.25,
+          "fn": 454.8636363636364,
+          "field_fpr": 0.002530119688424468,
+          "dice": 0.32414248851107125,
+          "precision": 0.35499045693606956,
+          "recall": 0.39932917251608,
+          "zero_hit": 0.0,
+          "MA_recall": 0.2891505264222114,
+          "HE_recall": 0.2324918756280554,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.006736660107676521,
+          "repair_fpr": 0.0008943839023381129,
+          "vessel_fpr": 0.0020930302306637577,
+          "rim_fpr": 0.0006743192726533759,
+          "vessel_recall": 0.03445136600242302,
+          "repair_recall": 0.00933011232990033,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 794,
+          "extra_fp": 4221,
+          "extra_precision": 0.15832502492522432
+        },
+        "net": {
+          "tp": 372.72727272727275,
+          "fp": 399.47727272727275,
+          "fn": 425.8863636363636,
+          "field_fpr": 0.0023115831770950325,
+          "dice": 0.3871364299835756,
+          "precision": 0.41954265135844476,
+          "recall": 0.4726839790280844,
+          "zero_hit": 0.0,
+          "MA_recall": 0.38191885620319743,
+          "HE_recall": 0.36039526271878236,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.005872500551053728,
+          "repair_fpr": 0.0001679792610569547,
+          "vessel_fpr": 0.0010406066011454601,
+          "rim_fpr": 0.0006203390878675908,
+          "vessel_recall": 0.10234604542895168,
+          "repair_recall": 0.06045822949575334,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 2069,
+          "extra_fp": 2691,
+          "extra_precision": 0.4346638655462185
+        },
+        "screen": {
+          "tp": 371.45454545454544,
+          "fp": 421.79545454545456,
+          "fn": 427.15909090909093,
+          "field_fpr": 0.0024419860816988124,
+          "dice": 0.37951536400670915,
+          "precision": 0.39079206702749686,
+          "recall": 0.4967091170513191,
+          "zero_hit": 0.0,
+          "MA_recall": 0.5074881222655719,
+          "HE_recall": 0.3264640287790859,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.003837279915213985,
+          "repair_fpr": 0.0001831087567081419,
+          "vessel_fpr": 0.0009247688089357264,
+          "rim_fpr": 0.0006162739037432788,
+          "vessel_recall": 0.08133950102460703,
+          "repair_recall": 0.03840612890591691,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 2013,
+          "extra_fp": 3673,
+          "extra_precision": 0.3540274358072459
+        },
+        "soft": {
+          "tp": 377.95454545454544,
+          "fp": 417.3863636363636,
+          "fn": 420.65909090909093,
+          "field_fpr": 0.0024203078715977623,
+          "dice": 0.39121668652860825,
+          "precision": 0.40253862808457863,
+          "recall": 0.5064091659247185,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4979587827637107,
+          "HE_recall": 0.36594979199484856,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.004727437833588457,
+          "repair_fpr": 0.0001574224891371812,
+          "vessel_fpr": 0.0009160456395366591,
+          "rim_fpr": 0.0006161749178457926,
+          "vessel_recall": 0.07934263680701413,
+          "repair_recall": 0.025996778996566997,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 2299,
+          "extra_fp": 3479,
+          "extra_precision": 0.39788854274835583
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 44,
+            "difference": 0.006672010606912906,
+            "lower": -0.013758190964501824,
+            "upper": 0.026587882905152013,
+            "higher": 26,
+            "lower_count": 17,
+            "ties": 1
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.06416311497421368,
+            "lower": 0.0362845604024931,
+            "upper": 0.101263166417406,
+            "higher": 38,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.055947613940261404,
+            "lower": -0.08948205912787398,
+            "upper": -0.02586861597203265,
+            "higher": 13,
+            "lower_count": 30,
+            "ties": 1
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.0005876210740289435,
+            "lower": 0.00040167274385176995,
+            "upper": 0.0008064515104442028,
+            "higher": 43,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.19190020301076424,
+            "lower": 0.14466984264063415,
+            "upper": 0.24304949239082735,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.018649452162955948,
+            "lower": 0.005726258947243356,
+            "upper": 0.036881866536191174,
+            "higher": 15,
+            "lower_count": 0,
+            "ties": 18
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.0015320514738665634,
+            "lower": 0.0,
+            "upper": 0.003620500393056137,
+            "higher": 3,
+            "lower_count": 0,
+            "ties": 30
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 44,
+            "difference": 0.0696659520794172,
+            "lower": 0.04235254753650157,
+            "upper": 0.09932287794288465,
+            "higher": 37,
+            "lower_count": 7,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.13751792148621814,
+            "lower": 0.0957249178164603,
+            "upper": 0.1875976117808115,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "precision": {
+            "n": 44,
+            "difference": 0.008604580482113804,
+            "lower": -0.018019831200028726,
+            "upper": 0.03648528510904813,
+            "higher": 22,
+            "lower_count": 22,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.0003690845626995084,
+            "lower": 0.00027435352204156023,
+            "upper": 0.0004774570037743112,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.2846685327917503,
+            "lower": 0.23388192671095226,
+            "upper": 0.33959484528873196,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.14655283925368298,
+            "lower": 0.09678299132854885,
+            "upper": 0.20291035507610747,
+            "higher": 30,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.06942673090039521,
+            "lower": 0.026132718293330838,
+            "upper": 0.1204456818723518,
+            "higher": 12,
+            "lower_count": 0,
+            "ties": 21
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 44,
+            "difference": 0.062044886102550816,
+            "lower": 0.0347566180414097,
+            "upper": 0.09151027404916112,
+            "higher": 37,
+            "lower_count": 7,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.16154305950945277,
+            "lower": 0.10888889146726778,
+            "upper": 0.22329875635339802,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.020146003848834068,
+            "lower": -0.04882105445011314,
+            "upper": 0.00813427984291429,
+            "higher": 16,
+            "lower_count": 28,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.0004994874673032872,
+            "lower": 0.000410177254592709,
+            "upper": 0.0005987549502187652,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.41023779885412487,
+            "lower": 0.3441288808743287,
+            "upper": 0.4795146972802854,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.1126216053139865,
+            "lower": 0.06892638593763095,
+            "upper": 0.16547834589845842,
+            "higher": 30,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.04842018649605058,
+            "lower": 0.018388459797979206,
+            "upper": 0.09139566910786244,
+            "higher": 14,
+            "lower_count": 0,
+            "ties": 19
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 44,
+            "difference": 0.07374620862444997,
+            "lower": 0.044078080623282556,
+            "upper": 0.10649590576034047,
+            "higher": 37,
+            "lower_count": 7,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.17124310838285223,
+            "lower": 0.1187449071043027,
+            "upper": 0.23223751966735207,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.008399442791752428,
+            "lower": -0.038446462195800356,
+            "upper": 0.022104233642227106,
+            "higher": 19,
+            "lower_count": 25,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.00047780925720223693,
+            "lower": 0.0003854359903472012,
+            "upper": 0.0005786502592198184,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.4007084593522636,
+            "lower": 0.3330764486585975,
+            "upper": 0.47373190423608635,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.15210736852974913,
+            "lower": 0.09989086287751127,
+            "upper": 0.21199436671291122,
+            "higher": 29,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.046423322278457683,
+            "lower": 0.016956109580893088,
+            "upper": 0.08221241052243819,
+            "higher": 13,
+            "lower_count": 0,
+            "ties": 20
+          }
+        }
+      }
+    },
+    "round_holdout": {
+      "n": 32,
+      "positive": 0,
+      "counts": {
+        "tp": 32,
+        "fp": 32,
+        "fn": 32,
+        "field_fpr": 32,
+        "disc_fpr": 32,
+        "repair_fpr": 32,
+        "vessel_fpr": 32,
+        "rim_fpr": 32
+      },
+      "stats": {
+        "base": {
+          "tp": 0.0,
+          "fp": 1137.375,
+          "fn": 0.0,
+          "field_fpr": 0.006290567809714114,
+          "disc_fpr": 0.0005156765676567656,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.0011494266371459667,
+          "rim_fpr": 0.0006436875508926366
+        },
+        "ring": {
+          "tp": 0.0,
+          "fp": 1261.625,
+          "fn": 0.0,
+          "field_fpr": 0.006982036321602485,
+          "disc_fpr": 0.003054708838759653,
+          "repair_fpr": 0.0016372592469663721,
+          "vessel_fpr": 0.0017922973036820456,
+          "rim_fpr": 0.0008139376394907137,
+          "extra_tp": 0,
+          "extra_fp": 3976,
+          "extra_precision": 0.0
+        },
+        "net": {
+          "tp": 0.0,
+          "fp": 1175.59375,
+          "fn": 0.0,
+          "field_fpr": 0.006514227766861948,
+          "disc_fpr": 0.0021022482382373974,
+          "repair_fpr": 0.0012057072524563322,
+          "vessel_fpr": 0.0012407881053223002,
+          "rim_fpr": 0.0007277985344112447,
+          "extra_tp": 0,
+          "extra_fp": 1223,
+          "extra_precision": 0.0
+        },
+        "screen": {
+          "tp": 0.0,
+          "fp": 1218.5625,
+          "fn": 0.0,
+          "field_fpr": 0.0067509639572378485,
+          "disc_fpr": 0.001789926324870723,
+          "repair_fpr": 0.0012488499972957631,
+          "vessel_fpr": 0.0013164338166779194,
+          "rim_fpr": 0.0007250450016199363,
+          "extra_tp": 0,
+          "extra_fp": 2598,
+          "extra_precision": 0.0
+        },
+        "soft": {
+          "tp": 0.0,
+          "fp": 1204.5,
+          "fn": 0.0,
+          "field_fpr": 0.006674190733857053,
+          "disc_fpr": 0.0019167019532823797,
+          "repair_fpr": 0.001220133219425943,
+          "vessel_fpr": 0.0012512518164302419,
+          "rim_fpr": 0.0007199611664290778,
+          "extra_tp": 0,
+          "extra_fp": 2148,
+          "extra_precision": 0.0
+        }
+      },
+      "paired": {
+        "ring": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.0006914685118883711,
+            "lower": 0.0005066176783877123,
+            "upper": 0.0008902471293310625,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 0
+          }
+        },
+        "net": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.00022365995714783462,
+            "lower": 0.00012468591982388606,
+            "upper": 0.00035648359236079187,
+            "higher": 30,
+            "lower_count": 0,
+            "ties": 2
+          }
+        },
+        "screen": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.00046039614752373483,
+            "lower": 0.0003349290906447056,
+            "upper": 0.0006178975681832439,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 1
+          }
+        },
+        "soft": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.0003836229241429399,
+            "lower": 0.000259898213332868,
+            "upper": 0.0005462395128151434,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 0
+          }
+        }
+      }
+    }
+  },
+  "wide": {
+    "lesion_dev": {
+      "n": 80,
+      "positive": 80,
+      "counts": {
+        "tp": 80,
+        "fp": 80,
+        "fn": 80,
+        "field_fpr": 80,
+        "dice": 80,
+        "precision": 80,
+        "recall": 80,
+        "zero_hit": 80,
+        "MA_recall": 64,
+        "HE_recall": 63,
+        "EX_recall": 55,
+        "disc_fpr": 80,
+        "repair_fpr": 80,
+        "vessel_fpr": 80,
+        "rim_fpr": 80,
+        "vessel_recall": 63,
+        "SE_recall": 22,
+        "repair_recall": 45
+      },
+      "stats": {
+        "base": {
+          "tp": 652.425,
+          "fp": 817.8875,
+          "fn": 900.9,
+          "field_fpr": 0.004704594172488323,
+          "dice": 0.3252190308293915,
+          "precision": 0.36599981855320207,
+          "recall": 0.38780583868890856,
+          "zero_hit": 0.0875,
+          "MA_recall": 0.06751396847227914,
+          "HE_recall": 0.21932839863407771,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0018690387661814876,
+          "repair_fpr": 0.00036935152925825123,
+          "vessel_fpr": 0.00169453700243504,
+          "rim_fpr": 0.001455522430988254,
+          "vessel_recall": 0.14288616530422582,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0020217996152761468,
+          "misses": 7,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 671.175,
+          "fp": 1067.95,
+          "fn": 882.15,
+          "field_fpr": 0.006203520848942936,
+          "dice": 0.30852673079540743,
+          "precision": 0.2986044255007784,
+          "recall": 0.4596893859557468,
+          "zero_hit": 0.0125,
+          "MA_recall": 0.3297341048115088,
+          "HE_recall": 0.2478159034263202,
+          "EX_recall": 0.6996703759503333,
+          "disc_fpr": 0.0064030181859075445,
+          "repair_fpr": 0.002690023070076235,
+          "vessel_fpr": 0.004265534109371692,
+          "rim_fpr": 0.0018971352772124861,
+          "vessel_recall": 0.15660088522846746,
+          "SE_recall": 0.5681406711552223,
+          "repair_recall": 0.022014222328942182,
+          "misses": 1,
+          "recovered": 6,
+          "lost": 0,
+          "extra_tp": 1500,
+          "extra_fp": 20005,
+          "extra_precision": 0.06975122064636131
+        },
+        "net": {
+          "tp": 741.2875,
+          "fp": 1075.3,
+          "fn": 812.0375,
+          "field_fpr": 0.00620212676916051,
+          "dice": 0.36529712256236757,
+          "precision": 0.33803028159950954,
+          "recall": 0.577595971281091,
+          "zero_hit": 0.0,
+          "MA_recall": 0.44082235054243246,
+          "HE_recall": 0.4545088864411155,
+          "EX_recall": 0.699523629601374,
+          "disc_fpr": 0.010608316061458503,
+          "repair_fpr": 0.0014825729435193325,
+          "vessel_fpr": 0.004793607911508882,
+          "rim_fpr": 0.0017141964311658997,
+          "vessel_recall": 0.23893661036238567,
+          "SE_recall": 0.569010245455929,
+          "repair_recall": 0.053060145502282316,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 7109,
+          "extra_fp": 20593,
+          "extra_precision": 0.2566240704642264
+        },
+        "screen": {
+          "tp": 711.2125,
+          "fp": 1072.1125,
+          "fn": 842.1125,
+          "field_fpr": 0.006201250276406639,
+          "dice": 0.33874051888995854,
+          "precision": 0.310656973217082,
+          "recall": 0.548545689300417,
+          "zero_hit": 0.0,
+          "MA_recall": 0.5966963296226271,
+          "HE_recall": 0.3377449662167592,
+          "EX_recall": 0.6998399103362714,
+          "disc_fpr": 0.005350644385069923,
+          "repair_fpr": 0.0009650819666119817,
+          "vessel_fpr": 0.0027702077767877936,
+          "rim_fpr": 0.0017817704301640285,
+          "vessel_recall": 0.20165715473275575,
+          "SE_recall": 0.5685021549545687,
+          "repair_recall": 0.04092643385229132,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 4703,
+          "extra_fp": 20338,
+          "extra_precision": 0.18781198833912383
+        },
+        "soft": {
+          "tp": 741.8,
+          "fp": 1069.3875,
+          "fn": 811.525,
+          "field_fpr": 0.006175608282138598,
+          "dice": 0.36459659026825025,
+          "precision": 0.33308011209596866,
+          "recall": 0.5949058177367897,
+          "zero_hit": 0.0,
+          "MA_recall": 0.5503084617204144,
+          "HE_recall": 0.4498608174880327,
+          "EX_recall": 0.699831041336662,
+          "disc_fpr": 0.008859654827236992,
+          "repair_fpr": 0.0011075844682751944,
+          "vessel_fpr": 0.0036981593465796056,
+          "rim_fpr": 0.0017278875197758378,
+          "vessel_recall": 0.22710665715167094,
+          "SE_recall": 0.5683753983281353,
+          "repair_recall": 0.0507369038261805,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 7150,
+          "extra_fp": 20120,
+          "extra_precision": 0.2621928859552622
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 80,
+            "difference": -0.01669230003398417,
+            "lower": -0.0313946598742218,
+            "upper": -0.004749680304869314,
+            "higher": 32,
+            "lower_count": 46,
+            "ties": 2
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.07188354726683828,
+            "lower": 0.04661101029202907,
+            "upper": 0.10151772608600061,
+            "higher": 72,
+            "lower_count": 0,
+            "ties": 8
+          },
+          "precision": {
+            "n": 80,
+            "difference": -0.06739539305242365,
+            "lower": -0.09616232061587698,
+            "upper": -0.042518062964118884,
+            "higher": 18,
+            "lower_count": 60,
+            "ties": 2
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.0014989266764546111,
+            "lower": 0.0010600510983082654,
+            "upper": 0.0020336742244793267,
+            "higher": 79,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.2622201363392296,
+            "lower": 0.2187079399238769,
+            "upper": 0.3103153915170659,
+            "higher": 61,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.02848750479224253,
+            "lower": 0.016285206569296037,
+            "upper": 0.04419387172365005,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 19
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.013714719924241647,
+            "lower": 0.003976863663341997,
+            "upper": 0.02940856957058469,
+            "higher": 13,
+            "lower_count": 0,
+            "ties": 50
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 80,
+            "difference": 0.04007809173297596,
+            "lower": 0.01884358332234895,
+            "upper": 0.062400135797401356,
+            "higher": 55,
+            "lower_count": 25,
+            "ties": 0
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.18979013259218247,
+            "lower": 0.1431434448287471,
+            "upper": 0.24159746882696942,
+            "higher": 77,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 80,
+            "difference": -0.027969536953692503,
+            "lower": -0.055743709153216935,
+            "upper": -0.0040122607184989775,
+            "higher": 33,
+            "lower_count": 47,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.0014975325966721856,
+            "lower": 0.001160876038863113,
+            "upper": 0.001883612590050639,
+            "higher": 80,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.3733083820701533,
+            "lower": 0.3208336585027024,
+            "upper": 0.42497069726329073,
+            "higher": 61,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.2351804878070378,
+            "lower": 0.17688103310813777,
+            "upper": 0.2964408058351843,
+            "higher": 59,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.09605044505815984,
+            "lower": 0.06264507214573672,
+            "upper": 0.1335258704824675,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 27
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 80,
+            "difference": 0.013521488060566984,
+            "lower": -0.0023576696622033258,
+            "upper": 0.028445450518666145,
+            "higher": 47,
+            "lower_count": 33,
+            "ties": 0
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.16073985061150844,
+            "lower": 0.11649499717475488,
+            "upper": 0.20957462615265404,
+            "higher": 78,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "precision": {
+            "n": 80,
+            "difference": -0.05534284533612001,
+            "lower": -0.08227296860518139,
+            "upper": -0.03222647120241355,
+            "higher": 24,
+            "lower_count": 56,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.0014966561039183143,
+            "lower": 0.0012456777644691127,
+            "upper": 0.0017789608792679807,
+            "higher": 80,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.529182361150348,
+            "lower": 0.47137138770923814,
+            "upper": 0.5873186831290496,
+            "higher": 63,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.11841656758268138,
+            "lower": 0.08525248624611517,
+            "upper": 0.15585676785096508,
+            "higher": 61,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.05877098942852998,
+            "lower": 0.03559948961421615,
+            "upper": 0.08572650477890029,
+            "higher": 33,
+            "lower_count": 0,
+            "ties": 30
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 80,
+            "difference": 0.039377559438858636,
+            "lower": 0.019125883352735226,
+            "upper": 0.060010400949249296,
+            "higher": 53,
+            "lower_count": 27,
+            "ties": 0
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.20709997904788113,
+            "lower": 0.15612055267263733,
+            "upper": 0.2628000729085185,
+            "higher": 77,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 80,
+            "difference": -0.03291970645723337,
+            "lower": -0.060416623747797556,
+            "upper": -0.009525338970124508,
+            "higher": 32,
+            "lower_count": 48,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.001471014109650274,
+            "lower": 0.0012075198203523212,
+            "upper": 0.001763962537081968,
+            "higher": 80,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.4827944932481351,
+            "lower": 0.4261774249839489,
+            "upper": 0.5409623992036559,
+            "higher": 62,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.2305324188539549,
+            "lower": 0.17330425359272353,
+            "upper": 0.2911535657102563,
+            "higher": 61,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.08422049184744515,
+            "lower": 0.058838746790560725,
+            "upper": 0.11198411008199671,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 22
+          }
+        }
+      }
+    },
+    "lesion_confirm": {
+      "n": 40,
+      "positive": 40,
+      "counts": {
+        "tp": 40,
+        "fp": 40,
+        "fn": 40,
+        "field_fpr": 40,
+        "dice": 40,
+        "precision": 40,
+        "recall": 40,
+        "zero_hit": 40,
+        "MA_recall": 37,
+        "HE_recall": 31,
+        "EX_recall": 21,
+        "SE_recall": 29,
+        "disc_fpr": 40,
+        "repair_fpr": 40,
+        "vessel_fpr": 40,
+        "rim_fpr": 40,
+        "vessel_recall": 33,
+        "repair_recall": 28
+      },
+      "stats": {
+        "base": {
+          "tp": 510.9,
+          "fp": 916.175,
+          "fn": 735.275,
+          "field_fpr": 0.0038991633799086442,
+          "dice": 0.3827729340935167,
+          "precision": 0.4888886620497198,
+          "recall": 0.3818659371937192,
+          "zero_hit": 0.075,
+          "MA_recall": 0.06353643522015771,
+          "HE_recall": 0.1999531519545781,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340232631763885,
+          "disc_fpr": 0.0007496656077077034,
+          "repair_fpr": 0.0005619529415478541,
+          "vessel_fpr": 0.001671705152497986,
+          "rim_fpr": 0.010301325664267327,
+          "vessel_recall": 0.06941642898268957,
+          "repair_recall": 0.0010351966873706005,
+          "misses": 3,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 534.925,
+          "fp": 1221.925,
+          "fn": 711.25,
+          "field_fpr": 0.005744256428025098,
+          "dice": 0.34436421299509734,
+          "precision": 0.34389139241658356,
+          "recall": 0.44056711942700577,
+          "zero_hit": 0.0,
+          "MA_recall": 0.3269437959138644,
+          "HE_recall": 0.2234736830053214,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.534107744467416,
+          "disc_fpr": 0.00833462094185732,
+          "repair_fpr": 0.006165503291617543,
+          "vessel_fpr": 0.007619568136018157,
+          "rim_fpr": 0.010531198973854483,
+          "vessel_recall": 0.10291524556853167,
+          "repair_recall": 0.020455088389870996,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 961,
+          "extra_fp": 12230,
+          "extra_precision": 0.07285270260025775
+        },
+        "net": {
+          "tp": 599.025,
+          "fp": 1083.125,
+          "fn": 647.15,
+          "field_fpr": 0.004865948380868683,
+          "dice": 0.4276700538178466,
+          "precision": 0.4312629615092024,
+          "recall": 0.5126126777467913,
+          "zero_hit": 0.0,
+          "MA_recall": 0.452048696531183,
+          "HE_recall": 0.41015409670170466,
+          "EX_recall": 0.6187245344467271,
+          "SE_recall": 0.5343622305394119,
+          "disc_fpr": 0.008578748224961883,
+          "repair_fpr": 0.0008067541116983119,
+          "vessel_fpr": 0.0032592453626542756,
+          "rim_fpr": 0.010394053318674962,
+          "vessel_recall": 0.20405170968435338,
+          "repair_recall": 0.07296348947850614,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 3525,
+          "extra_fp": 6678,
+          "extra_precision": 0.3454866215818877
+        },
+        "screen": {
+          "tp": 574.075,
+          "fp": 1161.15,
+          "fn": 672.1,
+          "field_fpr": 0.005349138608435463,
+          "dice": 0.38645957984979973,
+          "precision": 0.36712066627516177,
+          "recall": 0.5091675481936522,
+          "zero_hit": 0.0,
+          "MA_recall": 0.628834707341441,
+          "HE_recall": 0.2961843318674012,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5341130230686767,
+          "disc_fpr": 0.00478654149840674,
+          "repair_fpr": 0.0012438292677225068,
+          "vessel_fpr": 0.002841332261756761,
+          "rim_fpr": 0.010454874987851118,
+          "vessel_recall": 0.2158693282366763,
+          "repair_recall": 0.18169869371508554,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 2527,
+          "extra_fp": 9799,
+          "extra_precision": 0.20501379198442318
+        },
+        "soft": {
+          "tp": 602.025,
+          "fp": 1112.75,
+          "fn": 644.15,
+          "field_fpr": 0.005052313989403309,
+          "dice": 0.42128365294330283,
+          "precision": 0.410141391573151,
+          "recall": 0.5347352719758509,
+          "zero_hit": 0.0,
+          "MA_recall": 0.5761020122134166,
+          "HE_recall": 0.40613871991999134,
+          "EX_recall": 0.6187245344467271,
+          "SE_recall": 0.5341728629968687,
+          "disc_fpr": 0.007485499534748833,
+          "repair_fpr": 0.0008919499069157206,
+          "vessel_fpr": 0.0029288569385568833,
+          "rim_fpr": 0.010404840087676141,
+          "vessel_recall": 0.2208778453844747,
+          "repair_recall": 0.11217505825235714,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 3645,
+          "extra_fp": 7863,
+          "extra_precision": 0.31673618352450467
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 40,
+            "difference": -0.03840872109841938,
+            "lower": -0.06702294426094364,
+            "upper": -0.0125944376942929,
+            "higher": 10,
+            "lower_count": 30,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.05870118223328662,
+            "lower": 0.033346934810109786,
+            "upper": 0.09217870695641119,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.14499726963313622,
+            "lower": -0.20334253754979714,
+            "upper": -0.09083122011849544,
+            "higher": 6,
+            "lower_count": 34,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.0018450930481164539,
+            "lower": 0.0012037392239346311,
+            "upper": 0.002685764517758781,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.2634073606937067,
+            "lower": 0.22021797421090497,
+            "upper": 0.3077732189221454,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.023520531050743317,
+            "lower": 0.012763862007887065,
+            "upper": 0.036922070803735,
+            "higher": 23,
+            "lower_count": 0,
+            "ties": 8
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.03349881658584209,
+            "lower": 0.013613306622657017,
+            "upper": 0.05700282565660401,
+            "higher": 10,
+            "lower_count": 0,
+            "ties": 23
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 40,
+            "difference": 0.04489711972432987,
+            "lower": 0.015958893334746167,
+            "upper": 0.07729272110742982,
+            "higher": 28,
+            "lower_count": 12,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.13074674055307217,
+            "lower": 0.08954896933242174,
+            "upper": 0.17944748711183162,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.05762570054051741,
+            "lower": -0.09521754930982015,
+            "upper": -0.021200244513994587,
+            "higher": 11,
+            "lower_count": 29,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.0009667850009600389,
+            "lower": 0.0007606269518311694,
+            "upper": 0.001216794524102583,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.3885122613110253,
+            "lower": 0.32895562435909287,
+            "upper": 0.4470190216619537,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.2102009447471266,
+            "lower": 0.14314503723564592,
+            "upper": 0.2824839758720576,
+            "higher": 27,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.1346352807016638,
+            "lower": 0.07957674273066344,
+            "upper": 0.19651066929347,
+            "higher": 23,
+            "lower_count": 0,
+            "ties": 10
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 40,
+            "difference": 0.003686645756283033,
+            "lower": -0.019154164313711603,
+            "upper": 0.027983824265078193,
+            "higher": 20,
+            "lower_count": 20,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.12730161099993303,
+            "lower": 0.07974615923329889,
+            "upper": 0.18733802477258632,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.12176799577455799,
+            "lower": -0.17134100940285155,
+            "upper": -0.07458546996905795,
+            "higher": 8,
+            "lower_count": 32,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.0014499752285268203,
+            "lower": 0.001165391287260505,
+            "upper": 0.0017591702232584274,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.5652982721212834,
+            "lower": 0.4924006603060119,
+            "upper": 0.6350993895189003,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.09623117991282311,
+            "lower": 0.05847094312427776,
+            "upper": 0.14433402746386265,
+            "higher": 27,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.14645289925398675,
+            "lower": 0.0780946131902406,
+            "upper": 0.23042610767413207,
+            "higher": 24,
+            "lower_count": 0,
+            "ties": 9
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 40,
+            "difference": 0.0385107188497861,
+            "lower": 0.010705222879293094,
+            "upper": 0.06922575650409116,
+            "higher": 26,
+            "lower_count": 14,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.1528693347821318,
+            "lower": 0.10458825072027471,
+            "upper": 0.21034967046202127,
+            "higher": 38,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.07874727047656875,
+            "lower": -0.11999873735987039,
+            "upper": -0.03953804731117195,
+            "higher": 12,
+            "lower_count": 28,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.0011531506094946654,
+            "lower": 0.0009166002005347515,
+            "upper": 0.0014347703584345886,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.5125655769932589,
+            "lower": 0.4498556431259173,
+            "upper": 0.5742247819916724,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.2061855679654133,
+            "lower": 0.1385737443320301,
+            "upper": 0.27837804175521663,
+            "higher": 27,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.15146141640178512,
+            "lower": 0.09370968398321255,
+            "upper": 0.21704797757040384,
+            "higher": 26,
+            "lower_count": 0,
+            "ties": 7
+          }
+        }
+      }
+    },
+    "fresh": {
+      "n": 44,
+      "positive": 44,
+      "counts": {
+        "tp": 44,
+        "fp": 44,
+        "fn": 44,
+        "field_fpr": 44,
+        "dice": 44,
+        "precision": 44,
+        "recall": 44,
+        "zero_hit": 44,
+        "MA_recall": 38,
+        "HE_recall": 33,
+        "SE_recall": 21,
+        "disc_fpr": 44,
+        "repair_fpr": 44,
+        "vessel_fpr": 44,
+        "rim_fpr": 44,
+        "vessel_recall": 33,
+        "repair_recall": 26,
+        "EX_recall": 20
+      },
+      "stats": {
+        "base": {
+          "tp": 325.70454545454544,
+          "fp": 338.3181818181818,
+          "fn": 472.90909090909093,
+          "field_fpr": 0.0019424986143955247,
+          "dice": 0.3174704779041584,
+          "precision": 0.41093807087633094,
+          "recall": 0.33516605754186635,
+          "zero_hit": 0.11363636363636363,
+          "MA_recall": 0.09725032341144713,
+          "HE_recall": 0.21384242346509943,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.0025432397380185084,
+          "repair_fpr": 0.0001252471145951471,
+          "vessel_fpr": 0.0007774098581090321,
+          "rim_fpr": 0.0005944888522834668,
+          "vessel_recall": 0.032919314528556454,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 5,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 352.0,
+          "fp": 608.4318181818181,
+          "fn": 446.6136363636364,
+          "field_fpr": 0.003591605663053697,
+          "dice": 0.29730008837087296,
+          "precision": 0.2950610305550299,
+          "recall": 0.420200481428152,
+          "zero_hit": 0.0,
+          "MA_recall": 0.35380521507820295,
+          "HE_recall": 0.247822835353442,
+          "SE_recall": 0.5209736300616179,
+          "disc_fpr": 0.010110878837098058,
+          "repair_fpr": 0.003765121760929085,
+          "vessel_fpr": 0.004977323021827385,
+          "rim_fpr": 0.0008766351940860721,
+          "vessel_recall": 0.04471934513755057,
+          "repair_recall": 0.01304944535957819,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 1157,
+          "extra_fp": 11885,
+          "extra_precision": 0.08871338751725195
+        },
+        "net": {
+          "tp": 403.9318181818182,
+          "fp": 512.1363636363636,
+          "fn": 394.6818181818182,
+          "field_fpr": 0.0029845300799182985,
+          "dice": 0.38583715741500946,
+          "precision": 0.3734974061590454,
+          "recall": 0.5492082932163971,
+          "zero_hit": 0.0,
+          "MA_recall": 0.5101769617938123,
+          "HE_recall": 0.4709650837588754,
+          "SE_recall": 0.5211716752089929,
+          "disc_fpr": 0.01091287919857826,
+          "repair_fpr": 0.0003402556761101149,
+          "vessel_fpr": 0.0017752435762177089,
+          "rim_fpr": 0.0006933849496587319,
+          "vessel_recall": 0.1576828443290292,
+          "repair_recall": 0.09742925389550217,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 3442,
+          "extra_fp": 7648,
+          "extra_precision": 0.3103697024346258
+        },
+        "screen": {
+          "tp": 387.84090909090907,
+          "fp": 588.75,
+          "fn": 410.77272727272725,
+          "field_fpr": 0.003433129391423738,
+          "dice": 0.3415047374076748,
+          "precision": 0.31567412397305,
+          "recall": 0.5350696384019304,
+          "zero_hit": 0.0,
+          "MA_recall": 0.6111889465344632,
+          "HE_recall": 0.35985746118293566,
+          "SE_recall": 0.5210183848056208,
+          "disc_fpr": 0.005971197657127895,
+          "repair_fpr": 0.0005391354042087916,
+          "vessel_fpr": 0.0015408113170305977,
+          "rim_fpr": 0.0007760466364085748,
+          "vessel_recall": 0.12557063595256812,
+          "repair_recall": 0.10536826382859873,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 2734,
+          "extra_fp": 11019,
+          "extra_precision": 0.19879299062022832
+        },
+        "soft": {
+          "tp": 405.8636363636364,
+          "fp": 539.0454545454545,
+          "fn": 392.75,
+          "field_fpr": 0.003145933202718114,
+          "dice": 0.3764720090810471,
+          "precision": 0.3526452398162363,
+          "recall": 0.5613930316294755,
+          "zero_hit": 0.0,
+          "MA_recall": 0.5761099338629464,
+          "HE_recall": 0.4714828436852015,
+          "SE_recall": 0.5210566533548405,
+          "disc_fpr": 0.00935944205656899,
+          "repair_fpr": 0.00034234653841932165,
+          "vessel_fpr": 0.0015254276358746932,
+          "rim_fpr": 0.000710717829318458,
+          "vessel_recall": 0.16738130374762283,
+          "repair_recall": 0.11263713025955976,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 3527,
+          "extra_fp": 8832,
+          "extra_precision": 0.2853790759770208
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 44,
+            "difference": -0.02017038953328547,
+            "lower": -0.045078031491036404,
+            "upper": 0.0034090266633269527,
+            "higher": 20,
+            "lower_count": 24,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.08503442388628567,
+            "lower": 0.05302970047362288,
+            "upper": 0.12427486396105454,
+            "higher": 39,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.11587704032130115,
+            "lower": -0.1612516115103721,
+            "upper": -0.07373038819336124,
+            "higher": 8,
+            "lower_count": 36,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.0016491070486581722,
+            "lower": 0.0011705393364530021,
+            "upper": 0.0022031966541126535,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.2565548916667558,
+            "lower": 0.2065121569417945,
+            "upper": 0.30767693802569296,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.03398041188834257,
+            "lower": 0.012043685888861809,
+            "upper": 0.06550894049416384,
+            "higher": 21,
+            "lower_count": 0,
+            "ties": 12
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.011800030608994115,
+            "lower": 0.0031848417907548777,
+            "upper": 0.023206058352131104,
+            "higher": 8,
+            "lower_count": 0,
+            "ties": 25
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 44,
+            "difference": 0.06836667951085107,
+            "lower": 0.035819589754064955,
+            "upper": 0.1024518224584728,
+            "higher": 33,
+            "lower_count": 11,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.2140422356745308,
+            "lower": 0.16003020063944826,
+            "upper": 0.2759819514509152,
+            "higher": 43,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.03744066471728551,
+            "lower": -0.07273968118068223,
+            "upper": -0.002767321808781221,
+            "higher": 17,
+            "lower_count": 27,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.001042031465522774,
+            "lower": 0.0008257825024049019,
+            "upper": 0.001279548186829888,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.4129266383823652,
+            "lower": 0.35556729795591224,
+            "upper": 0.47537879415427736,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.257122660293776,
+            "lower": 0.1876983194320152,
+            "upper": 0.33403161758650673,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.12476352980047278,
+            "lower": 0.05753409025166512,
+            "upper": 0.19993967337154478,
+            "higher": 18,
+            "lower_count": 0,
+            "ties": 15
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 44,
+            "difference": 0.024034259503516398,
+            "lower": -0.00408717765847121,
+            "upper": 0.05342254525049442,
+            "higher": 24,
+            "lower_count": 20,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.19990358086006407,
+            "lower": 0.14063609386645418,
+            "upper": 0.2663271089960423,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.09526394690328091,
+            "lower": -0.13578227719663083,
+            "upper": -0.05749945833480829,
+            "higher": 11,
+            "lower_count": 33,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.0014906307770282139,
+            "lower": 0.001242386230115001,
+            "upper": 0.0017492861424404538,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.5139386231230163,
+            "lower": 0.4416535045344628,
+            "upper": 0.5859170622803712,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.14601503771783625,
+            "lower": 0.09240194337323794,
+            "upper": 0.2132509610302847,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.09265132142401167,
+            "lower": 0.05448573848848038,
+            "upper": 0.1404224474155069,
+            "higher": 24,
+            "lower_count": 0,
+            "ties": 9
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 44,
+            "difference": 0.05900153117688871,
+            "lower": 0.027560642739013933,
+            "upper": 0.09167997476821,
+            "higher": 33,
+            "lower_count": 11,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.22622697408760925,
+            "lower": 0.16759524122233735,
+            "upper": 0.2909645888291327,
+            "higher": 43,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.05829283106009461,
+            "lower": -0.09538116928797905,
+            "upper": -0.02375732056471082,
+            "higher": 16,
+            "lower_count": 28,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.0012034345883225898,
+            "lower": 0.0009995947558412385,
+            "upper": 0.0014292936457375343,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.47885961045149933,
+            "lower": 0.4154038009506213,
+            "upper": 0.5451757635653673,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.2576404202201021,
+            "lower": 0.18373298281895428,
+            "upper": 0.3398558136597397,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.13446198921906635,
+            "lower": 0.07255081588396302,
+            "upper": 0.203217867053796,
+            "higher": 20,
+            "lower_count": 0,
+            "ties": 13
+          }
+        }
+      }
+    },
+    "round_holdout": {
+      "n": 32,
+      "positive": 0,
+      "counts": {
+        "tp": 32,
+        "fp": 32,
+        "fn": 32,
+        "field_fpr": 32,
+        "disc_fpr": 32,
+        "repair_fpr": 32,
+        "vessel_fpr": 32,
+        "rim_fpr": 32
+      },
+      "stats": {
+        "base": {
+          "tp": 0.0,
+          "fp": 1137.375,
+          "fn": 0.0,
+          "field_fpr": 0.006290567809714114,
+          "disc_fpr": 0.0005156765676567656,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.0011494266371459667,
+          "rim_fpr": 0.0006436875508926366
+        },
+        "ring": {
+          "tp": 0.0,
+          "fp": 1523.78125,
+          "fn": 0.0,
+          "field_fpr": 0.00843207650899868,
+          "disc_fpr": 0.005640460867643151,
+          "repair_fpr": 0.004097436934119616,
+          "vessel_fpr": 0.004021217862075573,
+          "rim_fpr": 0.0013011544026682157,
+          "extra_tp": 0,
+          "extra_fp": 12365,
+          "extra_precision": 0.0
+        },
+        "net": {
+          "tp": 0.0,
+          "fp": 1262.78125,
+          "fn": 0.0,
+          "field_fpr": 0.007008666785336155,
+          "disc_fpr": 0.005455757064507894,
+          "repair_fpr": 0.0013780421414866558,
+          "vessel_fpr": 0.0019161971313924452,
+          "rim_fpr": 0.0008319992915180849,
+          "extra_tp": 0,
+          "extra_fp": 4013,
+          "extra_precision": 0.0
+        },
+        "screen": {
+          "tp": 0.0,
+          "fp": 1432.9375,
+          "fn": 0.0,
+          "field_fpr": 0.007943667396434751,
+          "disc_fpr": 0.003694180140964869,
+          "repair_fpr": 0.0015704597685861315,
+          "vessel_fpr": 0.00195385912158071,
+          "rim_fpr": 0.0009383653540876706,
+          "extra_tp": 0,
+          "extra_fp": 9458,
+          "extra_precision": 0.0
+        },
+        "soft": {
+          "tp": 0.0,
+          "fp": 1317.03125,
+          "fn": 0.0,
+          "field_fpr": 0.007310449553675923,
+          "disc_fpr": 0.0047975643264719795,
+          "repair_fpr": 0.0013225470903811686,
+          "vessel_fpr": 0.0017438715975121805,
+          "rim_fpr": 0.0008740495819503824,
+          "extra_tp": 0,
+          "extra_fp": 5749,
+          "extra_precision": 0.0
+        }
+      },
+      "paired": {
+        "ring": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.0021415086992845654,
+            "lower": 0.0016468079040626506,
+            "upper": 0.0026672252614755717,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 0
+          }
+        },
+        "net": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.0007180989756220412,
+            "lower": 0.00046230129041578124,
+            "upper": 0.001045004602806249,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 0
+          }
+        },
+        "screen": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.0016530995867206383,
+            "lower": 0.0012975766062131527,
+            "upper": 0.002059284265251926,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 0
+          }
+        },
+        "soft": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.0010198817439618093,
+            "lower": 0.0007266618553958725,
+            "upper": 0.0013932598655366614,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 0
+          }
+        }
+      }
+    }
+  },
+  "dice": {
+    "lesion_dev": {
+      "n": 80,
+      "positive": 80,
+      "counts": {
+        "tp": 80,
+        "fp": 80,
+        "fn": 80,
+        "field_fpr": 80,
+        "dice": 80,
+        "precision": 80,
+        "recall": 80,
+        "zero_hit": 80,
+        "MA_recall": 64,
+        "HE_recall": 63,
+        "EX_recall": 55,
+        "disc_fpr": 80,
+        "repair_fpr": 80,
+        "vessel_fpr": 80,
+        "rim_fpr": 80,
+        "vessel_recall": 63,
+        "SE_recall": 22,
+        "repair_recall": 45
+      },
+      "stats": {
+        "base": {
+          "tp": 652.425,
+          "fp": 817.8875,
+          "fn": 900.9,
+          "field_fpr": 0.004704594172488323,
+          "dice": 0.3252190308293915,
+          "precision": 0.36599981855320207,
+          "recall": 0.38780583868890856,
+          "zero_hit": 0.0875,
+          "MA_recall": 0.06751396847227914,
+          "HE_recall": 0.21932839863407771,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0018690387661814876,
+          "repair_fpr": 0.00036935152925825123,
+          "vessel_fpr": 0.00169453700243504,
+          "rim_fpr": 0.001455522430988254,
+          "vessel_recall": 0.14288616530422582,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0020217996152761468,
+          "misses": 7,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 657.8875,
+          "fp": 833.15,
+          "fn": 895.4375,
+          "field_fpr": 0.004795909292462298,
+          "dice": 0.3381379587501331,
+          "precision": 0.36739497243818164,
+          "recall": 0.4205420575506329,
+          "zero_hit": 0.025,
+          "MA_recall": 0.16145315456056336,
+          "HE_recall": 0.22686898291374316,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.002527849779740194,
+          "repair_fpr": 0.00040523553818309704,
+          "vessel_fpr": 0.0017859195771975638,
+          "rim_fpr": 0.0014813807017189993,
+          "vessel_recall": 0.14289729254984307,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.0020217996152761468,
+          "misses": 2,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 437,
+          "extra_fp": 1221,
+          "extra_precision": 0.2635705669481303
+        },
+        "net": {
+          "tp": 691.5625,
+          "fp": 859.2125,
+          "fn": 861.7625,
+          "field_fpr": 0.0049463021209922705,
+          "dice": 0.3837139875978961,
+          "precision": 0.39104045133170934,
+          "recall": 0.508999812131812,
+          "zero_hit": 0.0,
+          "MA_recall": 0.2827961264896364,
+          "HE_recall": 0.35393390639812355,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.003697921345880946,
+          "repair_fpr": 0.0004065724561888275,
+          "vessel_fpr": 0.001887881936881166,
+          "rim_fpr": 0.0015023082593003116,
+          "vessel_recall": 0.1629142283382341,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.009712272843263372,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 3131,
+          "extra_fp": 3306,
+          "extra_precision": 0.48640671120087
+        },
+        "screen": {
+          "tp": 680.8625,
+          "fp": 845.225,
+          "fn": 872.4625,
+          "field_fpr": 0.004865450064037787,
+          "dice": 0.36835240567355887,
+          "precision": 0.3807361422710102,
+          "recall": 0.4891074101107831,
+          "zero_hit": 0.0125,
+          "MA_recall": 0.3495860164075427,
+          "HE_recall": 0.2898268598976405,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.0023978132567088594,
+          "repair_fpr": 0.00038872696685051864,
+          "vessel_fpr": 0.0017581595187475408,
+          "rim_fpr": 0.0014797834342343934,
+          "vessel_recall": 0.15803828568660747,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.003355929444029631,
+          "misses": 1,
+          "recovered": 6,
+          "lost": 0,
+          "extra_tp": 2275,
+          "extra_fp": 2187,
+          "extra_precision": 0.5098610488570148
+        },
+        "soft": {
+          "tp": 702.9875,
+          "fp": 885.3125,
+          "fn": 850.3375,
+          "field_fpr": 0.005101826202654829,
+          "dice": 0.38176985671342456,
+          "precision": 0.3749545754867686,
+          "recall": 0.538957312035159,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4324962724753375,
+          "HE_recall": 0.36609264690259435,
+          "EX_recall": 0.6994959741432785,
+          "disc_fpr": 0.003668130722074688,
+          "repair_fpr": 0.00044522297650330243,
+          "vessel_fpr": 0.0019123624842086323,
+          "rim_fpr": 0.0015233641416809514,
+          "vessel_recall": 0.16876162792892752,
+          "SE_recall": 0.5681049161498396,
+          "repair_recall": 0.008531659962041043,
+          "misses": 0,
+          "recovered": 7,
+          "lost": 0,
+          "extra_tp": 4045,
+          "extra_fp": 5394,
+          "extra_precision": 0.42854115902108275
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 80,
+            "difference": 0.012918927920741502,
+            "lower": 0.0020465748825236,
+            "upper": 0.026207798385030494,
+            "higher": 39,
+            "lower_count": 27,
+            "ties": 14
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.03273621886172434,
+            "lower": 0.015815635341341897,
+            "upper": 0.0539356002549351,
+            "higher": 48,
+            "lower_count": 0,
+            "ties": 32
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.0013951538849795915,
+            "lower": -0.010861716394378699,
+            "upper": 0.015476922516862005,
+            "higher": 29,
+            "lower_count": 37,
+            "ties": 14
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 9.131511997397528e-05,
+            "lower": 5.9634487319470556e-05,
+            "upper": 0.0001304408625629696,
+            "higher": 65,
+            "lower_count": 0,
+            "ties": 15
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.09393918608828421,
+            "lower": 0.06661663816396282,
+            "upper": 0.12310407043026517,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 22
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.0075405842796654595,
+            "lower": 0.0018634138235762605,
+            "upper": 0.01711670092244407,
+            "higher": 16,
+            "lower_count": 0,
+            "ties": 47
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 1.1127245617256137e-05,
+            "lower": 0.0,
+            "upper": 3.338173685176841e-05,
+            "higher": 1,
+            "lower_count": 0,
+            "ties": 62
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 80,
+            "difference": 0.058494956768504504,
+            "lower": 0.03411686886964853,
+            "upper": 0.08858876557161244,
+            "higher": 61,
+            "lower_count": 14,
+            "ties": 5
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.12119397344290336,
+            "lower": 0.08388613020232613,
+            "upper": 0.16419578782433253,
+            "higher": 71,
+            "lower_count": 0,
+            "ties": 9
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.025040632778507342,
+            "lower": -0.0013505430764908807,
+            "upper": 0.053589666406042874,
+            "higher": 46,
+            "lower_count": 29,
+            "ties": 5
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.00024170794850394704,
+            "lower": 0.00018199351058171282,
+            "upper": 0.00030906983608951775,
+            "higher": 73,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.21528215801735728,
+            "lower": 0.1778644893432757,
+            "upper": 0.25447306761861793,
+            "higher": 57,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.13460550776404584,
+            "lower": 0.08822242388400423,
+            "upper": 0.18655523441854255,
+            "higher": 55,
+            "lower_count": 0,
+            "ties": 8
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.020028063034008288,
+            "lower": 0.00895431241324339,
+            "upper": 0.03445814852059673,
+            "higher": 17,
+            "lower_count": 0,
+            "ties": 46
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 80,
+            "difference": 0.043133374844167294,
+            "lower": 0.02740468400960903,
+            "upper": 0.061539717973734025,
+            "higher": 65,
+            "lower_count": 11,
+            "ties": 4
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.10130157142187457,
+            "lower": 0.07022700154172724,
+            "upper": 0.13621234856123368,
+            "higher": 70,
+            "lower_count": 0,
+            "ties": 10
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.014736323717808164,
+            "lower": 2.41404707389575e-05,
+            "upper": 0.03043196163493004,
+            "higher": 43,
+            "lower_count": 33,
+            "ties": 4
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.00016085589154946192,
+            "lower": 0.00013076674657323646,
+            "upper": 0.00019388335610006984,
+            "higher": 77,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.28207204793526364,
+            "lower": 0.2368965048573953,
+            "upper": 0.326799813843788,
+            "higher": 58,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.07049846126356277,
+            "lower": 0.045728987245420585,
+            "upper": 0.09962580101826321,
+            "higher": 49,
+            "lower_count": 0,
+            "ties": 14
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.015152120382381657,
+            "lower": 0.006036143860855188,
+            "upper": 0.026801314683408267,
+            "higher": 16,
+            "lower_count": 0,
+            "ties": 47
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 80,
+            "difference": 0.056550825884032895,
+            "lower": 0.03612368455243655,
+            "upper": 0.07933981836033452,
+            "higher": 63,
+            "lower_count": 15,
+            "ties": 2
+          },
+          "recall": {
+            "n": 80,
+            "difference": 0.15115147334625037,
+            "lower": 0.10962413108120325,
+            "upper": 0.19652107595868534,
+            "higher": 75,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "precision": {
+            "n": 80,
+            "difference": 0.008954756933566507,
+            "lower": -0.012865981540842472,
+            "upper": 0.029855593596201237,
+            "higher": 44,
+            "lower_count": 34,
+            "ties": 2
+          },
+          "field_fpr": {
+            "n": 80,
+            "difference": 0.0003972320301665039,
+            "lower": 0.0003268830236858927,
+            "upper": 0.0004738993947592451,
+            "higher": 77,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 64,
+            "difference": 0.36498230400305837,
+            "lower": 0.31048345256495763,
+            "upper": 0.41910285280437176,
+            "higher": 61,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 63,
+            "difference": 0.1467642482685166,
+            "lower": 0.10144836166653462,
+            "upper": 0.19667448661970138,
+            "higher": 57,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "vessel_recall": {
+            "n": 63,
+            "difference": 0.025875462624701737,
+            "lower": 0.013316527630915764,
+            "upper": 0.040665020199842104,
+            "higher": 25,
+            "lower_count": 0,
+            "ties": 38
+          }
+        }
+      }
+    },
+    "lesion_confirm": {
+      "n": 40,
+      "positive": 40,
+      "counts": {
+        "tp": 40,
+        "fp": 40,
+        "fn": 40,
+        "field_fpr": 40,
+        "dice": 40,
+        "precision": 40,
+        "recall": 40,
+        "zero_hit": 40,
+        "MA_recall": 37,
+        "HE_recall": 31,
+        "EX_recall": 21,
+        "SE_recall": 29,
+        "disc_fpr": 40,
+        "repair_fpr": 40,
+        "vessel_fpr": 40,
+        "rim_fpr": 40,
+        "vessel_recall": 33,
+        "repair_recall": 28
+      },
+      "stats": {
+        "base": {
+          "tp": 510.9,
+          "fp": 916.175,
+          "fn": 735.275,
+          "field_fpr": 0.0038991633799086442,
+          "dice": 0.3827729340935167,
+          "precision": 0.4888886620497198,
+          "recall": 0.3818659371937192,
+          "zero_hit": 0.075,
+          "MA_recall": 0.06353643522015771,
+          "HE_recall": 0.1999531519545781,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340232631763885,
+          "disc_fpr": 0.0007496656077077034,
+          "repair_fpr": 0.0005619529415478541,
+          "vessel_fpr": 0.001671705152497986,
+          "rim_fpr": 0.010301325664267327,
+          "vessel_recall": 0.06941642898268957,
+          "repair_recall": 0.0010351966873706005,
+          "misses": 3,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 518.05,
+          "fp": 938.7,
+          "fn": 728.125,
+          "field_fpr": 0.0040338961469883906,
+          "dice": 0.3916021061605425,
+          "precision": 0.47464790417628056,
+          "recall": 0.40321374476668853,
+          "zero_hit": 0.025,
+          "MA_recall": 0.15770176854433524,
+          "HE_recall": 0.20194125921225362,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340232631763885,
+          "disc_fpr": 0.0018779705386932036,
+          "repair_fpr": 0.0006539617706534835,
+          "vessel_fpr": 0.0019374222073586709,
+          "rim_fpr": 0.010312491299995855,
+          "vessel_recall": 0.07133109806153776,
+          "repair_recall": 0.0015527950310559005,
+          "misses": 1,
+          "recovered": 2,
+          "lost": 0,
+          "extra_tp": 286,
+          "extra_fp": 901,
+          "extra_precision": 0.2409435551811289
+        },
+        "net": {
+          "tp": 548.25,
+          "fp": 950.075,
+          "fn": 697.925,
+          "field_fpr": 0.004096417547897791,
+          "dice": 0.42678943103170724,
+          "precision": 0.4966743278959509,
+          "recall": 0.4501717510191975,
+          "zero_hit": 0.0,
+          "MA_recall": 0.2696030507921238,
+          "HE_recall": 0.27327706524217726,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340831031045806,
+          "disc_fpr": 0.0025666522269738486,
+          "repair_fpr": 0.0005817051914186454,
+          "vessel_fpr": 0.0018898684174531721,
+          "rim_fpr": 0.010304107402670001,
+          "vessel_recall": 0.09062160336843843,
+          "repair_recall": 0.009383318544809227,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 1494,
+          "extra_fp": 1356,
+          "extra_precision": 0.5242105263157895
+        },
+        "screen": {
+          "tp": 543.675,
+          "fp": 946.625,
+          "fn": 702.5,
+          "field_fpr": 0.004077962121256605,
+          "dice": 0.4283676012548442,
+          "precision": 0.4916463986291843,
+          "recall": 0.45852454930354136,
+          "zero_hit": 0.0,
+          "MA_recall": 0.351653212326494,
+          "HE_recall": 0.2478519231492606,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5340831031045806,
+          "disc_fpr": 0.0014738026926044002,
+          "repair_fpr": 0.0005936892033335966,
+          "vessel_fpr": 0.0017671126225661973,
+          "rim_fpr": 0.01030839273681615,
+          "vessel_recall": 0.10794714238119002,
+          "repair_recall": 0.021592785664990632,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 1311,
+          "extra_fp": 1218,
+          "extra_precision": 0.5183867141162515
+        },
+        "soft": {
+          "tp": 564.625,
+          "fp": 985.525,
+          "fn": 681.55,
+          "field_fpr": 0.004308654993750329,
+          "dice": 0.43198008810283123,
+          "precision": 0.4683604975742671,
+          "recall": 0.4849296985266053,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4457021729854218,
+          "HE_recall": 0.2921011127180377,
+          "EX_recall": 0.6184524256031897,
+          "SE_recall": 0.5341130230686767,
+          "disc_fpr": 0.00290195700647164,
+          "repair_fpr": 0.0006248091104572238,
+          "vessel_fpr": 0.00195320190468911,
+          "rim_fpr": 0.010322014054475035,
+          "vessel_recall": 0.13275219628426668,
+          "repair_recall": 0.027630200630977025,
+          "misses": 0,
+          "recovered": 3,
+          "lost": 0,
+          "extra_tp": 2149,
+          "extra_fp": 2774,
+          "extra_precision": 0.43652244566321347
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 40,
+            "difference": 0.008829172067025801,
+            "lower": -0.0035975288948445483,
+            "upper": 0.022886749659376454,
+            "higher": 26,
+            "lower_count": 10,
+            "ties": 4
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.021347807572969307,
+            "lower": 0.009375031131169553,
+            "upper": 0.03806185430457749,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 9
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.014240757873439258,
+            "lower": -0.03445889663027923,
+            "upper": 0.0035226976731116805,
+            "higher": 11,
+            "lower_count": 25,
+            "ties": 4
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.00013473276707974639,
+            "lower": 7.906652606261408e-05,
+            "upper": 0.00021274735256622237,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.0941653333241775,
+            "lower": 0.06598607408194015,
+            "upper": 0.12443473435265645,
+            "higher": 29,
+            "lower_count": 0,
+            "ties": 8
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.001988107257675482,
+            "lower": 0.000454481530757086,
+            "upper": 0.0039134757479472905,
+            "higher": 6,
+            "lower_count": 0,
+            "ties": 25
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.0019146690788481831,
+            "lower": 0.0,
+            "upper": 0.004839439167797376,
+            "higher": 2,
+            "lower_count": 0,
+            "ties": 31
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 40,
+            "difference": 0.0440164969381906,
+            "lower": 0.020491510977556655,
+            "upper": 0.07224211771783373,
+            "higher": 33,
+            "lower_count": 7,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.06830581382547833,
+            "lower": 0.04004045673213724,
+            "upper": 0.10383938862784467,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "precision": {
+            "n": 40,
+            "difference": 0.007785665846231105,
+            "lower": -0.01867245245195166,
+            "upper": 0.0351653781518072,
+            "higher": 20,
+            "lower_count": 20,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.00019725416798914734,
+            "lower": 0.0001280428928606086,
+            "upper": 0.0002852389768878412,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.20606661557196607,
+            "lower": 0.1589524058380774,
+            "upper": 0.25373150065682937,
+            "higher": 32,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.07332391328759909,
+            "lower": 0.04384269922311488,
+            "upper": 0.10614905199665405,
+            "higher": 23,
+            "lower_count": 0,
+            "ties": 8
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.021205174385748846,
+            "lower": 0.007706534339246109,
+            "upper": 0.039708765809108426,
+            "higher": 11,
+            "lower_count": 0,
+            "ties": 22
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 40,
+            "difference": 0.045594667161327554,
+            "lower": 0.021809535096494297,
+            "upper": 0.07596459532346003,
+            "higher": 36,
+            "lower_count": 4,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.07665861210982226,
+            "lower": 0.0433314707836685,
+            "upper": 0.11953251760580867,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 40,
+            "difference": 0.0027577365794645495,
+            "lower": -0.02210359179563324,
+            "upper": 0.029832150067457965,
+            "higher": 18,
+            "lower_count": 22,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.00017879874134796097,
+            "lower": 0.00013377123516998643,
+            "upper": 0.00023255462506072713,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.28811677710633626,
+            "lower": 0.23473097283351474,
+            "upper": 0.342205648880589,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.047898771194682506,
+            "lower": 0.026328220647276298,
+            "upper": 0.0757173379717367,
+            "higher": 22,
+            "lower_count": 0,
+            "ties": 9
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.03853071339850045,
+            "lower": 0.016414063758199378,
+            "upper": 0.06519635319075616,
+            "higher": 12,
+            "lower_count": 0,
+            "ties": 21
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 40,
+            "difference": 0.049207154009314594,
+            "lower": 0.023240786535304505,
+            "upper": 0.08091203728800417,
+            "higher": 33,
+            "lower_count": 7,
+            "ties": 0
+          },
+          "recall": {
+            "n": 40,
+            "difference": 0.10306376133288617,
+            "lower": 0.06521499392808441,
+            "upper": 0.15096120691774098,
+            "higher": 37,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 40,
+            "difference": -0.02052816447545269,
+            "lower": -0.049777520017981136,
+            "upper": 0.008925814735570567,
+            "higher": 16,
+            "lower_count": 24,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 40,
+            "difference": 0.0004094916138416846,
+            "lower": 0.0003051438691592548,
+            "upper": 0.0005378854875355148,
+            "higher": 40,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 37,
+            "difference": 0.3821657377652641,
+            "lower": 0.3224344237223532,
+            "upper": 0.44333462173088367,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "HE_recall": {
+            "n": 31,
+            "difference": 0.09214796076345957,
+            "lower": 0.05722339450799918,
+            "upper": 0.13173599297279354,
+            "higher": 24,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.06333576730157711,
+            "lower": 0.030465986767795765,
+            "upper": 0.10409165728245326,
+            "higher": 17,
+            "lower_count": 0,
+            "ties": 16
+          }
+        }
+      }
+    },
+    "fresh": {
+      "n": 44,
+      "positive": 44,
+      "counts": {
+        "tp": 44,
+        "fp": 44,
+        "fn": 44,
+        "field_fpr": 44,
+        "dice": 44,
+        "precision": 44,
+        "recall": 44,
+        "zero_hit": 44,
+        "MA_recall": 38,
+        "HE_recall": 33,
+        "SE_recall": 21,
+        "disc_fpr": 44,
+        "repair_fpr": 44,
+        "vessel_fpr": 44,
+        "rim_fpr": 44,
+        "vessel_recall": 33,
+        "repair_recall": 26,
+        "EX_recall": 20
+      },
+      "stats": {
+        "base": {
+          "tp": 325.70454545454544,
+          "fp": 338.3181818181818,
+          "fn": 472.90909090909093,
+          "field_fpr": 0.0019424986143955247,
+          "dice": 0.3174704779041584,
+          "precision": 0.41093807087633094,
+          "recall": 0.33516605754186635,
+          "zero_hit": 0.11363636363636363,
+          "MA_recall": 0.09725032341144713,
+          "HE_recall": 0.21384242346509943,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.0025432397380185084,
+          "repair_fpr": 0.0001252471145951471,
+          "vessel_fpr": 0.0007774098581090321,
+          "rim_fpr": 0.0005944888522834668,
+          "vessel_recall": 0.032919314528556454,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 5,
+          "recovered": 0,
+          "lost": 0
+        },
+        "ring": {
+          "tp": 334.79545454545456,
+          "fp": 361.20454545454544,
+          "fn": 463.8181818181818,
+          "field_fpr": 0.0020834049175711042,
+          "dice": 0.33285550079284876,
+          "precision": 0.3983900596222558,
+          "recall": 0.3777373548774982,
+          "zero_hit": 0.0,
+          "MA_recall": 0.21206709369566965,
+          "HE_recall": 0.22366699940715049,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.004302501902090158,
+          "repair_fpr": 0.00016914425924507816,
+          "vessel_fpr": 0.0010052987854273067,
+          "rim_fpr": 0.0006169594637830419,
+          "vessel_recall": 0.03333442453270755,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 400,
+          "extra_fp": 1007,
+          "extra_precision": 0.28429282160625446
+        },
+        "net": {
+          "tp": 359.09090909090907,
+          "fp": 370.90909090909093,
+          "fn": 439.52272727272725,
+          "field_fpr": 0.0021401041385149533,
+          "dice": 0.37871106752608513,
+          "precision": 0.4348468021543201,
+          "recall": 0.443771416160361,
+          "zero_hit": 0.0,
+          "MA_recall": 0.3283413348083981,
+          "HE_recall": 0.3142371264101017,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.004244963281665765,
+          "repair_fpr": 0.0001375219283219875,
+          "vessel_fpr": 0.000875795714466732,
+          "rim_fpr": 0.0006035515509350095,
+          "vessel_recall": 0.056587748650000894,
+          "repair_recall": 0.008630811630599632,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 1469,
+          "extra_fp": 1434,
+          "extra_precision": 0.5060282466414054
+        },
+        "screen": {
+          "tp": 357.59090909090907,
+          "fp": 367.15909090909093,
+          "fn": 441.02272727272725,
+          "field_fpr": 0.0021170503040256364,
+          "dice": 0.3844557589495294,
+          "precision": 0.43367466197901794,
+          "recall": 0.4517400000996187,
+          "zero_hit": 0.0,
+          "MA_recall": 0.3946924481201574,
+          "HE_recall": 0.28324928376269826,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.0030043712896146405,
+          "repair_fpr": 0.00013225963023531754,
+          "vessel_fpr": 0.0008103270884384284,
+          "rim_fpr": 0.0005972347953672322,
+          "vessel_recall": 0.05670168370572543,
+          "repair_recall": 0.016323119322907323,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 1403,
+          "extra_fp": 1269,
+          "extra_precision": 0.5250748502994012
+        },
+        "soft": {
+          "tp": 374.20454545454544,
+          "fp": 405.79545454545456,
+          "fn": 424.40909090909093,
+          "field_fpr": 0.0023516573143026694,
+          "dice": 0.39188453377598226,
+          "precision": 0.40884581393851005,
+          "recall": 0.49387147617411925,
+          "zero_hit": 0.0,
+          "MA_recall": 0.4785494558257617,
+          "HE_recall": 0.3537260303028183,
+          "SE_recall": 0.5208841205736121,
+          "disc_fpr": 0.004262538941407337,
+          "repair_fpr": 0.00015248705149212033,
+          "vessel_fpr": 0.0008928882229778622,
+          "rim_fpr": 0.0006118504891015956,
+          "vessel_recall": 0.07082392717891337,
+          "repair_recall": 0.024248527248315253,
+          "EX_recall": 0.6239519022046467,
+          "misses": 0,
+          "recovered": 5,
+          "lost": 0,
+          "extra_tp": 2134,
+          "extra_fp": 2969,
+          "extra_precision": 0.41818538114834414
+        }
+      },
+      "paired": {
+        "ring": {
+          "dice": {
+            "n": 44,
+            "difference": 0.015385022888690354,
+            "lower": 0.0001637551510134476,
+            "upper": 0.03050569287015113,
+            "higher": 24,
+            "lower_count": 19,
+            "ties": 1
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.04257129733563182,
+            "lower": 0.019535169839173347,
+            "upper": 0.0778568661170325,
+            "higher": 34,
+            "lower_count": 0,
+            "ties": 10
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.012548011254075031,
+            "lower": -0.037344779240928015,
+            "upper": 0.008193838759774653,
+            "higher": 14,
+            "lower_count": 29,
+            "ties": 1
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.00014090630317557947,
+            "lower": 9.594958727118413e-05,
+            "upper": 0.00019412134879888312,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.11481677028422253,
+            "lower": 0.07172801503062187,
+            "upper": 0.16691388604808352,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 7
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.009824575942051066,
+            "lower": 0.001656629722871918,
+            "upper": 0.022771864467885133,
+            "higher": 11,
+            "lower_count": 0,
+            "ties": 22
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.00041511000415110004,
+            "lower": 0.0,
+            "upper": 0.0012453300124533001,
+            "higher": 1,
+            "lower_count": 0,
+            "ties": 32
+          }
+        },
+        "net": {
+          "dice": {
+            "n": 44,
+            "difference": 0.06124058962192669,
+            "lower": 0.037232850657528654,
+            "upper": 0.08752307854279778,
+            "higher": 38,
+            "lower_count": 6,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.10860535861849457,
+            "lower": 0.06998001945907566,
+            "upper": 0.15731309434862725,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 44,
+            "difference": 0.023908731277989138,
+            "lower": -0.0004066431035436758,
+            "upper": 0.0503248146145132,
+            "higher": 25,
+            "lower_count": 19,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.00019760552411942866,
+            "lower": 0.00013755520930661285,
+            "upper": 0.0002663427294475718,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.2310910113969509,
+            "lower": 0.1815058077178691,
+            "upper": 0.28706060928823074,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.10039470294500233,
+            "lower": 0.06117904870019053,
+            "upper": 0.1472172621709092,
+            "higher": 28,
+            "lower_count": 0,
+            "ties": 5
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.02366843412144443,
+            "lower": 0.004093332651764607,
+            "upper": 0.04972052217337604,
+            "higher": 8,
+            "lower_count": 0,
+            "ties": 25
+          }
+        },
+        "screen": {
+          "dice": {
+            "n": 44,
+            "difference": 0.06698528104537096,
+            "lower": 0.041441598997433736,
+            "upper": 0.0948704022526147,
+            "higher": 40,
+            "lower_count": 4,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.11657394255775219,
+            "lower": 0.07573405252544634,
+            "upper": 0.16645617201945623,
+            "higher": 41,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "precision": {
+            "n": 44,
+            "difference": 0.02273659110268693,
+            "lower": -0.0002528097111430059,
+            "upper": 0.049053842457312764,
+            "higher": 26,
+            "lower_count": 18,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.00017455168963011178,
+            "lower": 0.0001367427525933495,
+            "upper": 0.0002148339027591463,
+            "higher": 43,
+            "lower_count": 0,
+            "ties": 1
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.2974421247087102,
+            "lower": 0.23998172771797974,
+            "upper": 0.35854489479067114,
+            "higher": 35,
+            "lower_count": 0,
+            "ties": 3
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.06940686029759886,
+            "lower": 0.041357351658993034,
+            "upper": 0.10253259444070054,
+            "higher": 27,
+            "lower_count": 0,
+            "ties": 6
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.023782369177168982,
+            "lower": 0.0065362020860847934,
+            "upper": 0.04666108027116719,
+            "higher": 10,
+            "lower_count": 0,
+            "ties": 23
+          }
+        },
+        "soft": {
+          "dice": {
+            "n": 44,
+            "difference": 0.07441405587182383,
+            "lower": 0.04501095322780797,
+            "upper": 0.10713035555372089,
+            "higher": 38,
+            "lower_count": 6,
+            "ties": 0
+          },
+          "recall": {
+            "n": 44,
+            "difference": 0.158705418632253,
+            "lower": 0.11012625204296414,
+            "upper": 0.21332042742369947,
+            "higher": 42,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "precision": {
+            "n": 44,
+            "difference": -0.0020922569378209023,
+            "lower": -0.0312749954262637,
+            "upper": 0.028737001003927447,
+            "higher": 19,
+            "lower_count": 25,
+            "ties": 0
+          },
+          "field_fpr": {
+            "n": 44,
+            "difference": 0.0004091586999071448,
+            "lower": 0.00032526346493217556,
+            "upper": 0.0005006094606759397,
+            "higher": 44,
+            "lower_count": 0,
+            "ties": 0
+          },
+          "MA_recall": {
+            "n": 38,
+            "difference": 0.3812991324143146,
+            "lower": 0.3167004339461033,
+            "upper": 0.45055013849272435,
+            "higher": 36,
+            "lower_count": 0,
+            "ties": 2
+          },
+          "HE_recall": {
+            "n": 33,
+            "difference": 0.13988360683771892,
+            "lower": 0.0893580936447186,
+            "upper": 0.19893564211344103,
+            "higher": 29,
+            "lower_count": 0,
+            "ties": 4
+          },
+          "vessel_recall": {
+            "n": 33,
+            "difference": 0.03790461265035693,
+            "lower": 0.011328787233881987,
+            "upper": 0.07270468340751172,
+            "higher": 11,
+            "lower_count": 0,
+            "ties": 22
+          }
+        }
+      }
+    },
+    "round_holdout": {
+      "n": 32,
+      "positive": 0,
+      "counts": {
+        "tp": 32,
+        "fp": 32,
+        "fn": 32,
+        "field_fpr": 32,
+        "disc_fpr": 32,
+        "repair_fpr": 32,
+        "vessel_fpr": 32,
+        "rim_fpr": 32
+      },
+      "stats": {
+        "base": {
+          "tp": 0.0,
+          "fp": 1137.375,
+          "fn": 0.0,
+          "field_fpr": 0.006290567809714114,
+          "disc_fpr": 0.0005156765676567656,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.0011494266371459667,
+          "rim_fpr": 0.0006436875508926366
+        },
+        "ring": {
+          "tp": 0.0,
+          "fp": 1164.0,
+          "fn": 0.0,
+          "field_fpr": 0.006437928781418236,
+          "disc_fpr": 0.0014607621641745173,
+          "repair_fpr": 0.001205549152401852,
+          "vessel_fpr": 0.0012103755984211755,
+          "rim_fpr": 0.0006613325687829807,
+          "extra_tp": 0,
+          "extra_fp": 852,
+          "extra_precision": 0.0
+        },
+        "net": {
+          "tp": 0.0,
+          "fp": 1156.46875,
+          "fn": 0.0,
+          "field_fpr": 0.006403997015171716,
+          "disc_fpr": 0.0012968940396521848,
+          "repair_fpr": 0.0011957299737786963,
+          "vessel_fpr": 0.0011682407558498498,
+          "rim_fpr": 0.0006927684038435858,
+          "extra_tp": 0,
+          "extra_fp": 611,
+          "extra_precision": 0.0
+        },
+        "screen": {
+          "tp": 0.0,
+          "fp": 1160.46875,
+          "fn": 0.0,
+          "field_fpr": 0.0064232569978641355,
+          "disc_fpr": 0.001031690296498999,
+          "repair_fpr": 0.001203066986182984,
+          "vessel_fpr": 0.0011873731587461436,
+          "rim_fpr": 0.0006675174954423089,
+          "extra_tp": 0,
+          "extra_fp": 739,
+          "extra_precision": 0.0
+        },
+        "soft": {
+          "tp": 0.0,
+          "fp": 1193.4375,
+          "fn": 0.0,
+          "field_fpr": 0.006611118528478616,
+          "disc_fpr": 0.0016398824913466217,
+          "repair_fpr": 0.0012126663842646037,
+          "vessel_fpr": 0.0012289216928441943,
+          "rim_fpr": 0.0007013685363810708,
+          "extra_tp": 0,
+          "extra_fp": 1794,
+          "extra_precision": 0.0
+        }
+      },
+      "paired": {
+        "ring": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.00014736097170412225,
+            "lower": 0.0001023012036735165,
+            "upper": 0.00019626397650367774,
+            "higher": 30,
+            "lower_count": 0,
+            "ties": 2
+          }
+        },
+        "net": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.00011342920545760304,
+            "lower": 5.4491975538001167e-05,
+            "upper": 0.00019618171095315529,
+            "higher": 25,
+            "lower_count": 0,
+            "ties": 7
+          }
+        },
+        "screen": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.00013268918815002222,
+            "lower": 8.705635105669892e-05,
+            "upper": 0.0001903973270942579,
+            "higher": 29,
+            "lower_count": 0,
+            "ties": 3
+          }
+        },
+        "soft": {
+          "field_fpr": {
+            "n": 32,
+            "difference": 0.00032055071876450284,
+            "lower": 0.0002159887603786345,
+            "upper": 0.00045794194191048116,
+            "higher": 31,
+            "lower_count": 0,
+            "ties": 1
+          }
+        }
+      }
+    }
+  }
+}

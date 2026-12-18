@@ -1,0 +1,26 @@
+{
+  "train": "06bffe591abd85dd989bb07d1199bdb48bf8eb4ac7d4984a9314b11bf74db505",
+  "fit": "b0e7d7febcdaf3f5a9aa02410c1bffbee047963bc3f6ec3d797d07ee9edddd2d",
+  "infer": "4171b0f5803f273564efc5fc5c696c10f3f8549c084e953ef100d7279100928c",
+  "network": "f6ff5a20724546efd96ffb9242b1cda3e5143b5d15d195bf93682166e19a19de",
+  "base": "8bb5421cbd1f717668a85aadb63663bfa9a67763d13bead4382c5b717bd8db74",
+  "logic": "65ae043524953b0ee2b1016f27dca059818ebdea0d270d278622c8173ca28577",
+  "base_arm": "balanced",
+  "arms": [
+    "A",
+    "AC",
+    "AD",
+    "ACD",
+    "B",
+    "BC",
+    "BD",
+    "BCD",
+    "AB",
+    "ABC",
+    "ABD",
+    "ABCD"
+  ],
+  "budget": 0.0003,
+  "strict": 0.0001,
+  "design": "A white top-hat and local contrast. B EX/SE specialist. C soft disc and glare discount. D positive PCA residual support. Additions only. Per-arm limits average added false positive fraction on 80 development images on each grid. Primary: highest combined mean Dice among arms at standard budget, require no development Dice loss and select for tiny EX covered25 among arms within .005 of best mean Dice. Also report strict and max development Dice cuts. The 44/40/32 groups remain untouched for threshold selection."
+}

@@ -1,0 +1,321 @@
+{
+  "source": {
+    "source": "https://springernature.figshare.com/articles/dataset/Open_Fundus_Photograph_Dataset_with_Pathologic_Myopia_Recognition_and_Anatomical_Structure_Annotation/21299148",
+    "doi": "10.6084/m9.figshare.21299148.v1",
+    "bytes": 1659253782,
+    "md5": "28636601413706884ea89ec1be835e94",
+    "official_file_id": 37786152,
+    "license": {
+      "value": 2,
+      "name": "CC0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "path": "retina_centers\\data\\external\\palm\\PALM.zip",
+    "sha256": "21cd568a00a50287370572ea81b50847085819bd2f732331ee9cdc6367e6cd1f"
+  },
+  "counts": {
+    "Training": {
+      "images": 400,
+      "fovea": 397,
+      "od": 381,
+      "fov_fallback": 0
+    },
+    "Validation": {
+      "images": 400,
+      "fovea": 397,
+      "od": 379,
+      "fov_fallback": 0
+    },
+    "Testing": {
+      "images": 400,
+      "fovea": 398,
+      "od": 384,
+      "fov_fallback": 0
+    }
+  },
+  "clean_counts": {
+    "Training": {
+      "images": 399,
+      "fovea": 396,
+      "od": 380
+    },
+    "Validation": {
+      "images": 396,
+      "fovea": 393,
+      "od": 375
+    },
+    "Testing": {
+      "images": 384,
+      "fovea": 382,
+      "od": 368
+    }
+  },
+  "excluded_duplicates": [
+    {
+      "image_id": "PALM_Training_P0072",
+      "retained": "PALM_Training_P0014",
+      "split": "Training"
+    },
+    {
+      "image_id": "PALM_Validation_V0160",
+      "retained": "PALM_Validation_V0107",
+      "split": "Validation"
+    },
+    {
+      "image_id": "PALM_Validation_V0163",
+      "retained": "PALM_Training_P0056",
+      "split": "Validation"
+    },
+    {
+      "image_id": "PALM_Validation_V0252",
+      "retained": "PALM_Training_P0057",
+      "split": "Validation"
+    },
+    {
+      "image_id": "PALM_Validation_V0320",
+      "retained": "PALM_Validation_V0268",
+      "split": "Validation"
+    },
+    {
+      "image_id": "PALM_Testing_T0001",
+      "retained": "PALM_Training_P0102",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0034",
+      "retained": "PALM_Training_P0177",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0059",
+      "retained": "PALM_Training_P0165",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0066",
+      "retained": "PALM_Training_P0128",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0069",
+      "retained": "PALM_Validation_V0040",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0084",
+      "retained": "PALM_Training_N0080",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0174",
+      "retained": "PALM_Validation_V0008",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0194",
+      "retained": "PALM_Testing_T0008",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0218",
+      "retained": "PALM_Validation_V0261",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0228",
+      "retained": "PALM_Training_N0081",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0241",
+      "retained": "PALM_Training_P0176",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0286",
+      "retained": "PALM_Testing_T0249",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0295",
+      "retained": "PALM_Validation_V0072",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0334",
+      "retained": "PALM_Validation_V0190",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0351",
+      "retained": "PALM_Training_P0129",
+      "split": "Testing"
+    },
+    {
+      "image_id": "PALM_Testing_T0390",
+      "retained": "PALM_Testing_T0337",
+      "split": "Testing"
+    }
+  ],
+  "exact_byte_duplicates": [
+    [
+      "PALM_Training_N0080",
+      "PALM_Testing_T0084"
+    ],
+    [
+      "PALM_Training_N0081",
+      "PALM_Testing_T0228"
+    ],
+    [
+      "PALM_Training_P0014",
+      "PALM_Training_P0072"
+    ],
+    [
+      "PALM_Training_P0102",
+      "PALM_Testing_T0001"
+    ],
+    [
+      "PALM_Training_P0128",
+      "PALM_Testing_T0066"
+    ],
+    [
+      "PALM_Training_P0129",
+      "PALM_Testing_T0351"
+    ],
+    [
+      "PALM_Training_P0165",
+      "PALM_Testing_T0059"
+    ],
+    [
+      "PALM_Training_P0176",
+      "PALM_Testing_T0241"
+    ],
+    [
+      "PALM_Training_P0177",
+      "PALM_Testing_T0034"
+    ],
+    [
+      "PALM_Validation_V0040",
+      "PALM_Testing_T0069"
+    ],
+    [
+      "PALM_Validation_V0072",
+      "PALM_Testing_T0295"
+    ],
+    [
+      "PALM_Validation_V0107",
+      "PALM_Validation_V0160"
+    ],
+    [
+      "PALM_Validation_V0190",
+      "PALM_Testing_T0334"
+    ],
+    [
+      "PALM_Testing_T0008",
+      "PALM_Testing_T0194"
+    ],
+    [
+      "PALM_Testing_T0249",
+      "PALM_Testing_T0286"
+    ],
+    [
+      "PALM_Testing_T0337",
+      "PALM_Testing_T0390"
+    ]
+  ],
+  "exact_decoded_pixel_duplicates": [
+    [
+      "PALM_Training_N0080",
+      "PALM_Testing_T0084"
+    ],
+    [
+      "PALM_Training_N0081",
+      "PALM_Testing_T0228"
+    ],
+    [
+      "PALM_Training_P0014",
+      "PALM_Training_P0072"
+    ],
+    [
+      "PALM_Training_P0056",
+      "PALM_Validation_V0163"
+    ],
+    [
+      "PALM_Training_P0057",
+      "PALM_Validation_V0252"
+    ],
+    [
+      "PALM_Training_P0102",
+      "PALM_Testing_T0001"
+    ],
+    [
+      "PALM_Training_P0128",
+      "PALM_Testing_T0066"
+    ],
+    [
+      "PALM_Training_P0129",
+      "PALM_Testing_T0351"
+    ],
+    [
+      "PALM_Training_P0165",
+      "PALM_Testing_T0059"
+    ],
+    [
+      "PALM_Training_P0176",
+      "PALM_Testing_T0241"
+    ],
+    [
+      "PALM_Training_P0177",
+      "PALM_Testing_T0034"
+    ],
+    [
+      "PALM_Validation_V0008",
+      "PALM_Testing_T0174"
+    ],
+    [
+      "PALM_Validation_V0040",
+      "PALM_Testing_T0069"
+    ],
+    [
+      "PALM_Validation_V0072",
+      "PALM_Testing_T0295"
+    ],
+    [
+      "PALM_Validation_V0107",
+      "PALM_Validation_V0160"
+    ],
+    [
+      "PALM_Validation_V0190",
+      "PALM_Testing_T0334"
+    ],
+    [
+      "PALM_Validation_V0261",
+      "PALM_Testing_T0218"
+    ],
+    [
+      "PALM_Validation_V0268",
+      "PALM_Validation_V0320"
+    ],
+    [
+      "PALM_Testing_T0008",
+      "PALM_Testing_T0194"
+    ],
+    [
+      "PALM_Testing_T0249",
+      "PALM_Testing_T0286"
+    ],
+    [
+      "PALM_Testing_T0337",
+      "PALM_Testing_T0390"
+    ]
+  ],
+  "cross_idrid_overlaps": [],
+  "annotation_order": [
+    "fovea",
+    "optic_disc"
+  ],
+  "invisible_fovea": "Official (0,0) excluded from that head loss and metrics; missing OD masks excluded likewise",
+  "optic_disc_target": "Mean x/y of all zero-valued foreground pixels in the original-size official disc mask; different annotation definition from IDRiD point labels",
+  "split_policy": "Preserve official assignments. Within each decoded-pixel group retain first sorted image, priority Training > Validation > Testing; exclude later duplicate copies from training and evaluation. Testing otherwise held out until selection frozen",
+  "subject_policy": "Publication describes patient-disjoint splits, but actual archive contains exact cross-split duplicates; remove these explicitly. Subject IDs unavailable; pixel duplicate audit is not proof of patient separation"
+}

@@ -1,0 +1,17 @@
+{
+  "keys": [
+    "base",
+    "raw5",
+    "raw12_fixed",
+    "C",
+    "raw12",
+    "input_A",
+    "input_B",
+    "input_AB",
+    "input_limited"
+  ],
+  "code": "a9afbc878afed6c21cc6b150649ae7406595cac588b4f2d70fc01a090ac7e56d",
+  "selection": "7e5d7b1edd8075ec7792a7a7188216f2d1ab2ce2d2fa5661b3c3b407824232f8",
+  "limited": "061120337cbcf63bc0971e2abe9eff2e7147393e3682dc3a1efb33adc1cbd8b3",
+  "plan": "Exploratory after comparing raw12 and C. Reuse locked cutoffs. Check fixed raw5 threshold, then A, B, AB, and joint limited additions directly to raw12."
+}

@@ -1,0 +1,42 @@
+{
+ "recommendation": "joint",
+ "baseline": "6.4 balanced ABC",
+ "union": [
+  "dots",
+  "area"
+ ],
+ "output": "stage65_joint.png",
+ "models": [
+  "HI1024",
+  "HIDEF1024",
+  "HIDEF0"
+ ],
+ "development": "TJDR train 60 OOF, reviewed for model choice",
+ "variants": [
+  "base",
+  "guard",
+  "balanced",
+  "joint",
+  "recall",
+  "boost",
+  "area",
+  "dots"
+ ],
+ "sha256": {
+  "selection65.py": "bbc5d43e039394db8022c507883000d05b5f71019982dd7c74ca10504c2fb563",
+  "gated65.py": "4a326eb2dcd43ef4e3f543610bcf6c6a34d475201667d2cb6f61532b1ff505b7",
+  "adaptive65.py": "008a624482d3b2f3f37d4190455ba5a9e6da1ecccb8258ee4bf1aad9eadefc0f",
+  "blend65.py": "52290b13612890529a4f2df4cfc06dbbb0439a8e21df822c4237bb0c2b14e9b4",
+  "propose65.py": "506e4b8012b492342161d4d21902e325aeac75182e0be8108b1eb10b3ba5e0da",
+  "fit65.py": "953a943ba7acf863471ebaeb9fecc9a8088a20c91d5039e343e97578a9793043",
+  "infer65.py": "56336aaa5eaafb9b18ee5e7c9f4bb69b374a7c82e4840ef4051ce5588627ccdf",
+  "repair65.py": "847432508d2e0e9312efdb18e767330054636a7496639ff10919b0e5e41fec08",
+  "patches65.py": "510359b419a1133ded3cc149a9c9b1367b99b2ecbfb77190324712bb5684f76e",
+  "run_image.py": "e96d258c999ff83a08e11f6cf5b4da4bdcec5638628f0ca29f28b7620f5e1094",
+  "repair.pt": "5be3abbed553926033042ff690bc3bba458ebae22c68b238be020bc8dcd79aa9",
+  "release/metrics.json": "bdfc29d23144073d06e31285f88d8d74ce031abcc7f24496c8735315bb31db41",
+  "release/training.csv": "42771f4dfbf709bba2f4eeb8948b74db30a5e301be235e4e42d8f14988e70c04",
+  "release/verified.json": "905287da8e37ef5610356254976b17db348ddd5a2ba5b99d2267d97722d8c3c3",
+  "release/replay.json": "a320ea07ed80d9ad8d7ecab8710a75fd872d012e5be8ac515c04ab6090e512c7"
+ }
+}

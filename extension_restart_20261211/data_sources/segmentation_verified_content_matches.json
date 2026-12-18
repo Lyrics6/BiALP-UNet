@@ -1,0 +1,167 @@
+[
+  {
+    "segmentation_image": "IDRiD_58",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_356",
+    "thumbnail_mean_abs_error": 0.5760091145833334,
+    "second_best_error": 5.881673177083333,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_356.jpg",
+    "full_resolution_mae": 1.4514842942066353,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_59",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_128",
+    "thumbnail_mean_abs_error": 0.4730631510416667,
+    "second_best_error": 6.129313151041667,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_128.jpg",
+    "full_resolution_mae": 1.0723613214650065,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_62",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_073",
+    "thumbnail_mean_abs_error": 0.5098470052083334,
+    "second_best_error": 0.5098470052083334,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_073.jpg",
+    "full_resolution_mae": 0.9624750850732293,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_63",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_059",
+    "thumbnail_mean_abs_error": 0.5288899739583334,
+    "second_best_error": 5.840006510416667,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_059.jpg",
+    "full_resolution_mae": 1.2375230479449661,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_67",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_027",
+    "thumbnail_mean_abs_error": 0.58544921875,
+    "second_best_error": 4.759602864583333,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_027.jpg",
+    "full_resolution_mae": 1.4260935600264129,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_69",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_327",
+    "thumbnail_mean_abs_error": 0.62646484375,
+    "second_best_error": 0.62646484375,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_327.jpg",
+    "full_resolution_mae": 1.5327145162093325,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_71",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_066",
+    "thumbnail_mean_abs_error": 0.5625,
+    "second_best_error": 5.931559244791667,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_066.jpg",
+    "full_resolution_mae": 1.3110488037778103,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_72",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_328",
+    "thumbnail_mean_abs_error": 0.58984375,
+    "second_best_error": 5.201334635416667,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_328.jpg",
+    "full_resolution_mae": 1.6023537290723349,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_73",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_020",
+    "thumbnail_mean_abs_error": 0.526123046875,
+    "second_best_error": 7.216796875,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_020.jpg",
+    "full_resolution_mae": 1.1358432610909637,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_74",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_329",
+    "thumbnail_mean_abs_error": 0.5426432291666666,
+    "second_best_error": 6.633544921875,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_329.jpg",
+    "full_resolution_mae": 1.2374612519390407,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_76",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_313",
+    "thumbnail_mean_abs_error": 0.11922200520833333,
+    "second_best_error": 5.742594401041667,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_313.jpg",
+    "full_resolution_mae": 0.6765539457295684,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_77",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_057",
+    "thumbnail_mean_abs_error": 0.5077311197916666,
+    "second_best_error": 6.576904296875,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_057.jpg",
+    "full_resolution_mae": 1.2106247259576415,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_78",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_058",
+    "thumbnail_mean_abs_error": 0.5712890625,
+    "second_best_error": 7.510904947916667,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_058.jpg",
+    "full_resolution_mae": 1.6136854351836325,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_79",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_309",
+    "thumbnail_mean_abs_error": 0.13631184895833334,
+    "second_best_error": 6.231770833333333,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_309.jpg",
+    "full_resolution_mae": 0.8470567141032898,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  },
+  {
+    "segmentation_image": "IDRiD_81",
+    "nearest_source": "teacher",
+    "nearest_id": "IDRiD_186",
+    "thumbnail_mean_abs_error": 0.4801432291666667,
+    "second_best_error": 10.104085286458334,
+    "corresponding_source_path": "retina_centers\\data\\idrid\\images\\IDRiD_186.jpg",
+    "full_resolution_mae": 1.463404454422061,
+    "full_resolution_p95_difference": 4.0,
+    "normal_PCA_role": null
+  }
+]

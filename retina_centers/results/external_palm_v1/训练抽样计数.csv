@@ -1,0 +1,7 @@
+﻿model,steps,draws,idrid_draws,palm_draws,idrid_unique_sampled,palm_unique_sampled
+control_a,300,1800,1800,0,83,0
+control_b,300,1800,1800,0,83,0
+control_full,300,1800,1800,0,405,0
+mixed_a,300,1800,900,900,83,368
+mixed_b,300,1800,900,900,83,353
+mixed_full,300,1800,900,900,362,350

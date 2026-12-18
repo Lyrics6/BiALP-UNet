@@ -1,0 +1,10 @@
+{
+  "code": "e4be64e78a544456e403e1427673ab5aaf1c8562555419704e74650252155e8d",
+  "primary": "61228cf7fbe7485e6dc636b9e185294b3172b030e377944cb7dc858278b56cea",
+  "reason": "After first two resolutions. Test equal-weight multi-scale scores as an exploratory control. No new weights.",
+  "keys": [
+    "meanF",
+    "meanW"
+  ],
+  "rule": "Mean of 960/1536/1920 in aligned coordinates. Threshold from prior 80 using same Dice grid, compare to 960F."
+}
