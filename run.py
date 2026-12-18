@@ -1,4 +1,4 @@
-"""Official RetinaPCA-UNet entry point. Each result folder contains lesions.png."""
+"""Official BiALP-UNet entry point. Each result folder contains lesions.png."""
 import argparse
 from pathlib import Path
 import subprocess

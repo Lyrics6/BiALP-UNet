@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:24px;background:#0b1723;color:#e7edf4;font:16px/1.65 system-ui,sans-serif}small,a,strong{color:#78decd}h1,h2,p{margin:10px 0}h1{font-size:clamp(23px,4vw,34px)}nav,header{display:flex;gap:14px;align-items:center;flex-wrap:wrap}select,button{border:1px solid #435565;background:#1c3546;color:#fff;border-radius:6px;font:inherit;padding:4px 10px;cursor:pointer}main{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}figure{margin:0;background:#162838;padding:12px;border-radius:12px}figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}.crop{overflow:hidden;position:relative;width:100%;background:black}img{position:absolute;top:0;left:0}.over{width:100%}.off .over,.crop:hover .over{display:none}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:7px 10px;border-bottom:1px solid #304352}th:first-child,td:first-child{text-align:left}.main{background:#134345;color:#99ffdf;font-weight:bold}.scroll{overflow:auto}p{color:#cfdae6}nav{margin:18px 0}section{border-top:1px solid #355064;padding-top:16px;margin-top:20px}@media(max-width:620px){body{padding:12px}main{grid-template-columns:1fr}}
 </style>
-<small>RetinaPCA-UNet　/　正式版　/　视盘误报复核</small>
+<small>BiALP-UNet　/　正式版　/　视盘误报复核</small>
 <h1>保住已命中的病灶，减少视盘里的误报</h1>
 <p>采用 <strong>B+C+D</strong> 后，15 张课堂配对图中的视盘内误报由 285,823 降至 73,077 像素，减少 <strong>74.43%</strong>。全图误报减少 4.31%。三组病灶数据共保留原有 7,554 块命中，仍有 4 块的覆盖面积略有减少。</p>
 <nav><label>图号 <select id="photo"></select></label><label>比较方案 <select id="variant"></select></label><button id="toggle">查看定位图</button></nav>
