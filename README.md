@@ -4,7 +4,7 @@
 
 数字图像处理课程项目，最终版本为 **6.5 均衡融合版（joint）**。从彩色眼底照片开始，先定位视盘和黄斑，再估计正常背景。U-Net 利用原图与重建差异预测疑点，再反馈给 PCA 调整重建权重。最后分开补检微小病灶和低对比度大片区域，输出原图坐标的病灶候选掩膜。
 
-[项目介绍](docs/项目介绍.md) · [课堂展示说明](teacher65/展示结果/展示说明.md) · [最终版方案对照](stage6/experiments65/release/方案对比.csv) · [权重下载](https://github.com/Lyrics6/RetinaCoPCA/releases/tag/v6.5)
+[项目介绍](docs/项目介绍.md) · [课堂展示说明](teacher65/展示结果/展示说明.md) · [外部结果与案例](docs/外部数据库结果.md) · [最终版方案对照](stage6/experiments65/release/方案对比.csv) · [权重下载](https://github.com/Lyrics6/RetinaCoPCA/releases/tag/v6.5)
 
 ![从原图到异常检测](teacher65/展示结果/展示图/IDRiD_186_拓展.jpg)
 

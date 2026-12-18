@@ -1,8 +1,8 @@
 # 6.5 病灶补检实验与版本选择
 
-2026 年 12 月 18 日正式确定 **6.5 均衡融合版（joint）** 为最终版本。取 `stage65_joint.png` 作为正式输出，`stage65_balanced.png` 属于限面积对照。见 [最终版本清单](release/final_joint.json) 和 [全项目总结](../../项目总结_6.5.md)。
+2026 年 12 月 18 日正式确定 **6.5 均衡融合版（joint）** 为最终版本。取 `stage65_joint.png` 作为正式输出，`stage65_balanced.png` 属于限面积对照。见 [最终版本清单](release/final_joint.json) 和 [全项目总结](../../docs/项目介绍.md)。
 
-打开 [交互对照页](index.html) 可查看版本、分支贡献和局部覆盖。最终记录以 [release](release/) 为准，`final`、`gated`、`adaptive` 和 `comparison` 是过程实验。5.6 和 6.4 的原版本均保留。
+[方案对比表](release/方案对比.csv)汇总了各版本结果。最终记录以 [release](release/) 为准，`final`、`gated`、`adaptive` 和 `comparison` 是过程实验。5.6 和 6.4 的对照结果见各阶段目录。
 
 ## 如何选版本
 

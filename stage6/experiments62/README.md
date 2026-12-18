@@ -1,6 +1,6 @@
 # 6.2 大出血与软性渗出补检
 
-从本项目中打开 [五折对照页](index.html)，默认显示 386。可以切换候选、查看 100 块大病灶和附近的新增误报。原图和掩膜按项目内相对路径加载，请保留目录结构。
+从本项目中打开 五折对照页，默认显示 386。可以切换候选、查看 100 块大病灶和附近的新增误报。原图和掩膜按项目内相对路径加载，请保留目录结构。
 
 ## 如何选
 
@@ -47,7 +47,7 @@ $python = '.\retina_centers\.venv_heatmap\Scripts\python.exe'
 & $python -X utf8 -B stage6/experiments62/run_image.py --image TJDR/train/image/TJDR_train_386.png --output stage6/experiments62/new386
 ```
 
-已有 [386 单图结果](demo386/added.json)。输出 base56、recall.png、size65.png、vote.png、field.png 和 added.json。按原始文件 SHA-256 识别 60 张留出图，重新编码的副本会按新图处理，不能用于复核五折分数。新图对含 A 的分支平均五折网络输出，其他分支用 DDR 对照权重。没有在 60 张上另训全量模型。
+已有 386 单图结果。输出 base56、recall.png、size65.png、vote.png、field.png 和 added.json。按原始文件 SHA-256 识别 60 张留出图，重新编码的副本会按新图处理，不能用于复核五折分数。新图对含 A 的分支平均五折网络输出，其他分支用 DDR 对照权重。没有在 60 张上另训全量模型。
 
 完整实验依赖原项目的 6.1 输出、历史开发图和回查结果。脚本会复用已有训练和预测缓存。在相同环境下按以下顺序运行，可重新生成各表和本地页面。
 

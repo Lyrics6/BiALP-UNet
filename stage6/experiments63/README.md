@@ -1,6 +1,6 @@
 # 6.3 低对比度与完全漏检实验
 
-在原项目目录中打开 [交互报告](index.html)。默认显示 406 的第 11 块出血，可切换 6 块弱对比度出血、16 块原来完全漏掉的大病灶、此次找回的病灶和全部 100 块。点击图像可查看原图。6.2 偏召回版作为本轮基线，5.6、6.1 和 6.2 均保留。
+在原项目目录中打开 交互报告。默认显示 406 的第 11 块出血，可切换 6 块弱对比度出血、16 块原来完全漏掉的大病灶、此次找回的病灶和全部 100 块。点击图像可查看原图。6.2 偏召回版作为本轮基线，5.6、6.1 和 6.2 均保留。
 
 ## 选择建议
 
@@ -36,7 +36,7 @@ $python = '.\retina_centers\.venv_heatmap\Scripts\python.exe'
 & $python -X utf8 -B stage6/experiments63/run_image.py --image TJDR/train/image/TJDR_train_406.png --output stage6/experiments63/replay406
 ```
 
-原图哈希匹配 60 张图时使用对应留出折。其他输入使用五折平均，不要把重编码副本当作留出图。recall.png 是 6.2 输入掩膜，stage63_guard.png 是本轮限制误报版。已复核 [406 的单图结果](demo406/stage63.json) 与批量保存的四版掩膜相同。
+原图哈希匹配 60 张图时使用对应留出折。其他输入使用五折平均，不要把重编码副本当作留出图。recall.png 是 6.2 输入掩膜，stage63_guard.png 是本轮限制误报版。已复核 406 的单图结果 与批量保存的四版掩膜相同。
 
 完整复算依赖原项目的历史模型、输入、参考掩膜与 6.2 缓存。脚本顺序为 inputs63.py、fit63.py、infer63.py、evaluate63.py（加 --a 可单跑 A）、policy63.py、check63.py、run_image.py（如上运行，报告读取 demo406）、report63.py。已有模型、历史回查分数会复用。变更模型或数据时应在新的实验目录重新生成缓存。可直接用当前目录下的 report63.py 重建页面。
 
