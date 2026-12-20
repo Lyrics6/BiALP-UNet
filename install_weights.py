@@ -7,6 +7,7 @@ import argparse
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
+JOINT_SHA = '06728e685bc02ffca718e14bb6cf0db0b9c86520309fe84a6a6f1f8469e196b7'
 SHA = '04646ac57aef22654dbac53d7a7e25440b9024f8f42af073dee1fdc133028ba8'
 
 def digest(p):
@@ -18,7 +19,12 @@ def main():
     parser.add_argument('archive', type=Path, nargs='?', help='Omit to verify installed files')
     args = parser.parse_args()
     manifest = json.loads((ROOT / 'weights.json').read_text('utf-8'))
-    if args.archive and digest(args.archive) != SHA:
+    joint = json.loads((ROOT / 'stage6/joint/weights.json').read_text('utf-8'))
+    if not args.archive:
+        manifest.update(joint)
+    elif (checksum := digest(args.archive)) == JOINT_SHA:
+        manifest = joint
+    elif checksum != SHA:
         raise ValueError('Unexpected weight archive SHA-256')
     disc = ROOT / 'stage6/experiments651/disc.pt'
     if not disc.is_file() or digest(disc) != 'b53d14b43538877dee053c5936abf73a975d48e6b25e384ee81a7d600bf65e76':
@@ -51,7 +57,7 @@ def main():
                     tmp.rename(dst)
                 finally:
                     tmp.unlink(missing_ok=True)
-    print(f'Installed {len(needed)}, verified {len(manifest)} upstream assets + disc.pt')
+    print(f'Installed {len(needed)}, verified {len(manifest)} assets + disc.pt')
 
 if __name__ == '__main__':
     main()

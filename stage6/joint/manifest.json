@@ -1,0 +1,41 @@
+{
+  "name": "联合版",
+  "arm": "C_prior",
+  "project": "BiALP-UNet",
+  "status": "confirmed_final",
+  "confirmed_on": "2026-12-20",
+  "root": "stage6/joint",
+  "main": "run.py",
+  "output": "lesions.png",
+  "upstream": "stage6/experiments651/final_BCD.json",
+  "report": "stage6/joint/README.md",
+  "metrics": "stage6/joint/summary.csv",
+  "masks": "stage6/joint/masks",
+  "teacher": "teacher65/展示结果/index.html",
+  "evaluation": {
+    "IDRiD": 15,
+    "TJDR": 60,
+    "DDR": 104,
+    "RFMiD": 48
+  },
+  "official_test_evaluated": false,
+  "weights": {
+    "BiALP-UNet-weights.zip": "04646ac57aef22654dbac53d7a7e25440b9024f8f42af073dee1fdc133028ba8",
+    "BiALP-UNet-joint-models.zip": "06728e685bc02ffca718e14bb6cf0db0b9c86520309fe84a6a6f1f8469e196b7"
+  },
+  "sha256": {
+    "run.py": "7adb05951c512903958b98ebf69bad32b5ff62b47445d10d17f9dc9dbc5f619c",
+    "install_weights.py": "a70afae65db6bdeb2c1900bb48e08fd0b9ba2d37a2f080beeb4765f8d4720308",
+    "stage6/joint/detect.py": "842c5326d93baf32b08c3114e621222c2b4271b24a401ec8719a56f86f8bc795",
+    "stage6/joint/kernels.py": "164fce6f2a181462c78bab2fcadf347b5ecccf907d7724e1695ff34e1c2155fc",
+    "stage6/joint/verify.py": "8a95f2699574f84cfae1c1572553157bfaa22b8b82bf9779d491a90325b59756",
+    "stage6/joint/cuts.json": "8260b15f3a30bff5729ba42f7bfcf32bc7c56c75f47a088a4828d5fc1fcf1285",
+    "stage6/joint/weights.json": "d0bfe7d044d1033f26a60e002b7b20cfa438f8c67f034937d3082673af392c07",
+    "stage6/joint/classroom_replay.csv": "25c239d27e30e6c7574c53b0a8cbacb55ce8b2a3ae74dc1ae8ea4c14497be7c4",
+    "stage6/joint/comparison.csv": "ea810f2a6f3fe12036f3551648eb52ef35e41fe437e37e9f351bad4a15f22d24",
+    "stage6/joint/expansion.csv": "737bc74567f3cd49923dbcc5fc54a90f309e11d5b4b7a0bc06cf754d5b8f30bd",
+    "stage6/joint/objects.csv": "3e6be0b67782c9f5b4d93949df553e73486e93c823c1d348055777c5d54482af",
+    "stage6/joint/photos.csv": "1b689b7eab12d6bcf2c5f257209bd5327102a0092c532f437caf801f0d759495",
+    "stage6/joint/summary.csv": "2b8e14b4f57259ec31bf198ba1cd6f5d3f1c2ed4544f9babec07874da02c05a8"
+  }
+}

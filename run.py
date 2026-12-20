@@ -1,4 +1,4 @@
-"""Official BiALP-UNet entry point. Each result folder contains lesions.png."""
+"""BiALP-UNet 联合版 entry point. Each result folder contains lesions.png."""
 import argparse
 from pathlib import Path
 import subprocess
@@ -13,17 +13,19 @@ def main():
     photo = args.image.resolve(strict=True)
     dest = args.output.resolve()
     pipeline = Path(__file__).resolve().parent / 'stage6/experiments651/run_image.py'
+    if not __debug__:
+        cli.error('Keep assertions enabled')
+    sys.path.insert(0, str(pipeline.parents[1] / 'joint'))
+    from detect import init_weights, finish
+    init_weights()
     subprocess.run([sys.executable, '-B', '-X', 'utf8', str(pipeline),
                     '--image', str(photo), '--output', str(dest)], check=True)
-    results = list(dest.glob('*/stage651_BCD.png')) if photo.is_dir() else [dest / 'stage651_BCD.png']
-    if not results:
-        raise RuntimeError('Inference produced no masks')
-    for result in results:
-        target = result.with_name('lesions.png')
-        if target.exists():
-            raise FileExistsError(target)
-        result.rename(target)
-        print(target)
+    if photo.is_dir():
+        for item in sorted(photo.iterdir()):
+            if item.is_file() and item.suffix.lower() in {'.png','.jpg','.jpeg','.bmp','.tif','.tiff'}:
+                finish(item, dest / item.stem)
+    else:
+        finish(photo, dest)
 
 
 if __name__ == '__main__':

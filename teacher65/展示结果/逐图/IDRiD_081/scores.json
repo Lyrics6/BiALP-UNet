@@ -1,10 +1,10 @@
 {
-  "version": "正式版",
-  "arm": "BCD",
+  "version": "联合版",
+  "arm": "C_prior",
   "image": "IDRiD_081",
   "label": "",
   "method": "ensemble",
-  "prediction": 1269503,
+  "prediction": 1630319,
   "od_error": 10.674316225376847,
   "fovea_error": 104.6523134993819,
   "source": "f2fbaa805adc29970accd94849f1f21db911c5f5314694b429441d11e9eced3d"
